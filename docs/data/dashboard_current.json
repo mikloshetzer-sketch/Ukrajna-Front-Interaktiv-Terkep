@@ -1,19 +1,19 @@
 {
   "schema_version": "1.3.0",
   "dataset": "ukraine_conflict_dashboard_current",
-  "generated_at": "2026-11-28T17:34:38.043734Z",
-  "latest_data_at": "2026-11-28T01:33:50.949250Z",
+  "generated_at": "2026-11-28T23:42:34.819867Z",
+  "latest_data_at": "2026-11-28T10:53:00Z",
   "periods": {
     "1": {
       "days": 1,
-      "start_at": "2026-11-27T17:34:38.043734Z",
-      "end_at": "2026-11-28T17:34:38.043734Z",
+      "start_at": "2026-11-27T23:42:34.819867Z",
+      "end_at": "2026-11-28T23:42:34.819867Z",
       "ru_gain_km2": 5.35,
       "ua_recapture_km2": 0.08,
       "net_change_km2": 5.27,
-      "firms_count": 22,
-      "conflict_index": -10,
-      "osint_events": 3,
+      "firms_count": 12,
+      "conflict_index": -16,
+      "osint_events": 5,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -22,14 +22,14 @@
     },
     "7": {
       "days": 7,
-      "start_at": "2026-11-21T17:34:38.043734Z",
-      "end_at": "2026-11-28T17:34:38.043734Z",
+      "start_at": "2026-11-21T23:42:34.819867Z",
+      "end_at": "2026-11-28T23:42:34.819867Z",
       "ru_gain_km2": 31.29,
       "ua_recapture_km2": 6.16,
       "net_change_km2": 25.13,
       "firms_count": 321,
-      "conflict_index": -62,
-      "osint_events": 25,
+      "conflict_index": -68,
+      "osint_events": 27,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -38,14 +38,14 @@
     },
     "30": {
       "days": 30,
-      "start_at": "2026-10-29T17:34:38.043734Z",
-      "end_at": "2026-11-28T17:34:38.043734Z",
+      "start_at": "2026-10-29T23:42:34.819867Z",
+      "end_at": "2026-11-28T23:42:34.819867Z",
       "ru_gain_km2": 113.73,
       "ua_recapture_km2": 6.16,
       "net_change_km2": 107.57,
-      "firms_count": 5933,
-      "conflict_index": -62,
-      "osint_events": 25,
+      "firms_count": 5938,
+      "conflict_index": -68,
+      "osint_events": 27,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -54,14 +54,14 @@
     },
     "90": {
       "days": 90,
-      "start_at": "2026-08-30T17:34:38.043734Z",
-      "end_at": "2026-11-28T17:34:38.043734Z",
+      "start_at": "2026-08-30T23:42:34.819867Z",
+      "end_at": "2026-11-28T23:42:34.819867Z",
       "ru_gain_km2": 0.0,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 0.0,
-      "firms_count": 5933,
-      "conflict_index": -62,
-      "osint_events": 25,
+      "firms_count": 5938,
+      "conflict_index": -68,
+      "osint_events": 27,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -89,6 +89,23 @@
         }
       },
       {
+        "id": "kupiansk_lyman",
+        "name": "Kupjanszk–Liman",
+        "sub": "északi hadműveleti nyomás",
+        "score": 30,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 1,
+        "osint_events": 0,
+        "components": {
+          "territorial": 0.0,
+          "firms": 25.0,
+          "osint": 0.0,
+          "activity_baseline": 5
+        }
+      },
+      {
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
@@ -97,11 +114,28 @@
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
-        "osint_events": 3,
+        "osint_events": 4,
         "components": {
           "territorial": 0.0,
           "firms": 0.0,
           "osint": 25.0,
+          "activity_baseline": 5
+        }
+      },
+      {
+        "id": "crimea",
+        "name": "Krím",
+        "sub": "csapások és légvédelmi aktivitás",
+        "score": 11,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 0,
+        "osint_events": 1,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.0,
+          "osint": 6.2,
           "activity_baseline": 5
         }
       },
@@ -126,40 +160,6 @@
         "id": "kostiantynivka_chasiv_yar",
         "name": "Kostiantynivka–Csasziv Jar",
         "sub": "védelmi csomópontok térsége",
-        "score": 3,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 0,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 0.0,
-          "activity_baseline": 3
-        }
-      },
-      {
-        "id": "crimea",
-        "name": "Krím",
-        "sub": "csapások és légvédelmi aktivitás",
-        "score": 3,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 0,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 0.0,
-          "activity_baseline": 3
-        }
-      },
-      {
-        "id": "kupiansk_lyman",
-        "name": "Kupjanszk–Liman",
-        "sub": "északi hadműveleti nyomás",
         "score": 3,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
@@ -230,33 +230,33 @@
         "id": "kupiansk_lyman",
         "name": "Kupjanszk–Liman",
         "sub": "északi hadműveleti nyomás",
-        "score": 43,
+        "score": 46,
         "risk": "MODERATE",
         "ru_gain_km2": 16.89,
         "ua_recapture_km2": 0.0,
-        "firms_count": 0,
+        "firms_count": 1,
         "osint_events": 1,
         "components": {
           "territorial": 35.0,
-          "firms": 0.0,
+          "firms": 0.7,
           "osint": 1.2,
-          "activity_baseline": 7
+          "activity_baseline": 9
         }
       },
       {
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
-        "score": 37,
+        "score": 38,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 41,
-        "osint_events": 4,
+        "firms_count": 38,
+        "osint_events": 5,
         "components": {
           "territorial": 0.0,
           "firms": 25.0,
-          "osint": 5.0,
+          "osint": 6.2,
           "activity_baseline": 7
         }
       },
@@ -272,7 +272,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 14.3,
-          "firms": 1.2,
+          "firms": 1.3,
           "osint": 0.0,
           "activity_baseline": 7
         }
@@ -295,26 +295,26 @@
         }
       },
       {
-        "id": "kostiantynivka_chasiv_yar",
-        "name": "Kostiantynivka–Csasziv Jar",
-        "sub": "védelmi csomópontok térsége",
-        "score": 3,
+        "id": "crimea",
+        "name": "Krím",
+        "sub": "csapások és légvédelmi aktivitás",
+        "score": 6,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
-        "osint_events": 0,
+        "osint_events": 1,
         "components": {
           "territorial": 0.0,
           "firms": 0.0,
-          "osint": 0.0,
-          "activity_baseline": 3
+          "osint": 1.2,
+          "activity_baseline": 5
         }
       },
       {
-        "id": "crimea",
-        "name": "Krím",
-        "sub": "csapások és légvédelmi aktivitás",
+        "id": "kostiantynivka_chasiv_yar",
+        "name": "Kostiantynivka–Csasziv Jar",
+        "sub": "védelmi csomópontok térsége",
         "score": 3,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
@@ -351,15 +351,15 @@
         "id": "kupiansk_lyman",
         "name": "Kupjanszk–Liman",
         "sub": "északi hadműveleti nyomás",
-        "score": 67,
+        "score": 68,
         "risk": "ELEVATED",
         "ru_gain_km2": 47.74,
         "ua_recapture_km2": 0.0,
-        "firms_count": 277,
+        "firms_count": 278,
         "osint_events": 1,
         "components": {
           "territorial": 35.0,
-          "firms": 22.3,
+          "firms": 22.4,
           "osint": 1.2,
           "activity_baseline": 9
         }
@@ -402,16 +402,16 @@
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
-        "score": 37,
+        "score": 38,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 310,
-        "osint_events": 4,
+        "osint_events": 5,
         "components": {
           "territorial": 0.0,
           "firms": 25.0,
-          "osint": 5.0,
+          "osint": 6.2,
           "activity_baseline": 7
         }
       },
@@ -450,6 +450,23 @@
         }
       },
       {
+        "id": "crimea",
+        "name": "Krím",
+        "sub": "csapások és légvédelmi aktivitás",
+        "score": 6,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 0,
+        "osint_events": 1,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.0,
+          "osint": 1.2,
+          "activity_baseline": 5
+        }
+      },
+      {
         "id": "zaporizhzhia",
         "name": "Zaporizzsja",
         "sub": "korlátozott, de növekvő aktivitás",
@@ -464,23 +481,6 @@
           "firms": 0.3,
           "osint": 0.0,
           "activity_baseline": 5
-        }
-      },
-      {
-        "id": "crimea",
-        "name": "Krím",
-        "sub": "csapások és légvédelmi aktivitás",
-        "score": 3,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 0,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 0.0,
-          "activity_baseline": 3
         }
       }
     ],
@@ -506,16 +506,16 @@
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
-        "score": 37,
+        "score": 38,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 310,
-        "osint_events": 4,
+        "osint_events": 5,
         "components": {
           "territorial": 0.0,
           "firms": 25.0,
-          "osint": 5.0,
+          "osint": 6.2,
           "activity_baseline": 7
         }
       },
@@ -523,15 +523,15 @@
         "id": "kupiansk_lyman",
         "name": "Kupjanszk–Liman",
         "sub": "északi hadműveleti nyomás",
-        "score": 30,
+        "score": 31,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 277,
+        "firms_count": 278,
         "osint_events": 1,
         "components": {
           "territorial": 0.0,
-          "firms": 22.3,
+          "firms": 22.4,
           "osint": 1.2,
           "activity_baseline": 7
         }
@@ -588,6 +588,23 @@
         }
       },
       {
+        "id": "crimea",
+        "name": "Krím",
+        "sub": "csapások és légvédelmi aktivitás",
+        "score": 6,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 0,
+        "osint_events": 1,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.0,
+          "osint": 1.2,
+          "activity_baseline": 5
+        }
+      },
+      {
         "id": "zaporizhzhia",
         "name": "Zaporizzsja",
         "sub": "korlátozott, de növekvő aktivitás",
@@ -602,23 +619,6 @@
           "firms": 0.3,
           "osint": 0.0,
           "activity_baseline": 5
-        }
-      },
-      {
-        "id": "crimea",
-        "name": "Krím",
-        "sub": "csapások és légvédelmi aktivitás",
-        "score": 3,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 0,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 0.0,
-          "activity_baseline": 3
         }
       }
     ]
@@ -780,9 +780,9 @@
         "source": "territorial",
         "path": "data/territorial_delta_30days.geojson",
         "exists": true,
-        "updated_at": "2026-11-28T17:34:36.651325Z",
+        "updated_at": "2026-11-28T23:42:32.273803Z",
         "latest_record_at": "2026-11-28T01:33:50.949250Z",
-        "age_hours": 16.0,
+        "age_hours": 22.1,
         "status": "fresh",
         "record_count": 67,
         "note": "A 90 napos ablakhoz a windows összesítő is elérhető."
@@ -791,22 +791,22 @@
         "source": "firms",
         "path": "data/firms_30.json",
         "exists": true,
-        "updated_at": "2026-11-28T07:45:46.722491Z",
-        "latest_record_at": "2026-11-28T00:07:00Z",
-        "age_hours": 17.5,
+        "updated_at": "2026-11-28T19:59:55.567943Z",
+        "latest_record_at": "2026-11-28T10:53:00Z",
+        "age_hours": 12.8,
         "status": "fresh",
-        "record_count": 5933,
+        "record_count": 5938,
         "note": ""
       },
       "osint": {
         "source": "osint",
         "path": "data/osint_feed.json",
         "exists": true,
-        "updated_at": "2026-11-28T14:07:49.073997Z",
+        "updated_at": "2026-11-28T22:45:07.793870Z",
         "latest_record_at": "2026-11-28T00:00:00Z",
-        "age_hours": 17.6,
+        "age_hours": 23.7,
         "status": "fresh",
-        "record_count": 25,
+        "record_count": 27,
         "note": ""
       }
     }
