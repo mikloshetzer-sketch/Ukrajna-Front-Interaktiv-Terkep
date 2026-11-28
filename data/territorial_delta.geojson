@@ -1,12 +1,12 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "updated_utc": "2026-11-28T01:33:50.949250+00:00",
-    "previous_file": "deepstatemap_data_20261126.geojson",
-    "current_file": "deepstatemap_data_20261127.geojson",
-    "russian_gain_km2": 8.51,
-    "ukrainian_recapture_km2": 0,
-    "net_change_km2": 8.51,
+    "updated_utc": "2026-11-28T23:52:25.075080+00:00",
+    "previous_file": "deepstatemap_data_20261127.geojson",
+    "current_file": "deepstatemap_data_20261128.geojson",
+    "russian_gain_km2": 5.35,
+    "ukrainian_recapture_km2": 0.08,
+    "net_change_km2": 5.27,
     "method": "Shapely geometric difference between the latest two DeepState GeoJSON files. Area is approximate."
   },
   "features": [
@@ -15,51 +15,74 @@
       "properties": {
         "change_type": "russian_gain",
         "label": "Russian territorial gain",
-        "area_km2": 8.51
+        "area_km2": 5.35
       },
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              37.7564266,
-              49.7088574
+              35.8675157,
+              47.4711054
             ],
             [
-              37.7569947,
-              49.7228386
+              35.8689885,
+              47.4877725
             ],
             [
-              37.7245176,
-              49.7254961
+              35.9066368,
+              47.4754149
             ],
             [
-              37.7192914,
-              49.7369807
+              35.921493,
+              47.475232
             ],
             [
-              37.733444,
-              49.740142
+              35.911615,
+              47.468917
             ],
             [
-              37.7494416,
-              49.7414791
+              35.896111,
+              47.46596
             ],
             [
-              37.7768543,
-              49.7327184
+              35.847478931467485,
+              47.47048934611597
             ],
             [
-              37.7697446,
-              49.7083621
+              35.8675157,
+              47.4711054
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "ukrainian_recapture",
+        "label": "Ukrainian recapture",
+        "area_km2": 0.08
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.8421098,
+              47.4709894
             ],
             [
-              37.7613525,
-              49.7057031
+              35.847478931467485,
+              47.47048934611597
             ],
             [
-              37.7564266,
-              49.7088574
+              35.8180819,
+              47.4695855
+            ],
+            [
+              35.8421098,
+              47.4709894
             ]
           ]
         ]
