@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-11-28T23:52:25.393802+00:00",
-  "date": "2026-11-28",
+  "updated_utc": "2026-11-30T00:37:09.301061+00:00",
+  "date": "2026-11-30",
   "territorial_sector": {
-    "sector": "Zaporizhzhia",
-    "lat": 47.4732495682645,
-    "lon": 35.88591932893343,
-    "distance_km": 69.2,
+    "sector": "Bakhmut-Toretsk",
+    "lat": 48.55746576428571,
+    "lon": 37.78287709285714,
+    "distance_km": 12.5,
     "change_type": "russian_gain",
-    "area_km2": 5.35,
+    "area_km2": 2.87,
     "label": "Russian territorial gain"
   },
   "priority_osint_events": [
@@ -17,30 +17,6 @@
       "sector": "Kyiv Area",
       "lat": 50.45,
       "lon": 30.523,
-      "distance_to_sector_km": 0,
-      "event_type": "drone",
-      "event_label": "Drone / UAV activity",
-      "icon": "🛩",
-      "priority": 106
-    },
-    {
-      "title": "Reported drone strike near Kyiv",
-      "source": "forrás nélkül",
-      "sector": "Kyiv Area",
-      "lat": 50.45,
-      "lon": 30.523,
-      "distance_to_sector_km": 0,
-      "event_type": "drone",
-      "event_label": "Drone / UAV activity",
-      "icon": "🛩",
-      "priority": 106
-    },
-    {
-      "title": "Reported drone strike near Krím",
-      "source": "forrás nélkül",
-      "sector": "Crimea",
-      "lat": 45.3,
-      "lon": 34.4,
       "distance_to_sector_km": 0,
       "event_type": "drone",
       "event_label": "Drone / UAV activity",
@@ -96,6 +72,18 @@
       "priority": 103
     },
     {
+      "title": "Russian Offensive Campaign Assessment, November 28, 2026",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk",
+      "lat": 48.5,
+      "lon": 36.5,
+      "distance_to_sector_km": 55.9,
+      "event_type": "frontline",
+      "event_label": "Frontline pressure",
+      "icon": "⚔",
+      "priority": 95
+    },
+    {
       "title": "Russian Offensive Campaign Assessment, November 27, 2026",
       "source": "forrás nélkül",
       "sector": "Pokrovsk",
@@ -106,30 +94,6 @@
       "event_label": "Frontline pressure",
       "icon": "⚔",
       "priority": 95
-    },
-    {
-      "title": "Russian Offensive Campaign Assessment, November 25, 2026",
-      "source": "forrás nélkül",
-      "sector": "Pokrovsk",
-      "lat": 48.5,
-      "lon": 36.5,
-      "distance_to_sector_km": 55.9,
-      "event_type": "frontline",
-      "event_label": "Frontline pressure",
-      "icon": "⚔",
-      "priority": 95
-    },
-    {
-      "title": "Reported rear-area strike near Kyiv",
-      "source": "forrás nélkül",
-      "sector": "Kyiv Area",
-      "lat": 50.45,
-      "lon": 30.523,
-      "distance_to_sector_km": 0,
-      "event_type": "strike",
-      "event_label": "Strike / attack",
-      "icon": "✹",
-      "priority": 94
     },
     {
       "title": "Reported rear-area strike near Kijev",
@@ -144,16 +108,52 @@
       "priority": 94
     },
     {
-      "title": "Seven people injured in russian attack on Kyiv",
+      "title": "Reported rear-area strike near Zaporizzsja",
+      "source": "forrás nélkül",
+      "sector": "Zaporizhzhia",
+      "lat": 47.838,
+      "lon": 35.139,
+      "distance_to_sector_km": 0.2,
+      "event_type": "strike",
+      "event_label": "Strike / attack",
+      "icon": "✹",
+      "priority": 91
+    },
+    {
+      "title": "“I had a heart attack during a mission”: how a Hero of Ukraine refused to be discharged and returned to his comrades",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk",
+      "lat": 48.5,
+      "lon": 36.5,
+      "distance_to_sector_km": 55.9,
+      "event_type": "strike",
+      "event_label": "Strike / attack",
+      "icon": "✹",
+      "priority": 91
+    },
+    {
+      "title": "Reported military-related update near Kijev",
       "source": "forrás nélkül",
       "sector": "Kyiv Area",
       "lat": 50.45,
       "lon": 30.523,
       "distance_to_sector_km": 0,
-      "event_type": "strike",
-      "event_label": "Strike / attack",
-      "icon": "✹",
-      "priority": 94
+      "event_type": "military_update",
+      "event_label": "Military update",
+      "icon": "●",
+      "priority": 66
+    },
+    {
+      "title": "From Norway’s $7 billion in aid to the destruction of a russian corvette: The week’s key defence developments",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk",
+      "lat": 48.5,
+      "lon": 36.5,
+      "distance_to_sector_km": 55.9,
+      "event_type": "military_update",
+      "event_label": "Military update",
+      "icon": "●",
+      "priority": 63
     }
   ],
   "front_pressure_points": [
@@ -163,38 +163,49 @@
       "lat": 48.28,
       "lon": 37.18,
       "score": 100,
-      "osint": 19,
+      "osint": 20,
       "firms": 0,
       "pressure_type": "osint_activity_cluster",
       "icon": "⚔"
     },
     {
-      "sector": "Kherson-Dnipro",
-      "title": "Kherson-Dnipro pressure axis",
-      "lat": 46.64,
-      "lon": 32.61,
-      "score": 12,
-      "osint": 1,
+      "sector": "Bakhmut-Toretsk",
+      "title": "Bakhmut-Toretsk territorial gain axis",
+      "lat": 48.58,
+      "lon": 37.95,
+      "score": 30,
+      "osint": 0,
       "firms": 0,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
-    },
-    {
-      "sector": "Crimea",
-      "title": "Crimea pressure axis",
-      "lat": 45.2,
-      "lon": 34.1,
-      "score": 12,
-      "osint": 1,
-      "firms": 0,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
+      "pressure_type": "territorial_gain_axis",
+      "icon": "▲"
     },
     {
       "sector": "Kharkiv",
       "title": "Kharkiv pressure axis",
       "lat": 49.99,
       "lon": 36.23,
+      "score": 24,
+      "osint": 2,
+      "firms": 0,
+      "pressure_type": "pressure_axis",
+      "icon": "⚑"
+    },
+    {
+      "sector": "Zaporizhzhia",
+      "title": "Zaporizhzhia pressure axis",
+      "lat": 47.84,
+      "lon": 35.14,
+      "score": 12,
+      "osint": 1,
+      "firms": 0,
+      "pressure_type": "pressure_axis",
+      "icon": "⚑"
+    },
+    {
+      "sector": "Kherson-Dnipro",
+      "title": "Kherson-Dnipro pressure axis",
+      "lat": 46.64,
+      "lon": 32.61,
       "score": 12,
       "osint": 1,
       "firms": 0,
@@ -222,23 +233,12 @@
       "firms": 0,
       "pressure_type": "pressure_axis",
       "icon": "⚑"
-    },
-    {
-      "sector": "Bakhmut-Toretsk",
-      "title": "Bakhmut-Toretsk pressure axis",
-      "lat": 48.58,
-      "lon": 37.95,
-      "score": 0,
-      "osint": 0,
-      "firms": 0,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
     }
   ],
   "event_categories": [
     {
       "category": "Drone / UAV activity",
-      "count": 7
+      "count": 5
     },
     {
       "category": "Strike / attack",
@@ -247,14 +247,18 @@
     {
       "category": "Frontline pressure",
       "count": 2
+    },
+    {
+      "category": "Military update",
+      "count": 2
     }
   ],
-  "ai_summary": "Front activity is assessed as CRITICAL with an FAI value of 81. Russian forces gained approximately 5.36 km², closest to the Zaporizhzhia sector. The main pressure focus is Pokrovsk. The strongest event category is Drone / UAV activity. The system processed 27 OSINT events, 61 short-term FIRMS hotspots and 5 active sectors.",
+  "ai_summary": "Front activity is assessed as HIGH with an FAI value of 74. Russian forces gained approximately 2.86 km², closest to the Bakhmut-Toretsk sector. The main pressure focus is Pokrovsk. The strongest event category is Drone / UAV activity. The system processed 27 OSINT events, 74 short-term FIRMS hotspots and 5 active sectors.",
   "counts": {
     "priority_osint": 12,
     "pressure_points": 7,
-    "firms_3d": 61,
-    "firms_10d": 410,
+    "firms_3d": 74,
+    "firms_10d": 438,
     "unit_items": 1
   },
   "note": "Dashboard v2 enrichment layer generated from existing OSINT, FIRMS, DeepState territorial delta and front activity data. Kyiv, Moscow/Russia interior and rear-area events are separated from frontline sectors. Moscow/Russia Interior is keyword-based and no longer captures Kharkiv by distance."
