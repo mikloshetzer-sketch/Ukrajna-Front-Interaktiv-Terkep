@@ -1,14 +1,14 @@
 {
-  "updated_utc": "2026-12-05T01:12:59.054916+00:00",
-  "date": "2026-12-05",
+  "updated_utc": "2026-12-06T00:26:01.003262+00:00",
+  "date": "2026-12-06",
   "territorial_sector": {
-    "sector": "Kharkiv",
-    "lat": 50.334842428571434,
-    "lon": 36.22192644285714,
-    "distance_km": 38.3,
-    "change_type": "russian_gain",
-    "area_km2": 3.2,
-    "label": "Russian territorial gain"
+    "sector": "Velyka Novosilka",
+    "lat": 47.92868990666667,
+    "lon": 36.71198198333333,
+    "distance_km": 13.7,
+    "change_type": "ukrainian_recapture",
+    "area_km2": 142.07,
+    "label": "Ukrainian recapture"
   },
   "priority_osint_events": [
     {
@@ -22,18 +22,6 @@
       "event_label": "Drone / UAV activity",
       "icon": "🛩",
       "priority": 106
-    },
-    {
-      "title": "Reported missile strike near Kijev",
-      "source": "forrás nélkül",
-      "sector": "Kyiv Area",
-      "lat": 50.45,
-      "lon": 30.523,
-      "distance_to_sector_km": 0,
-      "event_type": "missile",
-      "event_label": "Missile / rocket strike",
-      "icon": "☄",
-      "priority": 104
     },
     {
       "title": "€120,000 for jet-powered Shahed interceptors and other technologies: new DefTech Forges selection opens",
@@ -108,6 +96,30 @@
       "priority": 101
     },
     {
+      "title": "Reported ground assault or offensive activity near Kijev",
+      "source": "forrás nélkül",
+      "sector": "Kyiv Area",
+      "lat": 50.45,
+      "lon": 30.523,
+      "distance_to_sector_km": 0,
+      "event_type": "frontline",
+      "event_label": "Frontline pressure",
+      "icon": "⚔",
+      "priority": 98
+    },
+    {
+      "title": "Russian Offensive Campaign Assessment, December 4, 2026",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk",
+      "lat": 48.5,
+      "lon": 36.5,
+      "distance_to_sector_km": 55.9,
+      "event_type": "frontline",
+      "event_label": "Frontline pressure",
+      "icon": "⚔",
+      "priority": 95
+    },
+    {
       "title": "Russian Offensive Campaign Assessment, December 3, 2026",
       "source": "forrás nélkül",
       "sector": "Pokrovsk",
@@ -121,18 +133,6 @@
     },
     {
       "title": "Russian Offensive Campaign Assessment, December 2, 2026",
-      "source": "forrás nélkül",
-      "sector": "Pokrovsk",
-      "lat": 48.5,
-      "lon": 36.5,
-      "distance_to_sector_km": 55.9,
-      "event_type": "frontline",
-      "event_label": "Frontline pressure",
-      "icon": "⚔",
-      "priority": 95
-    },
-    {
-      "title": "Russian Offensive Campaign Assessment, December 1, 2026",
       "source": "forrás nélkül",
       "sector": "Pokrovsk",
       "lat": 48.5,
@@ -169,48 +169,15 @@
       "icon": "⚔"
     },
     {
-      "sector": "Kharkiv",
-      "title": "Kharkiv territorial gain axis",
-      "lat": 49.99,
-      "lon": 36.23,
-      "score": 42,
-      "osint": 1,
+      "sector": "Velyka Novosilka",
+      "title": "Velyka Novosilka territorial gain axis",
+      "lat": 47.84,
+      "lon": 36.84,
+      "score": 30,
+      "osint": 0,
       "firms": 0,
       "pressure_type": "territorial_gain_axis",
       "icon": "▲"
-    },
-    {
-      "sector": "Kurakhove",
-      "title": "Kurakhove pressure axis",
-      "lat": 47.99,
-      "lon": 37.28,
-      "score": 12,
-      "osint": 1,
-      "firms": 0,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
-    },
-    {
-      "sector": "Zaporizhzhia",
-      "title": "Zaporizhzhia pressure axis",
-      "lat": 47.84,
-      "lon": 35.14,
-      "score": 12,
-      "osint": 1,
-      "firms": 0,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
-    },
-    {
-      "sector": "Kherson-Dnipro",
-      "title": "Kherson-Dnipro pressure axis",
-      "lat": 46.64,
-      "lon": 32.61,
-      "score": 1,
-      "osint": 0,
-      "firms": 1,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
     },
     {
       "sector": "Kupiansk",
@@ -233,6 +200,39 @@
       "firms": 0,
       "pressure_type": "pressure_axis",
       "icon": "⚑"
+    },
+    {
+      "sector": "Bakhmut-Toretsk",
+      "title": "Bakhmut-Toretsk pressure axis",
+      "lat": 48.58,
+      "lon": 37.95,
+      "score": 0,
+      "osint": 0,
+      "firms": 0,
+      "pressure_type": "pressure_axis",
+      "icon": "⚑"
+    },
+    {
+      "sector": "Kurakhove",
+      "title": "Kurakhove pressure axis",
+      "lat": 47.99,
+      "lon": 37.28,
+      "score": 0,
+      "osint": 0,
+      "firms": 0,
+      "pressure_type": "pressure_axis",
+      "icon": "⚑"
+    },
+    {
+      "sector": "Zaporizhzhia",
+      "title": "Zaporizhzhia pressure axis",
+      "lat": 47.84,
+      "lon": 35.14,
+      "score": 0,
+      "osint": 0,
+      "firms": 0,
+      "pressure_type": "pressure_axis",
+      "icon": "⚑"
     }
   ],
   "event_categories": [
@@ -241,11 +241,11 @@
       "count": 4
     },
     {
-      "category": "Missile / rocket strike",
+      "category": "Frontline pressure",
       "count": 4
     },
     {
-      "category": "Frontline pressure",
+      "category": "Missile / rocket strike",
       "count": 3
     },
     {
@@ -253,12 +253,12 @@
       "count": 1
     }
   ],
-  "ai_summary": "Front activity is assessed as HIGH with an FAI value of 73. Russian forces gained approximately 2.62 km², closest to the Kharkiv sector. The main pressure focus is Pokrovsk. The strongest event category is Drone / UAV activity. The system processed 31 OSINT events, 102 short-term FIRMS hotspots and 5 active sectors.",
+  "ai_summary": "Front activity is assessed as CRITICAL with an FAI value of 92. Ukrainian forces recaptured approximately 170.47 km², closest to the Velyka Novosilka sector. The main pressure focus is Pokrovsk. The strongest event category is Drone / UAV activity. The system processed 26 OSINT events, 85 short-term FIRMS hotspots and 1 active sectors.",
   "counts": {
     "priority_osint": 12,
     "pressure_points": 7,
-    "firms_3d": 102,
-    "firms_10d": 349,
+    "firms_3d": 85,
+    "firms_10d": 341,
     "unit_items": 1
   },
   "note": "Dashboard v2 enrichment layer generated from existing OSINT, FIRMS, DeepState territorial delta and front activity data. Kyiv, Moscow/Russia interior and rear-area events are separated from frontline sectors. Moscow/Russia Interior is keyword-based and no longer captures Kharkiv by distance."
