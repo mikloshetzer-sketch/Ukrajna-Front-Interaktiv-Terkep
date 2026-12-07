@@ -1,123 +1,5 @@
 [
   {
-    "date": "2026-06-01",
-    "updated_utc": "2026-06-01T19:24:37.368985+00:00",
-    "front_activity_index": 92,
-    "status": "CRITICAL",
-    "components": {
-      "osint_density": 25,
-      "firms_activity": 20,
-      "territorial_change": 35,
-      "active_sectors": 10,
-      "critical_events": 2
-    },
-    "counts": {
-      "osint": 13,
-      "firms_3d": 209,
-      "firms_10d": 1584,
-      "firms_30d": 14858,
-      "critical_events": 1,
-      "active_sectors": 8
-    },
-    "territorial": {
-      "available": true,
-      "error": null,
-      "previous_file": "deepstatemap_data_20260531.geojson",
-      "current_file": "deepstatemap_data_20260601.geojson",
-      "previous_total_km2": 116574.04,
-      "current_total_km2": 116586.05,
-      "russian_gain_km2": 12.02,
-      "ukrainian_recapture_km2": 0.0,
-      "net_change_km2": 12.02,
-      "method": "Approximate total area difference between the latest two DeepState GeoJSON files"
-    },
-    "top_sectors": [
-      {
-        "sector": "Other / Unclassified",
-        "osint": 4,
-        "firms": 138,
-        "score": 100
-      },
-      {
-        "sector": "Pokrovsk",
-        "osint": 8,
-        "firms": 1,
-        "score": 97
-      },
-      {
-        "sector": "Crimea",
-        "osint": 1,
-        "firms": 16,
-        "score": 26
-      },
-      {
-        "sector": "Sumy-Chernihiv Border",
-        "osint": 0,
-        "firms": 25,
-        "score": 22
-      },
-      {
-        "sector": "Zaporizhzhia",
-        "osint": 0,
-        "firms": 15,
-        "score": 14
-      },
-      {
-        "sector": "Kherson-Dnipro",
-        "osint": 0,
-        "firms": 9,
-        "score": 8
-      },
-      {
-        "sector": "Lyman",
-        "osint": 0,
-        "firms": 3,
-        "score": 3
-      },
-      {
-        "sector": "Kupiansk",
-        "osint": 0,
-        "firms": 1,
-        "score": 1
-      }
-    ],
-    "top_events": [
-      {
-        "title": "NATO General: Ukrainian Armed Forces Demonstrate Extraordinary Innovation and Share Their Experience with Us",
-        "source": "forrás nélkül",
-        "sector": "Pokrovsk"
-      },
-      {
-        "title": "Sweden Prepares Largest Ever Military Aid Package for Ukraine",
-        "source": "forrás nélkül",
-        "sector": "Pokrovsk"
-      },
-      {
-        "title": "Finland Announces New €128 Million Military Aid Package for Ukraine",
-        "source": "forrás nélkül",
-        "sector": "Pokrovsk"
-      },
-      {
-        "title": "“Azov” Cuts Russia’s Land Corridor to Crimea, Destroying Putin’s Only Strategic Achievement",
-        "source": "forrás nélkül",
-        "sector": "Crimea"
-      },
-      {
-        "title": "Gripen Fighters Jets for Ukraine: Swedish Pilot Outlines the Aircraft’s Unique Capabilities",
-        "source": "forrás nélkül",
-        "sector": "Pokrovsk"
-      }
-    ],
-    "data_sources": {
-      "osint": "data/osint_feed.json",
-      "firms_3d": "data/firms_3.json",
-      "firms_10d": "data/firms_10.json",
-      "firms_30d": "data/firms_30.json",
-      "deepstate": "cyterat/deepstate-map-data via GitHub API"
-    },
-    "note": "A Front Activity Index nem hivatalos katonai mutató. Blogos elemzési és vizuális támogatási célra készült."
-  },
-  {
     "date": "2026-06-02",
     "updated_utc": "2026-06-02T11:50:20.784140+00:00",
     "front_activity_index": 63,
@@ -23612,6 +23494,138 @@
       },
       {
         "title": "Crowdfunded ‘People’s Satellite’ still working for Ukrainian intelligence, says Serhiy Prytula",
+        "source": "forrás nélkül",
+        "sector": "Pokrovsk"
+      }
+    ],
+    "data_sources": {
+      "osint": "data/osint_feed.json",
+      "firms_3d": "data/firms_3.json",
+      "firms_10d": "data/firms_10.json",
+      "firms_30d": "data/firms_30.json",
+      "deepstate": "cyterat/deepstate-map-data via GitHub API"
+    },
+    "note": "Front Activity Index: nem hivatalos katonai mutató, blogos vizuális támogatásra."
+  },
+  {
+    "date": "2026-12-07",
+    "updated_utc": "2026-12-07T00:30:10.978978+00:00",
+    "front_activity_index": 69,
+    "status": "HIGH",
+    "components": {
+      "osint_density": 25,
+      "firms_activity": 20,
+      "territorial_change": 8.3,
+      "active_sectors": 6,
+      "critical_events": 10
+    },
+    "counts": {
+      "osint": 23,
+      "firms_3d": 105,
+      "firms_10d": 379,
+      "firms_30d": 1414,
+      "critical_events": 5,
+      "active_sectors": 3
+    },
+    "territorial": {
+      "available": true,
+      "error": null,
+      "previous_file": "deepstatemap_data_20261205.geojson",
+      "current_file": "deepstatemap_data_20261206.geojson",
+      "previous_total_km2": 116782.8,
+      "current_total_km2": 116785.57,
+      "russian_gain_km2": 2.77,
+      "ukrainian_recapture_km2": 0,
+      "net_change_km2": 2.77,
+      "method": "Approximate total area difference between latest two DeepState GeoJSON files"
+    },
+    "territorial_hotspot": {
+      "sector": "Pokrovsk",
+      "lat": 48.28,
+      "lon": 37.18,
+      "zoom": 9,
+      "score": 100,
+      "change_km2": 2.77,
+      "method": "Top classified sector based on OSINT + FIRMS density"
+    },
+    "top_sectors": [
+      {
+        "sector": "Pokrovsk",
+        "osint": 19,
+        "firms": 0,
+        "score": 100
+      },
+      {
+        "sector": "Other / Unclassified",
+        "osint": 4,
+        "firms": 103,
+        "score": 100
+      },
+      {
+        "sector": "Zaporizhzhia",
+        "osint": 0,
+        "firms": 1,
+        "score": 1
+      },
+      {
+        "sector": "Kherson-Dnipro",
+        "osint": 0,
+        "firms": 1,
+        "score": 1
+      },
+      {
+        "sector": "Kupiansk",
+        "osint": 0,
+        "firms": 0,
+        "score": 0
+      },
+      {
+        "sector": "Lyman",
+        "osint": 0,
+        "firms": 0,
+        "score": 0
+      },
+      {
+        "sector": "Bakhmut-Toretsk",
+        "osint": 0,
+        "firms": 0,
+        "score": 0
+      },
+      {
+        "sector": "Kurakhove",
+        "osint": 0,
+        "firms": 0,
+        "score": 0
+      }
+    ],
+    "top_events": [
+      {
+        "title": "Russian Offensive Campaign Assessment, December 5, 2026",
+        "source": "forrás nélkül",
+        "sector": "Pokrovsk"
+      },
+      {
+        "title": "Lviv Hosts First All-Ukrainian International Humanitarian Law Competition for Cadets of Higher Military Educational Institutions",
+        "source": "forrás nélkül",
+        "sector": "Other / Unclassified"
+      },
+      {
+        "title": "Russia’s costliest loss: how Ukraine sank the Moskva and rewrote the rules of naval warfare",
+        "source": "forrás nélkül",
+        "sector": "Pokrovsk"
+      },
+      {
+        "title": "From Argus to combat sorties in Ukraine: military historian Andrii Kharuk on the ASC 890 airborne radar system",
+        "source": "forrás nélkül",
+        "sector": "Pokrovsk"
+      },
+      {
+        "title": "From Iskanders to oil terminals: Ukraine’s large-scale deep strike campaign against Russia in November",
+        "source": "forrás nélkül",
+        "sector": "Pokrovsk"
+      },
+      {
+        "title": "“A manufacturer’s path to funding under the Danish model involves several layers of checks”: How weapons funding is monitored",
         "source": "forrás nélkül",
         "sector": "Pokrovsk"
       }
