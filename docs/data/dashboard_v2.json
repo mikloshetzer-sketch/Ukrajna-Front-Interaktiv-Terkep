@@ -1,16 +1,52 @@
 {
-  "updated_utc": "2026-12-08T06:11:53.764418+00:00",
-  "date": "2026-12-08",
+  "updated_utc": "2026-12-09T03:51:33.731197+00:00",
+  "date": "2026-12-09",
   "territorial_sector": {
-    "sector": "Zaporizhzhia",
-    "lat": 47.4794919,
-    "lon": 35.831715577777786,
-    "distance_km": 65.5,
-    "change_type": "russian_gain",
-    "area_km2": 7.66,
-    "label": "Russian territorial gain"
+    "sector": "No territorial delta",
+    "lat": null,
+    "lon": null,
+    "distance_km": null,
+    "change_type": "none",
+    "area_km2": 0,
+    "label": "No mapped daily territorial change"
   },
   "priority_osint_events": [
+    {
+      "title": "Reported missile strike near Moszkva",
+      "source": "forrás nélkül",
+      "sector": "Moscow / Russia Interior",
+      "lat": 55.755,
+      "lon": 37.617,
+      "distance_to_sector_km": 0,
+      "event_type": "missile",
+      "event_label": "Missile / rocket strike",
+      "icon": "☄",
+      "priority": 104
+    },
+    {
+      "title": "“Ballistic missiles from Crimea are now the exception, as are anti-ship systems”: Ukraine’s Navy on Russia’s problems supplying weapons to the peninsula",
+      "source": "forrás nélkül",
+      "sector": "Crimea",
+      "lat": 45.3,
+      "lon": 34.4,
+      "distance_to_sector_km": 0,
+      "event_type": "missile",
+      "event_label": "Missile / rocket strike",
+      "icon": "☄",
+      "priority": 104
+    },
+    {
+      "title": "“We try to balance cheap interception and effective interception”: Ukraine’s Air Force on fighting drones and missiles",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk",
+      "lat": 48.5,
+      "lon": 36.5,
+      "distance_to_sector_km": 55.9,
+      "event_type": "drone",
+      "event_label": "Drone / UAV activity",
+      "icon": "🛩",
+      "priority": 103
+    },
     {
       "title": "Two-thirds of Russian drones are now jet-powered: Ukraine’s General Staff on a week of fighting for the skies",
       "source": "forrás nélkül",
@@ -36,28 +72,16 @@
       "priority": 103
     },
     {
-      "title": "Ukraine shoots down up to 80% of jet-powered Shaheds: Mykhailo Drapatyi on new air defence tools",
+      "title": "Storm Shadow for Ukraine: Britain approves a new batch of long-range missiles",
       "source": "forrás nélkül",
       "sector": "Pokrovsk",
       "lat": 48.5,
       "lon": 36.5,
       "distance_to_sector_km": 55.9,
-      "event_type": "drone",
-      "event_label": "Drone / UAV activity",
-      "icon": "🛩",
-      "priority": 103
-    },
-    {
-      "title": "Kremlin’s Molniya runs on imported parts: Ukrainian intelligence exposes Russian drone supply chain",
-      "source": "forrás nélkül",
-      "sector": "Pokrovsk",
-      "lat": 48.5,
-      "lon": 36.5,
-      "distance_to_sector_km": 55.9,
-      "event_type": "drone",
-      "event_label": "Drone / UAV activity",
-      "icon": "🛩",
-      "priority": 103
+      "event_type": "missile",
+      "event_label": "Missile / rocket strike",
+      "icon": "☄",
+      "priority": 101
     },
     {
       "title": "IRIS-T versus Russian Kh-101s: Ukraine’s Air Force shows cruise missiles being destroyed",
@@ -72,19 +96,7 @@
       "priority": 101
     },
     {
-      "title": "Ukraine has hit 13 Russian missile launchers: how the Armed Forces counter the ballistic threat",
-      "source": "forrás nélkül",
-      "sector": "Pokrovsk",
-      "lat": 48.5,
-      "lon": 36.5,
-      "distance_to_sector_km": 55.9,
-      "event_type": "missile",
-      "event_label": "Missile / rocket strike",
-      "icon": "☄",
-      "priority": 101
-    },
-    {
-      "title": "Reported ground assault or offensive activity near Kijev",
+      "title": "Reported ground assault or offensive activity near Kyiv",
       "source": "forrás nélkül",
       "sector": "Kyiv Area",
       "lat": 50.45,
@@ -142,18 +154,6 @@
       "event_label": "Strike / attack",
       "icon": "✹",
       "priority": 91
-    },
-    {
-      "title": "“There are fewer and fewer places in Russia that Ukrainian justice cannot reach”: Zelensky on long-range strikes",
-      "source": "forrás nélkül",
-      "sector": "Pokrovsk",
-      "lat": 48.5,
-      "lon": 36.5,
-      "distance_to_sector_km": 55.9,
-      "event_type": "strike",
-      "event_label": "Strike / attack",
-      "icon": "✹",
-      "priority": 91
     }
   ],
   "front_pressure_points": [
@@ -163,21 +163,32 @@
       "lat": 48.28,
       "lon": 37.18,
       "score": 100,
-      "osint": 20,
+      "osint": 22,
       "firms": 0,
       "pressure_type": "osint_activity_cluster",
       "icon": "⚔"
     },
     {
+      "sector": "Crimea",
+      "title": "Crimea pressure axis",
+      "lat": 45.2,
+      "lon": 34.1,
+      "score": 12,
+      "osint": 1,
+      "firms": 0,
+      "pressure_type": "pressure_axis",
+      "icon": "⚑"
+    },
+    {
       "sector": "Zaporizhzhia",
-      "title": "Zaporizhzhia territorial gain axis",
+      "title": "Zaporizhzhia pressure axis",
       "lat": 47.84,
       "lon": 35.14,
-      "score": 33,
+      "score": 4,
       "osint": 0,
-      "firms": 3,
-      "pressure_type": "territorial_gain_axis",
-      "icon": "▲"
+      "firms": 4,
+      "pressure_type": "pressure_axis",
+      "icon": "⚑"
     },
     {
       "sector": "Kurakhove",
@@ -222,22 +233,11 @@
       "firms": 0,
       "pressure_type": "pressure_axis",
       "icon": "⚑"
-    },
-    {
-      "sector": "Bakhmut-Toretsk",
-      "title": "Bakhmut-Toretsk pressure axis",
-      "lat": 48.58,
-      "lon": 37.95,
-      "score": 0,
-      "osint": 0,
-      "firms": 0,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
     }
   ],
   "event_categories": [
     {
-      "category": "Drone / UAV activity",
+      "category": "Missile / rocket strike",
       "count": 4
     },
     {
@@ -245,20 +245,20 @@
       "count": 4
     },
     {
-      "category": "Missile / rocket strike",
-      "count": 2
+      "category": "Drone / UAV activity",
+      "count": 3
     },
     {
       "category": "Strike / attack",
-      "count": 2
+      "count": 1
     }
   ],
-  "ai_summary": "Front activity is assessed as CRITICAL with an FAI value of 86. Russian forces gained approximately 7.79 km², closest to the Zaporizhzhia sector. The main pressure focus is Pokrovsk. The strongest event category is Drone / UAV activity. The system processed 23 OSINT events, 98 short-term FIRMS hotspots and 4 active sectors.",
+  "ai_summary": "Front activity is assessed as HIGH with an FAI value of 65. No measurable net territorial change was detected. The main pressure focus is Pokrovsk. The strongest event category is Missile / rocket strike. The system processed 26 OSINT events, 105 short-term FIRMS hotspots and 5 active sectors.",
   "counts": {
     "priority_osint": 12,
     "pressure_points": 7,
-    "firms_3d": 98,
-    "firms_10d": 388,
+    "firms_3d": 105,
+    "firms_10d": 395,
     "unit_items": 1
   },
   "note": "Dashboard v2 enrichment layer generated from existing OSINT, FIRMS, DeepState territorial delta and front activity data. Kyiv, Moscow/Russia interior and rear-area events are separated from frontline sectors. Moscow/Russia Interior is keyword-based and no longer captures Kharkiv by distance."
