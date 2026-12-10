@@ -1,14 +1,14 @@
 {
-  "updated_utc": "2026-12-09T20:50:46.419829+00:00",
-  "date": "2026-12-09",
+  "updated_utc": "2026-12-10T07:49:19.036436+00:00",
+  "date": "2026-12-10",
   "territorial_sector": {
-    "sector": "Bakhmut-Toretsk",
-    "lat": 48.49627855748987,
-    "lon": 37.70392676363869,
-    "distance_km": 20.4,
-    "change_type": "russian_gain",
-    "area_km2": 1.87,
-    "label": "Russian territorial gain"
+    "sector": "No territorial delta",
+    "lat": null,
+    "lon": null,
+    "distance_km": null,
+    "change_type": "none",
+    "area_km2": 0,
+    "label": "No mapped daily territorial change"
   },
   "priority_osint_events": [
     {
@@ -169,24 +169,13 @@
       "icon": "⚔"
     },
     {
-      "sector": "Bakhmut-Toretsk",
-      "title": "Bakhmut-Toretsk territorial gain axis",
-      "lat": 48.58,
-      "lon": 37.95,
-      "score": 30,
-      "osint": 0,
-      "firms": 0,
-      "pressure_type": "territorial_gain_axis",
-      "icon": "▲"
-    },
-    {
       "sector": "Zaporizhzhia",
       "title": "Zaporizhzhia pressure axis",
       "lat": 47.84,
       "lon": 35.14,
-      "score": 25,
+      "score": 24,
       "osint": 2,
-      "firms": 1,
+      "firms": 0,
       "pressure_type": "pressure_axis",
       "icon": "⚑"
     },
@@ -198,17 +187,6 @@
       "score": 12,
       "osint": 1,
       "firms": 0,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
-    },
-    {
-      "sector": "Kurakhove",
-      "title": "Kurakhove pressure axis",
-      "lat": 47.99,
-      "lon": 37.28,
-      "score": 2,
-      "osint": 0,
-      "firms": 2,
       "pressure_type": "pressure_axis",
       "icon": "⚑"
     },
@@ -228,6 +206,28 @@
       "title": "Lyman pressure axis",
       "lat": 48.99,
       "lon": 37.8,
+      "score": 0,
+      "osint": 0,
+      "firms": 0,
+      "pressure_type": "pressure_axis",
+      "icon": "⚑"
+    },
+    {
+      "sector": "Bakhmut-Toretsk",
+      "title": "Bakhmut-Toretsk pressure axis",
+      "lat": 48.58,
+      "lon": 37.95,
+      "score": 0,
+      "osint": 0,
+      "firms": 0,
+      "pressure_type": "pressure_axis",
+      "icon": "⚑"
+    },
+    {
+      "sector": "Kurakhove",
+      "title": "Kurakhove pressure axis",
+      "lat": 47.99,
+      "lon": 37.28,
       "score": 0,
       "osint": 0,
       "firms": 0,
@@ -257,12 +257,12 @@
       "count": 1
     }
   ],
-  "ai_summary": "Front activity is assessed as HIGH with an FAI value of 69. Russian forces gained approximately 1.87 km², closest to the Bakhmut-Toretsk sector. The main pressure focus is Pokrovsk. The strongest event category is Drone / UAV activity. The system processed 30 OSINT events, 29 short-term FIRMS hotspots and 4 active sectors.",
+  "ai_summary": "Front activity is assessed as HIGH with an FAI value of 61. No measurable net territorial change was detected. The main pressure focus is Pokrovsk. The strongest event category is Drone / UAV activity. The system processed 30 OSINT events, 33 short-term FIRMS hotspots and 3 active sectors.",
   "counts": {
     "priority_osint": 12,
     "pressure_points": 7,
-    "firms_3d": 29,
-    "firms_10d": 370,
+    "firms_3d": 33,
+    "firms_10d": 366,
     "unit_items": 1
   },
   "note": "Dashboard v2 enrichment layer generated from existing OSINT, FIRMS, DeepState territorial delta and front activity data. Kyiv, Moscow/Russia interior and rear-area events are separated from frontline sectors. Moscow/Russia Interior is keyword-based and no longer captures Kharkiv by distance."

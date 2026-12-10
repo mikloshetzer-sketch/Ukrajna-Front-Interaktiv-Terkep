@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-09",
-  "updated_utc": "2026-12-09T20:50:45.044940+00:00",
-  "front_activity_index": 69,
+  "date": "2026-12-10",
+  "updated_utc": "2026-12-10T07:49:18.739684+00:00",
+  "front_activity_index": 61,
   "status": "HIGH",
   "components": {
     "osint_density": 25,
     "firms_activity": 20,
-    "territorial_change": 5.6,
-    "active_sectors": 8,
+    "territorial_change": 0.0,
+    "active_sectors": 6,
     "critical_events": 10
   },
   "counts": {
     "osint": 30,
-    "firms_3d": 29,
-    "firms_10d": 370,
-    "firms_30d": 1310,
+    "firms_3d": 33,
+    "firms_10d": 366,
+    "firms_30d": 1297,
     "critical_events": 7,
-    "active_sectors": 4
+    "active_sectors": 3
   },
   "territorial": {
-    "available": true,
-    "error": null,
-    "previous_file": "deepstatemap_data_20261208.geojson",
-    "current_file": "deepstatemap_data_20261209.geojson",
-    "previous_total_km2": 116793.36,
-    "current_total_km2": 116795.22,
-    "russian_gain_km2": 1.87,
-    "ukrainian_recapture_km2": 0,
-    "net_change_km2": 1.87,
-    "method": "Approximate total area difference between latest two DeepState GeoJSON files"
+    "available": false,
+    "error": "HTTP Error 403: rate limit exceeded",
+    "previous_file": null,
+    "current_file": null,
+    "previous_total_km2": null,
+    "current_total_km2": null,
+    "russian_gain_km2": 0.0,
+    "ukrainian_recapture_km2": 0.0,
+    "net_change_km2": 0.0,
+    "method": "fallback"
   },
   "territorial_hotspot": {
     "sector": "Pokrovsk",
@@ -36,7 +36,7 @@
     "lon": 37.18,
     "zoom": 9,
     "score": 100,
-    "change_km2": 1.87,
+    "change_km2": 0.0,
     "method": "Top classified sector based on OSINT + FIRMS density"
   },
   "top_sectors": [
@@ -49,26 +49,20 @@
     {
       "sector": "Other / Unclassified",
       "osint": 5,
-      "firms": 26,
-      "score": 83
+      "firms": 33,
+      "score": 90
     },
     {
       "sector": "Zaporizhzhia",
       "osint": 2,
-      "firms": 1,
-      "score": 25
+      "firms": 0,
+      "score": 24
     },
     {
       "sector": "Crimea",
       "osint": 1,
       "firms": 0,
       "score": 12
-    },
-    {
-      "sector": "Kurakhove",
-      "osint": 0,
-      "firms": 2,
-      "score": 2
     },
     {
       "sector": "Kupiansk",
@@ -84,6 +78,12 @@
     },
     {
       "sector": "Bakhmut-Toretsk",
+      "osint": 0,
+      "firms": 0,
+      "score": 0
+    },
+    {
+      "sector": "Kurakhove",
       "osint": 0,
       "firms": 0,
       "score": 0
