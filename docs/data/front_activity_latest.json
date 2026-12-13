@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-12",
-  "updated_utc": "2026-12-12T09:51:15.682576+00:00",
-  "front_activity_index": 76,
+  "date": "2026-12-13",
+  "updated_utc": "2026-12-13T07:22:19.811635+00:00",
+  "front_activity_index": 79,
   "status": "HIGH",
   "components": {
     "osint_density": 25,
     "firms_activity": 20,
-    "territorial_change": 10.6,
-    "active_sectors": 10,
+    "territorial_change": 18.5,
+    "active_sectors": 6,
     "critical_events": 10
   },
   "counts": {
-    "osint": 40,
-    "firms_3d": 31,
-    "firms_10d": 291,
-    "firms_30d": 1244,
-    "critical_events": 11,
-    "active_sectors": 5
+    "osint": 27,
+    "firms_3d": 39,
+    "firms_10d": 266,
+    "firms_30d": 1205,
+    "critical_events": 7,
+    "active_sectors": 3
   },
   "territorial": {
     "available": true,
     "error": null,
-    "previous_file": "deepstatemap_data_20261210.geojson",
-    "current_file": "deepstatemap_data_20261211.geojson",
-    "previous_total_km2": 116795.22,
-    "current_total_km2": 116798.77,
-    "russian_gain_km2": 3.55,
+    "previous_file": "deepstatemap_data_20261211.geojson",
+    "current_file": "deepstatemap_data_20261212.geojson",
+    "previous_total_km2": 116798.77,
+    "current_total_km2": 116804.93,
+    "russian_gain_km2": 6.16,
     "ukrainian_recapture_km2": 0,
-    "net_change_km2": 3.55,
+    "net_change_km2": 6.16,
     "method": "Approximate total area difference between latest two DeepState GeoJSON files"
   },
   "territorial_hotspot": {
@@ -36,42 +36,30 @@
     "lon": 37.18,
     "zoom": 9,
     "score": 100,
-    "change_km2": 3.55,
+    "change_km2": 6.16,
     "method": "Top classified sector based on OSINT + FIRMS density"
   },
   "top_sectors": [
     {
       "sector": "Pokrovsk",
-      "osint": 24,
+      "osint": 23,
       "firms": 0,
       "score": 100
     },
     {
       "sector": "Other / Unclassified",
-      "osint": 9,
-      "firms": 31,
-      "score": 100
-    },
-    {
-      "sector": "Zaporizhzhia",
-      "osint": 3,
-      "firms": 0,
-      "score": 36
-    },
-    {
-      "sector": "Kharkiv",
       "osint": 2,
-      "firms": 0,
-      "score": 24
+      "firms": 39,
+      "score": 59
     },
     {
-      "sector": "Kurakhove",
+      "sector": "Kherson-Dnipro",
       "osint": 1,
       "firms": 0,
       "score": 12
     },
     {
-      "sector": "Kherson-Dnipro",
+      "sector": "Kharkiv",
       "osint": 1,
       "firms": 0,
       "score": 12
@@ -87,13 +75,30 @@
       "osint": 0,
       "firms": 0,
       "score": 0
+    },
+    {
+      "sector": "Bakhmut-Toretsk",
+      "osint": 0,
+      "firms": 0,
+      "score": 0
+    },
+    {
+      "sector": "Kurakhove",
+      "osint": 0,
+      "firms": 0,
+      "score": 0
     }
   ],
   "top_events": [
     {
-      "title": "Reported military-related update near Donyeck",
+      "title": "Reported rear-area strike near Harkiv",
       "source": "forrás nélkül",
-      "sector": "Kurakhove"
+      "sector": "Kharkiv"
+    },
+    {
+      "title": "Reported rear-area strike near Herszon",
+      "source": "forrás nélkül",
+      "sector": "Kherson-Dnipro"
     },
     {
       "title": "It never reached the power plant: Ukrainian pilot SMITH downs a jet-powered Geran-5 with an air-to-air missile",
@@ -112,11 +117,6 @@
     },
     {
       "title": "“Allies” unwilling to fight for Putin: why the CSTO has not become Russia’s backbone in the war against Ukraine",
-      "source": "forrás nélkül",
-      "sector": "Pokrovsk"
-    },
-    {
-      "title": "No runway needed: the US is developing a new autonomous fighter",
       "source": "forrás nélkül",
       "sector": "Pokrovsk"
     }

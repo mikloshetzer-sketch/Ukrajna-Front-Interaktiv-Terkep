@@ -1,52 +1,16 @@
 {
-  "updated_utc": "2026-12-12T09:51:16.740581+00:00",
-  "date": "2026-12-12",
+  "updated_utc": "2026-12-13T07:22:20.944222+00:00",
+  "date": "2026-12-13",
   "territorial_sector": {
-    "sector": "Pokrovsk",
-    "lat": 48.40764295384616,
-    "lon": 37.15115717692308,
-    "distance_km": 14.4,
+    "sector": "Kharkiv",
+    "lat": 50.32361254615384,
+    "lon": 36.236617469230765,
+    "distance_km": 37.1,
     "change_type": "russian_gain",
-    "area_km2": 3.55,
+    "area_km2": 6.41,
     "label": "Russian territorial gain"
   },
   "priority_osint_events": [
-    {
-      "title": "Reported drone strike near Moszkva",
-      "source": "forrás nélkül",
-      "sector": "Moscow / Russia Interior",
-      "lat": 55.755,
-      "lon": 37.617,
-      "distance_to_sector_km": 0,
-      "event_type": "drone",
-      "event_label": "Drone / UAV activity",
-      "icon": "🛩",
-      "priority": 106
-    },
-    {
-      "title": "Reported drone strike near Kijev",
-      "source": "forrás nélkül",
-      "sector": "Kyiv Area",
-      "lat": 50.45,
-      "lon": 30.523,
-      "distance_to_sector_km": 0,
-      "event_type": "drone",
-      "event_label": "Drone / UAV activity",
-      "icon": "🛩",
-      "priority": 106
-    },
-    {
-      "title": "Reported missile strike near Kijev",
-      "source": "forrás nélkül",
-      "sector": "Kyiv Area",
-      "lat": 50.45,
-      "lon": 30.523,
-      "distance_to_sector_km": 0,
-      "event_type": "missile",
-      "event_label": "Missile / rocket strike",
-      "icon": "☄",
-      "priority": 104
-    },
     {
       "title": "Three workshops destroyed, one damaged: Ukraine strikes the plant that makes Russia’s Molniya drones",
       "source": "forrás nélkül",
@@ -120,18 +84,6 @@
       "priority": 101
     },
     {
-      "title": "Reported missile strike near Zaporizzsja",
-      "source": "forrás nélkül",
-      "sector": "Zaporizhzhia",
-      "lat": 47.838,
-      "lon": 35.139,
-      "distance_to_sector_km": 0.2,
-      "event_type": "missile",
-      "event_label": "Missile / rocket strike",
-      "icon": "☄",
-      "priority": 101
-    },
-    {
       "title": "Reported ground assault or offensive activity near Kijev",
       "source": "forrás nélkül",
       "sector": "Kyiv Area",
@@ -154,52 +106,78 @@
       "event_label": "Logistics / infrastructure strike",
       "icon": "⛓",
       "priority": 97
+    },
+    {
+      "title": "Russian Offensive Campaign Assessment, December 11, 2026",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk",
+      "lat": 48.5,
+      "lon": 36.5,
+      "distance_to_sector_km": 55.9,
+      "event_type": "frontline",
+      "event_label": "Frontline pressure",
+      "icon": "⚔",
+      "priority": 95
+    },
+    {
+      "title": "Russian Offensive Campaign Assessment, December 10, 2026",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk",
+      "lat": 48.5,
+      "lon": 36.5,
+      "distance_to_sector_km": 55.9,
+      "event_type": "frontline",
+      "event_label": "Frontline pressure",
+      "icon": "⚔",
+      "priority": 95
+    },
+    {
+      "title": "Russian Offensive Campaign Assessment, December 9, 2026",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk",
+      "lat": 48.5,
+      "lon": 36.5,
+      "distance_to_sector_km": 55.9,
+      "event_type": "frontline",
+      "event_label": "Frontline pressure",
+      "icon": "⚔",
+      "priority": 95
+    },
+    {
+      "title": "Reported rear-area strike near Harkiv",
+      "source": "forrás nélkül",
+      "sector": "Kharkiv",
+      "lat": 49.993,
+      "lon": 36.23,
+      "distance_to_sector_km": 0.3,
+      "event_type": "strike",
+      "event_label": "Strike / attack",
+      "icon": "✹",
+      "priority": 91
     }
   ],
   "front_pressure_points": [
     {
       "sector": "Pokrovsk",
-      "title": "Pokrovsk territorial gain axis",
+      "title": "Pokrovsk OSINT activity cluster",
       "lat": 48.28,
       "lon": 37.18,
-      "score": 130,
-      "osint": 24,
-      "firms": 0,
-      "pressure_type": "territorial_gain_axis",
-      "icon": "▲"
-    },
-    {
-      "sector": "Zaporizhzhia",
-      "title": "Zaporizhzhia OSINT activity cluster",
-      "lat": 47.84,
-      "lon": 35.14,
-      "score": 36,
-      "osint": 3,
+      "score": 100,
+      "osint": 23,
       "firms": 0,
       "pressure_type": "osint_activity_cluster",
       "icon": "⚔"
     },
     {
       "sector": "Kharkiv",
-      "title": "Kharkiv pressure axis",
+      "title": "Kharkiv territorial gain axis",
       "lat": 49.99,
       "lon": 36.23,
-      "score": 24,
-      "osint": 2,
-      "firms": 0,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
-    },
-    {
-      "sector": "Kurakhove",
-      "title": "Kurakhove pressure axis",
-      "lat": 47.99,
-      "lon": 37.28,
-      "score": 12,
+      "score": 42,
       "osint": 1,
       "firms": 0,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
+      "pressure_type": "territorial_gain_axis",
+      "icon": "▲"
     },
     {
       "sector": "Kherson-Dnipro",
@@ -233,32 +211,58 @@
       "firms": 0,
       "pressure_type": "pressure_axis",
       "icon": "⚑"
+    },
+    {
+      "sector": "Bakhmut-Toretsk",
+      "title": "Bakhmut-Toretsk pressure axis",
+      "lat": 48.58,
+      "lon": 37.95,
+      "score": 0,
+      "osint": 0,
+      "firms": 0,
+      "pressure_type": "pressure_axis",
+      "icon": "⚑"
+    },
+    {
+      "sector": "Kurakhove",
+      "title": "Kurakhove pressure axis",
+      "lat": 47.99,
+      "lon": 37.28,
+      "score": 0,
+      "osint": 0,
+      "firms": 0,
+      "pressure_type": "pressure_axis",
+      "icon": "⚑"
     }
   ],
   "event_categories": [
     {
       "category": "Drone / UAV activity",
-      "count": 6
-    },
-    {
-      "category": "Missile / rocket strike",
       "count": 4
     },
     {
       "category": "Frontline pressure",
-      "count": 1
+      "count": 4
+    },
+    {
+      "category": "Missile / rocket strike",
+      "count": 2
     },
     {
       "category": "Logistics / infrastructure strike",
       "count": 1
+    },
+    {
+      "category": "Strike / attack",
+      "count": 1
     }
   ],
-  "ai_summary": "Front activity is assessed as HIGH with an FAI value of 76. Russian forces gained approximately 3.55 km², closest to the Pokrovsk sector. The main pressure focus is Pokrovsk. The strongest event category is Drone / UAV activity. The system processed 40 OSINT events, 31 short-term FIRMS hotspots and 5 active sectors.",
+  "ai_summary": "Front activity is assessed as HIGH with an FAI value of 79. Russian forces gained approximately 6.16 km², closest to the Kharkiv sector. The main pressure focus is Pokrovsk. The strongest event category is Drone / UAV activity. The system processed 27 OSINT events, 39 short-term FIRMS hotspots and 3 active sectors.",
   "counts": {
     "priority_osint": 12,
     "pressure_points": 7,
-    "firms_3d": 31,
-    "firms_10d": 291,
+    "firms_3d": 39,
+    "firms_10d": 266,
     "unit_items": 1
   },
   "note": "Dashboard v2 enrichment layer generated from existing OSINT, FIRMS, DeepState territorial delta and front activity data. Kyiv, Moscow/Russia interior and rear-area events are separated from frontline sectors. Moscow/Russia Interior is keyword-based and no longer captures Kharkiv by distance."
