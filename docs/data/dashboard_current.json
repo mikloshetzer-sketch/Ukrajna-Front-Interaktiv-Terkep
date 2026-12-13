@@ -1,71 +1,71 @@
 {
   "schema_version": "1.3.0",
   "dataset": "ukraine_conflict_dashboard_current",
-  "generated_at": "2026-12-12T22:14:42.158789Z",
-  "latest_data_at": "2026-12-12T09:51:16.236815Z",
+  "generated_at": "2026-12-13T13:30:31.800304Z",
+  "latest_data_at": "2026-12-13T07:40:23.429763Z",
   "periods": {
     "1": {
       "days": 1,
-      "start_at": "2026-12-11T22:14:42.158789Z",
-      "end_at": "2026-12-12T22:14:42.158789Z",
+      "start_at": "2026-12-12T13:30:31.800304Z",
+      "end_at": "2026-12-13T13:30:31.800304Z",
       "ru_gain_km2": 6.41,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 6.41,
-      "firms_count": 11,
-      "conflict_index": -11,
-      "osint_events": 4,
+      "firms_count": 21,
+      "conflict_index": 0,
+      "osint_events": 0,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
-        "osint": "fresh"
+        "osint": "delayed"
       }
     },
     "7": {
       "days": 7,
-      "start_at": "2026-12-05T22:14:42.158789Z",
-      "end_at": "2026-12-12T22:14:42.158789Z",
+      "start_at": "2026-12-06T13:30:31.800304Z",
+      "end_at": "2026-12-13T13:30:31.800304Z",
       "ru_gain_km2": 22.28,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 22.28,
-      "firms_count": 190,
+      "firms_count": 161,
       "conflict_index": -67,
       "osint_events": 27,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
-        "osint": "fresh"
+        "osint": "delayed"
       }
     },
     "30": {
       "days": 30,
-      "start_at": "2026-11-12T22:14:42.158789Z",
-      "end_at": "2026-12-12T22:14:42.158789Z",
+      "start_at": "2026-11-13T13:30:31.800304Z",
+      "end_at": "2026-12-13T13:30:31.800304Z",
       "ru_gain_km2": 117.39,
       "ua_recapture_km2": 181.8,
       "net_change_km2": -64.41,
-      "firms_count": 1244,
+      "firms_count": 1205,
       "conflict_index": -67,
       "osint_events": 27,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
-        "osint": "fresh"
+        "osint": "delayed"
       }
     },
     "90": {
       "days": 90,
-      "start_at": "2026-09-13T22:14:42.158789Z",
-      "end_at": "2026-12-12T22:14:42.158789Z",
+      "start_at": "2026-09-14T13:30:31.800304Z",
+      "end_at": "2026-12-13T13:30:31.800304Z",
       "ru_gain_km2": 0.0,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 0.0,
-      "firms_count": 1244,
+      "firms_count": 1205,
       "conflict_index": -67,
       "osint_events": 27,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
-        "osint": "fresh"
+        "osint": "delayed"
       }
     }
   },
@@ -75,17 +75,17 @@
         "id": "kupiansk_lyman",
         "name": "Kupjanszk–Liman",
         "sub": "északi hadműveleti nyomás",
-        "score": 56,
-        "risk": "ELEVATED",
+        "score": 40,
+        "risk": "MODERATE",
         "ru_gain_km2": 6.41,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
-        "osint_events": 1,
+        "osint_events": 0,
         "components": {
           "territorial": 35.0,
           "firms": 0.0,
-          "osint": 14.1,
-          "activity_baseline": 7
+          "osint": 0.0,
+          "activity_baseline": 5
         }
       },
       {
@@ -96,29 +96,12 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 2,
+        "firms_count": 3,
+        "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 25.0,
-          "activity_baseline": 5
-        }
-      },
-      {
-        "id": "kherson",
-        "name": "Herszon",
-        "sub": "alacsonyabb területi dinamika",
-        "score": 19,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 1,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 14.1,
+          "firms": 25.0,
+          "osint": 0.0,
           "activity_baseline": 5
         }
       },
@@ -126,6 +109,23 @@
         "id": "south_donetsk",
         "name": "Dél-Donyeck",
         "sub": "szakaszos területi mozgás",
+        "score": 3,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 0,
+        "osint_events": 0,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.0,
+          "osint": 0.0,
+          "activity_baseline": 3
+        }
+      },
+      {
+        "id": "kherson",
+        "name": "Herszon",
+        "sub": "alacsonyabb területi dinamika",
         "score": 3,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
@@ -238,7 +238,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 29.1,
-          "firms": 0.7,
+          "firms": 0.6,
           "osint": 0.0,
           "activity_baseline": 7
         }
@@ -251,7 +251,7 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 38,
+        "firms_count": 39,
         "osint_events": 2,
         "components": {
           "territorial": 0.0,
@@ -295,36 +295,36 @@
         }
       },
       {
-        "id": "kherson",
-        "name": "Herszon",
-        "sub": "alacsonyabb területi dinamika",
-        "score": 9,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 1,
-        "osint_events": 1,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.7,
-          "osint": 0.9,
-          "activity_baseline": 7
-        }
-      },
-      {
         "id": "zaporizhzhia",
         "name": "Zaporizzsja",
         "sub": "korlátozott, de növekvő aktivitás",
-        "score": 8,
+        "score": 7,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 4,
+        "firms_count": 3,
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 2.6,
+          "firms": 1.9,
           "osint": 0.0,
+          "activity_baseline": 5
+        }
+      },
+      {
+        "id": "kherson",
+        "name": "Herszon",
+        "sub": "alacsonyabb területi dinamika",
+        "score": 6,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 0,
+        "osint_events": 1,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.0,
+          "osint": 0.9,
           "activity_baseline": 5
         }
       },
@@ -372,7 +372,7 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 214,
+        "firms_count": 177,
         "osint_events": 2,
         "components": {
           "territorial": 0.0,
@@ -393,7 +393,7 @@
         "osint_events": 1,
         "components": {
           "territorial": 9.1,
-          "firms": 0.2,
+          "firms": 0.3,
           "osint": 0.9,
           "activity_baseline": 9
         }
@@ -410,7 +410,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 6.2,
-          "firms": 0.7,
+          "firms": 0.8,
           "osint": 0.0,
           "activity_baseline": 7
         }
@@ -427,7 +427,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 6.2,
-          "firms": 0.5,
+          "firms": 0.6,
           "osint": 0.0,
           "activity_baseline": 7
         }
@@ -461,7 +461,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 0.6,
+          "firms": 0.7,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -493,7 +493,7 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 214,
+        "firms_count": 177,
         "osint_events": 2,
         "components": {
           "territorial": 0.0,
@@ -548,7 +548,7 @@
         "osint_events": 1,
         "components": {
           "territorial": 0.0,
-          "firms": 0.2,
+          "firms": 0.3,
           "osint": 0.9,
           "activity_baseline": 7
         }
@@ -565,7 +565,24 @@
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 0.7,
+          "firms": 0.8,
+          "osint": 0.0,
+          "activity_baseline": 5
+        }
+      },
+      {
+        "id": "kostiantynivka_chasiv_yar",
+        "name": "Kostiantynivka–Csasziv Jar",
+        "sub": "védelmi csomópontok térsége",
+        "score": 6,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 4,
+        "osint_events": 0,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.6,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -582,24 +599,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 0.6,
-          "osint": 0.0,
-          "activity_baseline": 5
-        }
-      },
-      {
-        "id": "kostiantynivka_chasiv_yar",
-        "name": "Kostiantynivka–Csasziv Jar",
-        "sub": "védelmi csomópontok térsége",
-        "score": 5,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 4,
-        "osint_events": 0,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.5,
+          "firms": 0.7,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -624,7 +624,8 @@
     ]
   },
   "events": {
-    "24": [
+    "24": [],
+    "48": [
       {
         "id": "territorial-2026-12-12T00:00:00+00:00-0",
         "kind": "territorial",
@@ -641,7 +642,7 @@
         "priority": 106.41
       }
     ],
-    "48": [
+    "72": [
       {
         "id": "territorial-2026-12-12T00:00:00+00:00-1",
         "kind": "territorial",
@@ -704,85 +705,21 @@
         "note": "A shared striving for freedom: Tbilisi hosts an evening of solidarity with Ukraine on the 35th anniversary of its Armed Forces",
         "priority": 90
       }
-    ],
-    "72": [
-      {
-        "id": "territorial-2026-12-12T00:00:00+00:00-1",
-        "kind": "territorial",
-        "type": "Orosz területi nyereség",
-        "title": "Kupjanszk–Liman",
-        "value": "6.41 km²",
-        "value_numeric": 6.41,
-        "time": "2026-12-12T00:00:00Z",
-        "class_name": "",
-        "confidence": "Magas",
-        "source": "Területi delta",
-        "sector_id": "kupiansk_lyman",
-        "note": "A gördülő frontgeometria a küszöbértéket meghaladó területi változást azonosított.",
-        "priority": 106.41
-      },
-      {
-        "id": "territorial-2026-12-11T00:00:00+00:00-0",
-        "kind": "territorial",
-        "type": "Orosz területi nyereség",
-        "title": "Kostiantynivka–Csasziv Jar",
-        "value": "3.55 km²",
-        "value_numeric": 3.55,
-        "time": "2026-12-11T00:00:00Z",
-        "class_name": "",
-        "confidence": "Magas",
-        "source": "Területi delta",
-        "sector_id": "kostiantynivka_chasiv_yar",
-        "note": "A gördülő frontgeometria a küszöbértéket meghaladó területi változást azonosított.",
-        "priority": 103.55
-      },
-      {
-        "id": "osint-2026-12-10T00:00:00+00:00-10",
-        "kind": "osint",
-        "type": "General Military Update",
-        "title": "How Russia is repeating the Soviet regime’s crimes against Ukrainians: Ukraine’s Defence Ministry recalls the Genocide Convention",
-        "value": "8/10",
-        "value_numeric": 8,
-        "time": "2026-12-10T00:00:00Z",
-        "class_name": "strike",
-        "confidence": "Közepes",
-        "source": "ArmyInform",
-        "sector_id": "pokrovsk",
-        "url": "https://armyinform.com.ua/en/2026/12/10/how-russia-is-repeating-the-soviet-regimes-crimes-against-ukrainians-ukraines-defence-ministry-recalls-the-genocide-convention/",
-        "note": "How Russia is repeating the Soviet regime’s crimes against Ukrainians: Ukraine’s Defence Ministry recalls the Genocide Convention",
-        "priority": 90
-      },
-      {
-        "id": "osint-2026-12-10T00:00:00+00:00-11",
-        "kind": "osint",
-        "type": "General Military Update",
-        "title": "“Flares and manoeuvres are useless here”: a Ukrainian air defender on the Swedish RBS 70 that has downed two Russian Ka-52s",
-        "value": "8/10",
-        "value_numeric": 8,
-        "time": "2026-12-10T00:00:00Z",
-        "class_name": "strike",
-        "confidence": "Közepes",
-        "source": "ArmyInform",
-        "sector_id": "pokrovsk",
-        "url": "https://armyinform.com.ua/en/2026/12/10/flares-and-manoeuvres-are-useless-here-a-ukrainian-air-defender-on-the-swedish-rbs-70-that-has-downed-two-russian-ka-52s/",
-        "note": "“Flares and manoeuvres are useless here”: a Ukrainian air defender on the Swedish RBS 70 that has downed two Russian Ka-52s",
-        "priority": 90
-      }
     ]
   },
   "freshness": {
-    "overall": "fresh",
-    "worst_source": "territorial",
-    "worst_status": "fresh",
-    "message_hu": "Minden elsődleges adatforrás friss.",
+    "overall": "partial",
+    "worst_source": "osint",
+    "worst_status": "delayed",
+    "message_hu": "A dashboard részben friss; egy vagy több forrás késik.",
     "sources": {
       "territorial": {
         "source": "territorial",
         "path": "data/territorial_delta_30days.geojson",
         "exists": true,
-        "updated_at": "2026-12-12T22:14:40.107067Z",
-        "latest_record_at": "2026-12-12T09:51:16.236815Z",
-        "age_hours": 12.4,
+        "updated_at": "2026-12-13T13:30:30.403992Z",
+        "latest_record_at": "2026-12-13T07:40:23.429763Z",
+        "age_hours": 5.8,
         "status": "fresh",
         "record_count": 69,
         "note": "A 90 napos ablakhoz a windows összesítő is elérhető."
@@ -791,11 +728,11 @@
         "source": "firms",
         "path": "data/firms_30.json",
         "exists": true,
-        "updated_at": "2026-12-12T09:31:45.797542Z",
-        "latest_record_at": "2026-12-11T23:05:00Z",
-        "age_hours": 23.2,
+        "updated_at": "2026-12-13T04:23:18.001228Z",
+        "latest_record_at": "2026-12-13T00:28:00Z",
+        "age_hours": 13.0,
         "status": "fresh",
-        "record_count": 1244,
+        "record_count": 1205,
         "note": ""
       },
       "osint": {
@@ -804,14 +741,20 @@
         "exists": true,
         "updated_at": "2026-12-12T20:40:48.857176Z",
         "latest_record_at": "2026-12-12T00:00:00Z",
-        "age_hours": 22.2,
-        "status": "fresh",
+        "age_hours": 37.5,
+        "status": "delayed",
         "record_count": 27,
-        "note": ""
+        "note": "A forrás késik; az aktuális rövid időablakok hiányosak lehetnek."
       }
     }
   },
-  "warnings": [],
+  "warnings": [
+    {
+      "source": "osint",
+      "status": "delayed",
+      "message": "A forrás késik; az aktuális rövid időablakok hiányosak lehetnek."
+    }
+  ],
   "methodology": {
     "rolling_windows": [
       1,
