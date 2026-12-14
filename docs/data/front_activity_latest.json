@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-13",
-  "updated_utc": "2026-12-13T07:40:22.935155+00:00",
-  "front_activity_index": 79,
-  "status": "HIGH",
+  "date": "2026-12-14",
+  "updated_utc": "2026-12-14T08:08:11.880576+00:00",
+  "front_activity_index": 59,
+  "status": "ELEVATED",
   "components": {
     "osint_density": 25,
     "firms_activity": 20,
-    "territorial_change": 18.5,
-    "active_sectors": 6,
+    "territorial_change": 0.0,
+    "active_sectors": 4,
     "critical_events": 10
   },
   "counts": {
-    "osint": 27,
+    "osint": 30,
     "firms_3d": 39,
     "firms_10d": 266,
     "firms_30d": 1205,
-    "critical_events": 7,
-    "active_sectors": 3
+    "critical_events": 8,
+    "active_sectors": 2
   },
   "territorial": {
-    "available": true,
-    "error": null,
-    "previous_file": "deepstatemap_data_20261211.geojson",
-    "current_file": "deepstatemap_data_20261212.geojson",
-    "previous_total_km2": 116798.77,
-    "current_total_km2": 116804.93,
-    "russian_gain_km2": 6.16,
-    "ukrainian_recapture_km2": 0,
-    "net_change_km2": 6.16,
-    "method": "Approximate total area difference between latest two DeepState GeoJSON files"
+    "available": false,
+    "error": "HTTP Error 403: rate limit exceeded",
+    "previous_file": null,
+    "current_file": null,
+    "previous_total_km2": null,
+    "current_total_km2": null,
+    "russian_gain_km2": 0.0,
+    "ukrainian_recapture_km2": 0.0,
+    "net_change_km2": 0.0,
+    "method": "fallback"
   },
   "territorial_hotspot": {
     "sector": "Pokrovsk",
@@ -36,7 +36,7 @@
     "lon": 37.18,
     "zoom": 9,
     "score": 100,
-    "change_km2": 6.16,
+    "change_km2": 0.0,
     "method": "Top classified sector based on OSINT + FIRMS density"
   },
   "top_sectors": [
@@ -48,18 +48,12 @@
     },
     {
       "sector": "Other / Unclassified",
-      "osint": 2,
+      "osint": 6,
       "firms": 39,
-      "score": 59
+      "score": 100
     },
     {
-      "sector": "Kherson-Dnipro",
-      "osint": 1,
-      "firms": 0,
-      "score": 12
-    },
-    {
-      "sector": "Kharkiv",
+      "sector": "Zaporizhzhia",
       "osint": 1,
       "firms": 0,
       "score": 12
@@ -87,18 +81,29 @@
       "osint": 0,
       "firms": 0,
       "score": 0
+    },
+    {
+      "sector": "Velyka Novosilka",
+      "osint": 0,
+      "firms": 0,
+      "score": 0
     }
   ],
   "top_events": [
     {
-      "title": "Reported rear-area strike near Harkiv",
+      "title": "Reported rear-area strike near Zaporizzsja",
       "source": "forrás nélkül",
-      "sector": "Kharkiv"
+      "sector": "Zaporizhzhia"
     },
     {
-      "title": "Reported rear-area strike near Herszon",
+      "title": "Reported drone strike near Odessza",
       "source": "forrás nélkül",
-      "sector": "Kherson-Dnipro"
+      "sector": "Other / Unclassified"
+    },
+    {
+      "title": "Russian Offensive Campaign Assessment, December 12, 2026",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk"
     },
     {
       "title": "It never reached the power plant: Ukrainian pilot SMITH downs a jet-powered Geran-5 with an air-to-air missile",
@@ -112,11 +117,6 @@
     },
     {
       "title": "Ukraine’s defence industry enters new markets: Defence Ministry discusses cooperation with Cyprus",
-      "source": "forrás nélkül",
-      "sector": "Pokrovsk"
-    },
-    {
-      "title": "“Allies” unwilling to fight for Putin: why the CSTO has not become Russia’s backbone in the war against Ukraine",
       "source": "forrás nélkül",
       "sector": "Pokrovsk"
     }
