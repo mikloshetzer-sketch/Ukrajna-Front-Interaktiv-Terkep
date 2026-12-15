@@ -1,71 +1,71 @@
 {
   "schema_version": "1.3.0",
   "dataset": "ukraine_conflict_dashboard_current",
-  "generated_at": "2026-12-15T01:51:12.485166Z",
-  "latest_data_at": "2026-12-14T11:36:00Z",
+  "generated_at": "2026-12-15T23:12:11.751579Z",
+  "latest_data_at": "2026-12-15T14:17:07.994640Z",
   "periods": {
     "1": {
       "days": 1,
-      "start_at": "2026-12-14T01:51:12.485166Z",
-      "end_at": "2026-12-15T01:51:12.485166Z",
+      "start_at": "2026-12-14T23:12:11.751579Z",
+      "end_at": "2026-12-15T23:12:11.751579Z",
       "ru_gain_km2": 3.46,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 3.46,
-      "firms_count": 1,
+      "firms_count": 11,
       "conflict_index": 0,
       "osint_events": 0,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
-        "osint": "fresh"
+        "osint": "delayed"
       }
     },
     "7": {
       "days": 7,
-      "start_at": "2026-12-08T01:51:12.485166Z",
-      "end_at": "2026-12-15T01:51:12.485166Z",
+      "start_at": "2026-12-08T23:12:11.751579Z",
+      "end_at": "2026-12-15T23:12:11.751579Z",
       "ru_gain_km2": 16.84,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 16.84,
-      "firms_count": 144,
+      "firms_count": 174,
       "conflict_index": -66,
       "osint_events": 25,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
-        "osint": "fresh"
+        "osint": "delayed"
       }
     },
     "30": {
       "days": 30,
-      "start_at": "2026-11-15T01:51:12.485166Z",
-      "end_at": "2026-12-15T01:51:12.485166Z",
+      "start_at": "2026-11-15T23:12:11.751579Z",
+      "end_at": "2026-12-15T23:12:11.751579Z",
       "ru_gain_km2": 120.84,
       "ua_recapture_km2": 181.8,
       "net_change_km2": -60.96,
-      "firms_count": 1195,
+      "firms_count": 1192,
       "conflict_index": -66,
       "osint_events": 25,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
-        "osint": "fresh"
+        "osint": "delayed"
       }
     },
     "90": {
       "days": 90,
-      "start_at": "2026-09-16T01:51:12.485166Z",
-      "end_at": "2026-12-15T01:51:12.485166Z",
+      "start_at": "2026-09-16T23:12:11.751579Z",
+      "end_at": "2026-12-15T23:12:11.751579Z",
       "ru_gain_km2": 0.0,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 0.0,
-      "firms_count": 1210,
+      "firms_count": 1192,
       "conflict_index": -66,
       "osint_events": 25,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
-        "osint": "fresh"
+        "osint": "delayed"
       }
     }
   },
@@ -96,7 +96,7 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 1,
+        "firms_count": 2,
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
@@ -234,7 +234,7 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 46,
+        "firms_count": 48,
         "osint_events": 2,
         "components": {
           "territorial": 0.0,
@@ -372,7 +372,7 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 177,
+        "firms_count": 170,
         "osint_events": 2,
         "components": {
           "territorial": 0.0,
@@ -410,7 +410,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 6.2,
-          "firms": 0.8,
+          "firms": 0.9,
           "osint": 0.0,
           "activity_baseline": 7
         }
@@ -493,7 +493,7 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 184,
+        "firms_count": 170,
         "osint_events": 2,
         "components": {
           "territorial": 0.0,
@@ -548,7 +548,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 0.8,
+          "firms": 0.9,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -565,7 +565,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 0.5,
+          "firms": 0.6,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -756,18 +756,18 @@
     ]
   },
   "freshness": {
-    "overall": "fresh",
-    "worst_source": "territorial",
-    "worst_status": "fresh",
-    "message_hu": "Minden elsődleges adatforrás friss.",
+    "overall": "partial",
+    "worst_source": "osint",
+    "worst_status": "delayed",
+    "message_hu": "A dashboard részben friss; egy vagy több forrás késik.",
     "sources": {
       "territorial": {
         "source": "territorial",
         "path": "data/territorial_delta_30days.geojson",
         "exists": true,
-        "updated_at": "2026-12-15T01:51:09.025985Z",
-        "latest_record_at": "2026-12-14T08:08:12.129404Z",
-        "age_hours": 17.7,
+        "updated_at": "2026-12-15T23:12:09.801860Z",
+        "latest_record_at": "2026-12-15T14:17:07.994640Z",
+        "age_hours": 8.9,
         "status": "fresh",
         "record_count": 70,
         "note": "A 90 napos ablakhoz a windows összesítő is elérhető."
@@ -776,11 +776,11 @@
         "source": "firms",
         "path": "data/firms_30.json",
         "exists": true,
-        "updated_at": "2026-12-14T14:00:28.890721Z",
-        "latest_record_at": "2026-12-14T11:36:00Z",
-        "age_hours": 14.3,
+        "updated_at": "2026-12-15T13:54:41.223304Z",
+        "latest_record_at": "2026-12-15T11:17:00Z",
+        "age_hours": 11.9,
         "status": "fresh",
-        "record_count": 1210,
+        "record_count": 1192,
         "note": ""
       },
       "osint": {
@@ -789,14 +789,20 @@
         "exists": true,
         "updated_at": "2026-12-14T22:25:44.617940Z",
         "latest_record_at": "2026-12-14T00:00:00Z",
-        "age_hours": 25.9,
-        "status": "fresh",
+        "age_hours": 47.2,
+        "status": "delayed",
         "record_count": 25,
-        "note": ""
+        "note": "A forrás késik; az aktuális rövid időablakok hiányosak lehetnek."
       }
     }
   },
-  "warnings": [],
+  "warnings": [
+    {
+      "source": "osint",
+      "status": "delayed",
+      "message": "A forrás késik; az aktuális rövid időablakok hiányosak lehetnek."
+    }
+  ],
   "methodology": {
     "rolling_windows": [
       1,
