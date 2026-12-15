@@ -1,14 +1,77 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "updated_utc": "2026-12-14T08:08:12.129404+00:00",
-    "error": "HTTP Error 403: rate limit exceeded",
-    "previous_file": null,
-    "current_file": null,
-    "russian_gain_km2": 0,
+    "updated_utc": "2026-12-15T14:17:07.994640+00:00",
+    "previous_file": "deepstatemap_data_20261213.geojson",
+    "current_file": "deepstatemap_data_20261214.geojson",
+    "russian_gain_km2": 3.46,
     "ukrainian_recapture_km2": 0,
-    "net_change_km2": 0,
-    "method": "territorial delta build failed"
+    "net_change_km2": 3.46,
+    "method": "Shapely geometric difference between the latest two DeepState GeoJSON files. Area is approximate."
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 3.46
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.2663949,
+              48.4720843
+            ],
+            [
+              37.265861,
+              48.4801106
+            ],
+            [
+              37.3038648,
+              48.4852063
+            ],
+            [
+              37.31466,
+              48.4822798
+            ],
+            [
+              37.3156572,
+              48.4796434
+            ],
+            [
+              37.3469855,
+              48.4783348
+            ],
+            [
+              37.2983194,
+              48.479302
+            ],
+            [
+              37.2830743,
+              48.4769316
+            ],
+            [
+              37.2812055,
+              48.4730304
+            ],
+            [
+              37.2744441,
+              48.4683888
+            ],
+            [
+              37.2497641,
+              48.4621205
+            ],
+            [
+              37.2663949,
+              48.4720843
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }
