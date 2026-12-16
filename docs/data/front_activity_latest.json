@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-15",
-  "updated_utc": "2026-12-15T14:17:07.279627+00:00",
-  "front_activity_index": 71,
+  "date": "2026-12-16",
+  "updated_utc": "2026-12-16T08:45:38.480303+00:00",
+  "front_activity_index": 65,
   "status": "HIGH",
   "components": {
     "osint_density": 25,
     "firms_activity": 20,
-    "territorial_change": 10.4,
-    "active_sectors": 6,
+    "territorial_change": 0.0,
+    "active_sectors": 10,
     "critical_events": 10
   },
   "counts": {
-    "osint": 25,
-    "firms_3d": 96,
-    "firms_10d": 281,
-    "firms_30d": 1192,
-    "critical_events": 8,
-    "active_sectors": 3
+    "osint": 24,
+    "firms_3d": 74,
+    "firms_10d": 230,
+    "firms_30d": 1139,
+    "critical_events": 9,
+    "active_sectors": 5
   },
   "territorial": {
-    "available": true,
-    "error": null,
-    "previous_file": "deepstatemap_data_20261213.geojson",
-    "current_file": "deepstatemap_data_20261214.geojson",
-    "previous_total_km2": 116806.48,
-    "current_total_km2": 116809.92,
-    "russian_gain_km2": 3.45,
-    "ukrainian_recapture_km2": 0,
-    "net_change_km2": 3.45,
-    "method": "Approximate total area difference between latest two DeepState GeoJSON files"
+    "available": false,
+    "error": "HTTP Error 403: rate limit exceeded",
+    "previous_file": null,
+    "current_file": null,
+    "previous_total_km2": null,
+    "current_total_km2": null,
+    "russian_gain_km2": 0.0,
+    "ukrainian_recapture_km2": 0.0,
+    "net_change_km2": 0.0,
+    "method": "fallback"
   },
   "territorial_hotspot": {
     "sector": "Pokrovsk",
@@ -36,33 +36,45 @@
     "lon": 37.18,
     "zoom": 9,
     "score": 100,
-    "change_km2": 3.45,
+    "change_km2": 0.0,
     "method": "Top classified sector based on OSINT + FIRMS density"
   },
   "top_sectors": [
     {
       "sector": "Pokrovsk",
-      "osint": 21,
+      "osint": 17,
       "firms": 0,
       "score": 100
     },
     {
       "sector": "Other / Unclassified",
       "osint": 2,
-      "firms": 95,
-      "score": 100
-    },
-    {
-      "sector": "Lyman",
-      "osint": 2,
-      "firms": 0,
-      "score": 24
+      "firms": 73,
+      "score": 90
     },
     {
       "sector": "Zaporizhzhia",
-      "osint": 0,
+      "osint": 2,
       "firms": 1,
-      "score": 1
+      "score": 25
+    },
+    {
+      "sector": "Lyman",
+      "osint": 1,
+      "firms": 0,
+      "score": 12
+    },
+    {
+      "sector": "Crimea",
+      "osint": 1,
+      "firms": 0,
+      "score": 12
+    },
+    {
+      "sector": "Kharkiv",
+      "osint": 1,
+      "firms": 0,
+      "score": 12
     },
     {
       "sector": "Kupiansk",
@@ -75,50 +87,38 @@
       "osint": 0,
       "firms": 0,
       "score": 0
-    },
-    {
-      "sector": "Kurakhove",
-      "osint": 0,
-      "firms": 0,
-      "score": 0
-    },
-    {
-      "sector": "Velyka Novosilka",
-      "osint": 0,
-      "firms": 0,
-      "score": 0
     }
   ],
   "top_events": [
     {
-      "title": "“He didn’t want to go on the assault, so the group leader opened fire”: Russian POW describes life in the occupying army",
+      "title": "Orikhiv remains under the control of the Defence Forces: Arei Regiment shows video from the town",
+      "source": "forrás nélkül",
+      "sector": "Zaporizhzhia"
+    },
+    {
+      "title": "A white flag and a note saying “Help”: Russians in the Sumy region literally beg to be taken prisoner",
+      "source": "forrás nélkül",
+      "sector": "Other / Unclassified"
+    },
+    {
+      "title": "107th Aviation Wing named after Hero of Ukraine Oleksii Mes, the first Ukrainian F-16 pilot to down Russian missiles",
       "source": "forrás nélkül",
       "sector": "Pokrovsk"
     },
     {
-      "title": "“I won’t be surprised if they report reaching Lisbon”: Russians invent an alternative reality in the Lyman direction",
-      "source": "forrás nélkül",
-      "sector": "Lyman"
-    },
-    {
-      "title": "Frozen ground, wet gloves and back to the start: HUR shows how Artan X trains for assaults",
+      "title": "Kostyli, Fire Point and Hornet: air assault troops step up the pace near Huliaipole",
       "source": "forrás nélkül",
       "sector": "Pokrovsk"
     },
     {
-      "title": "Comeback on autonomous wings: how US arms makers are reshaping the market for robotic combat aircraft",
+      "title": "Controlling a UGV from London: Triyka soldier Plemiash wins all-Ukrainian ground robot competition",
       "source": "forrás nélkül",
       "sector": "Pokrovsk"
     },
     {
-      "title": "Ukrainian AI-powered ground robots carry out combat and logistics missions for the first time in the world",
+      "title": "They’re at the Zaporizhzhia stele, but there’s a catch: elite GRU special forces captured by Ukrainian soldiers",
       "source": "forrás nélkül",
-      "sector": "Pokrovsk"
-    },
-    {
-      "title": "HIMARS also in action during Operation Kyt: 148th Artillery Brigade shows its rocket gunners at work",
-      "source": "forrás nélkül",
-      "sector": "Pokrovsk"
+      "sector": "Zaporizhzhia"
     }
   ],
   "data_sources": {
