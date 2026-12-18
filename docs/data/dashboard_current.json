@@ -1,19 +1,19 @@
 {
   "schema_version": "1.3.0",
   "dataset": "ukraine_conflict_dashboard_current",
-  "generated_at": "2026-12-18T05:27:40.702084Z",
+  "generated_at": "2026-12-18T12:50:46.451121Z",
   "latest_data_at": "2026-12-18T01:32:00Z",
   "periods": {
     "1": {
       "days": 1,
-      "start_at": "2026-12-17T05:27:40.702084Z",
-      "end_at": "2026-12-18T05:27:40.702084Z",
+      "start_at": "2026-12-17T12:50:46.451121Z",
+      "end_at": "2026-12-18T12:50:46.451121Z",
       "ru_gain_km2": 0.0,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 0.0,
-      "firms_count": 31,
-      "conflict_index": 0,
-      "osint_events": 0,
+      "firms_count": 28,
+      "conflict_index": -32,
+      "osint_events": 14,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -22,14 +22,14 @@
     },
     "7": {
       "days": 7,
-      "start_at": "2026-12-11T05:27:40.702084Z",
-      "end_at": "2026-12-18T05:27:40.702084Z",
-      "ru_gain_km2": 16.57,
+      "start_at": "2026-12-11T12:50:46.451121Z",
+      "end_at": "2026-12-18T12:50:46.451121Z",
+      "ru_gain_km2": 13.02,
       "ua_recapture_km2": 1.44,
-      "net_change_km2": 15.13,
-      "firms_count": 217,
-      "conflict_index": -64,
-      "osint_events": 27,
+      "net_change_km2": 11.58,
+      "firms_count": 216,
+      "conflict_index": -59,
+      "osint_events": 28,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -38,14 +38,14 @@
     },
     "30": {
       "days": 30,
-      "start_at": "2026-11-18T05:27:40.702084Z",
-      "end_at": "2026-12-18T05:27:40.702084Z",
+      "start_at": "2026-11-18T12:50:46.451121Z",
+      "end_at": "2026-12-18T12:50:46.451121Z",
       "ru_gain_km2": 102.47,
       "ua_recapture_km2": 183.24,
       "net_change_km2": -80.77,
       "firms_count": 1096,
-      "conflict_index": -64,
-      "osint_events": 27,
+      "conflict_index": -59,
+      "osint_events": 28,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -54,14 +54,14 @@
     },
     "90": {
       "days": 90,
-      "start_at": "2026-09-19T05:27:40.702084Z",
-      "end_at": "2026-12-18T05:27:40.702084Z",
+      "start_at": "2026-09-19T12:50:46.451121Z",
+      "end_at": "2026-12-18T12:50:46.451121Z",
       "ru_gain_km2": 0.0,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 0.0,
       "firms_count": 1096,
-      "conflict_index": -64,
-      "osint_events": 27,
+      "conflict_index": -59,
+      "osint_events": 28,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -75,16 +75,50 @@
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
+        "score": 41,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 3,
+        "osint_events": 4,
+        "components": {
+          "territorial": 0.0,
+          "firms": 25.0,
+          "osint": 8.9,
+          "activity_baseline": 7
+        }
+      },
+      {
+        "id": "pokrovsk",
+        "name": "Pokrovsk",
+        "sub": "folyamatos szárazföldi nyomás",
         "score": 30,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 6,
-        "osint_events": 0,
+        "firms_count": 0,
+        "osint_events": 9,
         "components": {
           "territorial": 0.0,
-          "firms": 25.0,
-          "osint": 0.0,
+          "firms": 0.0,
+          "osint": 25.0,
+          "activity_baseline": 5
+        }
+      },
+      {
+        "id": "kherson",
+        "name": "Herszon",
+        "sub": "alacsonyabb területi dinamika",
+        "score": 8,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 0,
+        "osint_events": 1,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.0,
+          "osint": 2.5,
           "activity_baseline": 5
         }
       },
@@ -92,23 +126,6 @@
         "id": "south_donetsk",
         "name": "Dél-Donyeck",
         "sub": "szakaszos területi mozgás",
-        "score": 3,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 0,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 0.0,
-          "activity_baseline": 3
-        }
-      },
-      {
-        "id": "kherson",
-        "name": "Herszon",
-        "sub": "alacsonyabb területi dinamika",
         "score": 3,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
@@ -160,23 +177,6 @@
         "id": "kupiansk_lyman",
         "name": "Kupjanszk–Liman",
         "sub": "északi hadműveleti nyomás",
-        "score": 3,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 0,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 0.0,
-          "activity_baseline": 3
-        }
-      },
-      {
-        "id": "pokrovsk",
-        "name": "Pokrovsk",
-        "sub": "folyamatos szárazföldi nyomás",
         "score": 3,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
@@ -210,12 +210,29 @@
     ],
     "7": [
       {
+        "id": "kupiansk_lyman",
+        "name": "Kupjanszk–Liman",
+        "sub": "északi hadműveleti nyomás",
+        "score": 43,
+        "risk": "MODERATE",
+        "ru_gain_km2": 6.41,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 2,
+        "osint_events": 0,
+        "components": {
+          "territorial": 33.9,
+          "firms": 1.7,
+          "osint": 0.0,
+          "activity_baseline": 7
+        }
+      },
+      {
         "id": "kostiantynivka_chasiv_yar",
         "name": "Kostiantynivka–Csasziv Jar",
         "sub": "védelmi csomópontok térsége",
         "score": 40,
         "risk": "MODERATE",
-        "ru_gain_km2": 10.16,
+        "ru_gain_km2": 6.61,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
         "osint_events": 0,
@@ -230,34 +247,17 @@
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
-        "score": 38,
+        "score": 37,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 31,
+        "firms_count": 30,
         "osint_events": 5,
         "components": {
           "territorial": 0.0,
           "firms": 25.0,
-          "osint": 5.7,
+          "osint": 4.7,
           "activity_baseline": 7
-        }
-      },
-      {
-        "id": "kupiansk_lyman",
-        "name": "Kupjanszk–Liman",
-        "sub": "északi hadműveleti nyomás",
-        "score": 34,
-        "risk": "MODERATE",
-        "ru_gain_km2": 6.41,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 2,
-        "osint_events": 1,
-        "components": {
-          "territorial": 22.1,
-          "firms": 1.6,
-          "osint": 1.5,
-          "activity_baseline": 9
         }
       },
       {
@@ -269,7 +269,7 @@
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
-        "osint_events": 18,
+        "osint_events": 21,
         "components": {
           "territorial": 0.0,
           "firms": 0.0,
@@ -281,24 +281,24 @@
         "id": "south_donetsk",
         "name": "Dél-Donyeck",
         "sub": "szakaszos területi mozgás",
-        "score": 9,
+        "score": 6,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 1,
-        "osint_events": 1,
+        "osint_events": 0,
         "components": {
           "territorial": 0.0,
           "firms": 0.8,
-          "osint": 0.9,
-          "activity_baseline": 7
+          "osint": 0.0,
+          "activity_baseline": 5
         }
       },
       {
-        "id": "crimea",
-        "name": "Krím",
-        "sub": "csapások és légvédelmi aktivitás",
-        "score": 7,
+        "id": "kherson",
+        "name": "Herszon",
+        "sub": "alacsonyabb területi dinamika",
+        "score": 6,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
@@ -307,7 +307,7 @@
         "components": {
           "territorial": 0.0,
           "firms": 0.0,
-          "osint": 1.5,
+          "osint": 1.0,
           "activity_baseline": 5
         }
       },
@@ -324,14 +324,14 @@
         "components": {
           "territorial": 0.0,
           "firms": 0.0,
-          "osint": 1.2,
+          "osint": 1.0,
           "activity_baseline": 5
         }
       },
       {
-        "id": "kherson",
-        "name": "Herszon",
-        "sub": "alacsonyabb területi dinamika",
+        "id": "crimea",
+        "name": "Krím",
+        "sub": "csapások és légvédelmi aktivitás",
         "score": 3,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
@@ -356,7 +356,7 @@
         "ru_gain_km2": 66.82,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
-        "osint_events": 18,
+        "osint_events": 21,
         "components": {
           "territorial": 35.0,
           "firms": 0.0,
@@ -368,7 +368,7 @@
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
-        "score": 38,
+        "score": 37,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
@@ -377,7 +377,7 @@
         "components": {
           "territorial": 0.0,
           "firms": 25.0,
-          "osint": 5.7,
+          "osint": 4.7,
           "activity_baseline": 7
         }
       },
@@ -385,34 +385,34 @@
         "id": "kupiansk_lyman",
         "name": "Kupjanszk–Liman",
         "sub": "északi hadműveleti nyomás",
-        "score": 19,
+        "score": 15,
         "risk": "MODERATE",
         "ru_gain_km2": 14.27,
         "ua_recapture_km2": 0.0,
         "firms_count": 4,
-        "osint_events": 1,
+        "osint_events": 0,
         "components": {
           "territorial": 7.5,
           "firms": 0.6,
-          "osint": 1.5,
-          "activity_baseline": 9
+          "osint": 0.0,
+          "activity_baseline": 7
         }
       },
       {
         "id": "south_donetsk",
         "name": "Dél-Donyeck",
         "sub": "szakaszos területi mozgás",
-        "score": 17,
+        "score": 14,
         "risk": "MODERATE",
         "ru_gain_km2": 11.92,
         "ua_recapture_km2": 0.0,
         "firms_count": 7,
-        "osint_events": 1,
+        "osint_events": 0,
         "components": {
           "territorial": 6.2,
           "firms": 1.0,
-          "osint": 0.9,
-          "activity_baseline": 9
+          "osint": 0.0,
+          "activity_baseline": 7
         }
       },
       {
@@ -445,7 +445,24 @@
         "components": {
           "territorial": 0.0,
           "firms": 0.7,
-          "osint": 1.2,
+          "osint": 1.0,
+          "activity_baseline": 7
+        }
+      },
+      {
+        "id": "kherson",
+        "name": "Herszon",
+        "sub": "alacsonyabb területi dinamika",
+        "score": 8,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 2,
+        "osint_events": 1,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.3,
+          "osint": 1.0,
           "activity_baseline": 7
         }
       },
@@ -453,34 +470,17 @@
         "id": "crimea",
         "name": "Krím",
         "sub": "csapások és légvédelmi aktivitás",
-        "score": 7,
+        "score": 3,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
-        "osint_events": 1,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 1.5,
-          "activity_baseline": 5
-        }
-      },
-      {
-        "id": "kherson",
-        "name": "Herszon",
-        "sub": "alacsonyabb területi dinamika",
-        "score": 5,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 2,
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 0.3,
+          "firms": 0.0,
           "osint": 0.0,
-          "activity_baseline": 5
+          "activity_baseline": 3
         }
       }
     ],
@@ -489,7 +489,7 @@
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
-        "score": 38,
+        "score": 37,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
@@ -498,7 +498,7 @@
         "components": {
           "territorial": 0.0,
           "firms": 25.0,
-          "osint": 5.7,
+          "osint": 4.7,
           "activity_baseline": 7
         }
       },
@@ -511,46 +511,12 @@
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
-        "osint_events": 18,
+        "osint_events": 21,
         "components": {
           "territorial": 0.0,
           "firms": 0.0,
           "osint": 25.0,
           "activity_baseline": 5
-        }
-      },
-      {
-        "id": "south_donetsk",
-        "name": "Dél-Donyeck",
-        "sub": "szakaszos területi mozgás",
-        "score": 9,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 7,
-        "osint_events": 1,
-        "components": {
-          "territorial": 0.0,
-          "firms": 1.0,
-          "osint": 0.9,
-          "activity_baseline": 7
-        }
-      },
-      {
-        "id": "kupiansk_lyman",
-        "name": "Kupjanszk–Liman",
-        "sub": "északi hadműveleti nyomás",
-        "score": 9,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 4,
-        "osint_events": 1,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.6,
-          "osint": 1.5,
-          "activity_baseline": 7
         }
       },
       {
@@ -566,40 +532,57 @@
         "components": {
           "territorial": 0.0,
           "firms": 0.7,
-          "osint": 1.2,
+          "osint": 1.0,
           "activity_baseline": 7
-        }
-      },
-      {
-        "id": "crimea",
-        "name": "Krím",
-        "sub": "csapások és légvédelmi aktivitás",
-        "score": 7,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 1,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 1.5,
-          "activity_baseline": 5
         }
       },
       {
         "id": "kherson",
         "name": "Herszon",
         "sub": "alacsonyabb területi dinamika",
-        "score": 5,
+        "score": 8,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 2,
-        "osint_events": 0,
+        "osint_events": 1,
         "components": {
           "territorial": 0.0,
           "firms": 0.3,
+          "osint": 1.0,
+          "activity_baseline": 7
+        }
+      },
+      {
+        "id": "south_donetsk",
+        "name": "Dél-Donyeck",
+        "sub": "szakaszos területi mozgás",
+        "score": 6,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 7,
+        "osint_events": 0,
+        "components": {
+          "territorial": 0.0,
+          "firms": 1.0,
+          "osint": 0.0,
+          "activity_baseline": 5
+        }
+      },
+      {
+        "id": "kupiansk_lyman",
+        "name": "Kupjanszk–Liman",
+        "sub": "északi hadműveleti nyomás",
+        "score": 6,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 4,
+        "osint_events": 0,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.6,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -620,14 +603,96 @@
           "osint": 0.0,
           "activity_baseline": 5
         }
+      },
+      {
+        "id": "crimea",
+        "name": "Krím",
+        "sub": "csapások és légvédelmi aktivitás",
+        "score": 3,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 0,
+        "osint_events": 0,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.0,
+          "osint": 0.0,
+          "activity_baseline": 3
+        }
       }
     ]
   },
   "events": {
-    "24": [],
+    "24": [
+      {
+        "id": "osint-2026-12-18T00:00:00+00:00-0",
+        "kind": "osint",
+        "type": "General Military Update",
+        "title": "Russian commanders who killed 24 Uman residents face life imprisonment",
+        "value": "8/10",
+        "value_numeric": 8,
+        "time": "2026-12-18T00:00:00Z",
+        "class_name": "strike",
+        "confidence": "Közepes",
+        "source": "ArmyInform",
+        "sector_id": "pokrovsk",
+        "url": "https://armyinform.com.ua/en/2026/12/18/russian-commanders-who-killed-24-uman-residents-face-life-imprisonment/",
+        "note": "Russian commanders who killed 24 Uman residents face life imprisonment",
+        "priority": 90
+      },
+      {
+        "id": "osint-2026-12-18T00:00:00+00:00-1",
+        "kind": "osint",
+        "type": "General Military Update",
+        "title": "“The aggressor will have to answer for broken lives”: Kyrylo Budanov on Russia’s crimes against Ukrainian children",
+        "value": "8/10",
+        "value_numeric": 8,
+        "time": "2026-12-18T00:00:00Z",
+        "class_name": "strike",
+        "confidence": "Közepes",
+        "source": "ArmyInform",
+        "sector_id": "pokrovsk",
+        "url": "https://armyinform.com.ua/en/2026/12/18/the-aggressor-will-have-to-answer-for-broken-lives-kyrylo-budanov-on-russias-crimes-against-ukrainian-children/",
+        "note": "“The aggressor will have to answer for broken lives”: Kyrylo Budanov on Russia’s crimes against Ukrainian children",
+        "priority": 90
+      },
+      {
+        "id": "osint-2026-12-18T00:00:00+00:00-2",
+        "kind": "osint",
+        "type": "Rear Area Strike",
+        "title": "AVT-4 again, now together with AVT-1: Defence Forces damage two units at Ryazan oil refinery",
+        "value": "8/10",
+        "value_numeric": 8,
+        "time": "2026-12-18T00:00:00Z",
+        "class_name": "strike",
+        "confidence": "Közepes",
+        "source": "ArmyInform",
+        "sector_id": "pokrovsk",
+        "url": "https://armyinform.com.ua/en/2026/12/18/avt-4-again-now-together-with-avt-1-defence-forces-damage-two-units-at-ryazan-oil-refinery/",
+        "note": "AVT-4 again, now together with AVT-1: Defence Forces damage two units at Ryazan oil refinery",
+        "priority": 90
+      },
+      {
+        "id": "osint-2026-12-18T00:00:00+00:00-3",
+        "kind": "osint",
+        "type": "Missile Strike",
+        "title": "State order for Iskanders and Yars disrupted: Defence Forces’ strike halts Morozov Plant in Leningrad region",
+        "value": "8/10",
+        "value_numeric": 8,
+        "time": "2026-12-18T00:00:00Z",
+        "class_name": "strike",
+        "confidence": "Közepes",
+        "source": "ArmyInform",
+        "sector_id": "pokrovsk",
+        "url": "https://armyinform.com.ua/en/2026/12/18/state-order-for-iskanders-and-yars-disrupted-defence-forces-strike-halts-morozov-plant-in-leningrad-region/",
+        "note": "State order for Iskanders and Yars disrupted: Defence Forces’ strike halts Morozov Plant in Leningrad region",
+        "priority": 90
+      }
+    ],
     "48": [
       {
-        "id": "osint-2026-12-17T00:00:00+00:00-0",
+        "id": "osint-2026-12-17T00:00:00+00:00-9",
         "kind": "osint",
         "type": "Logistics",
         "title": "The ‘Navarossiya’ highway is burning: enemy logistics to Huliaipole under fire control 100 km from the front line",
@@ -643,7 +708,7 @@
         "priority": 90
       },
       {
-        "id": "osint-2026-12-17T00:00:00+00:00-1",
+        "id": "osint-2026-12-17T00:00:00+00:00-10",
         "kind": "osint",
         "type": "General Military Update",
         "title": "Bombs on Russian command posts and troop concentrations: Ghost of Kyiv brigade shows MiG-29 in action",
@@ -659,7 +724,7 @@
         "priority": 90
       },
       {
-        "id": "osint-2026-12-17T00:00:00+00:00-2",
+        "id": "osint-2026-12-17T00:00:00+00:00-11",
         "kind": "osint",
         "type": "General Military Update",
         "title": "Ukrainian troops test a smart sight that allows aimed fire from cover",
@@ -675,7 +740,7 @@
         "priority": 90
       },
       {
-        "id": "osint-2026-12-17T00:00:00+00:00-3",
+        "id": "osint-2026-12-17T00:00:00+00:00-12",
         "kind": "osint",
         "type": "Drone Strike",
         "title": "Two motors and a wide wing: 21st Brigade shows the Ukrainian Blyskavka strike drone",
@@ -693,67 +758,67 @@
     ],
     "72": [
       {
-        "id": "osint-2026-12-16T00:00:00+00:00-12",
-        "kind": "osint",
-        "type": "General Military Update",
-        "title": "“A modern shroud”: paintings on frontline army stretchers unveiled at Ukraine’s Main Military Hospital",
-        "value": "8/10",
-        "value_numeric": 8,
-        "time": "2026-12-16T00:00:00Z",
-        "class_name": "strike",
-        "confidence": "Közepes",
-        "source": "ArmyInform",
-        "sector_id": "pokrovsk",
-        "url": "https://armyinform.com.ua/en/2026/12/16/a-modern-shroud-paintings-on-frontline-army-stretchers-unveiled-at-ukraines-main-military-hospital/",
-        "note": "“A modern shroud”: paintings on frontline army stretchers unveiled at Ukraine’s Main Military Hospital",
-        "priority": 90
-      },
-      {
-        "id": "osint-2026-12-16T00:00:00+00:00-13",
-        "kind": "osint",
-        "type": "General Military Update",
-        "title": "“I’m home!”: Vadym Sukharevskyi takes up post as Commander of Ukraine’s Marine Corps",
-        "value": "8/10",
-        "value_numeric": 8,
-        "time": "2026-12-16T00:00:00Z",
-        "class_name": "strike",
-        "confidence": "Közepes",
-        "source": "ArmyInform",
-        "sector_id": "pokrovsk",
-        "url": "https://armyinform.com.ua/en/2026/12/16/im-home-vadym-sukharevskyi-takes-up-post-as-commander-of-ukraines-marine-corps/",
-        "note": "“I’m home!”: Vadym Sukharevskyi takes up post as Commander of Ukraine’s Marine Corps",
-        "priority": 90
-      },
-      {
-        "id": "osint-2026-12-16T00:00:00+00:00-14",
-        "kind": "osint",
-        "type": "Drone Strike",
-        "title": "A UGV instead of an ambulance: how K-2 fighters evacuated a civilian wounded by an FPV drone",
-        "value": "8/10",
-        "value_numeric": 8,
-        "time": "2026-12-16T00:00:00Z",
-        "class_name": "strike",
-        "confidence": "Közepes",
-        "source": "ArmyInform",
-        "sector_id": "pokrovsk",
-        "url": "https://armyinform.com.ua/en/2026/12/16/a-ugv-instead-of-an-ambulance-how-k-2-fighters-evacuated-a-civilian-wounded-by-an-fpv-drone/",
-        "note": "A UGV instead of an ambulance: how K-2 fighters evacuated a civilian wounded by an FPV drone",
-        "priority": 90
-      },
-      {
-        "id": "osint-2026-12-16T00:00:00+00:00-15",
+        "id": "osint-2026-12-16T00:00:00+00:00-21",
         "kind": "osint",
         "type": "Assault",
-        "title": "“Our neighbours talk of cavalry attacks – we don’t have that kind of zoo”: Russians push again in Kharkiv region after a short lull",
+        "title": "Russian Offensive Campaign Assessment, December 16, 2026",
         "value": "8/10",
         "value_numeric": 8,
         "time": "2026-12-16T00:00:00Z",
         "class_name": "strike",
         "confidence": "Közepes",
+        "source": "Critical Threats",
+        "sector_id": "pokrovsk",
+        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-16-2026",
+        "note": "Russian Offensive Campaign Assessment, December 16, 2026",
+        "priority": 90
+      },
+      {
+        "id": "osint-2026-12-17T00:00:00+00:00-9",
+        "kind": "osint",
+        "type": "Logistics",
+        "title": "The ‘Navarossiya’ highway is burning: enemy logistics to Huliaipole under fire control 100 km from the front line",
+        "value": "8/10",
+        "value_numeric": 8,
+        "time": "2026-12-17T00:00:00Z",
+        "class_name": "strike",
+        "confidence": "Közepes",
         "source": "ArmyInform",
-        "sector_id": "kupiansk_lyman",
-        "url": "https://armyinform.com.ua/en/2026/12/16/our-neighbours-talk-of-cavalry-attacks-we-dont-have-that-kind-of-zoo-russians-push-again-in-kharkiv-region-after-a-short-lull/",
-        "note": "“Our neighbours talk of cavalry attacks – we don’t have that kind of zoo”: Russians push again in Kharkiv region after a short lull",
+        "sector_id": "pokrovsk",
+        "url": "https://armyinform.com.ua/en/2026/12/17/the-navarossiya-highway-is-burning-enemy-logistics-to-huliaipole-under-fire-control-100-km-from-the-front-line/",
+        "note": "The ‘Navarossiya’ highway is burning: enemy logistics to Huliaipole under fire control 100 km from the front line",
+        "priority": 90
+      },
+      {
+        "id": "osint-2026-12-17T00:00:00+00:00-10",
+        "kind": "osint",
+        "type": "General Military Update",
+        "title": "Bombs on Russian command posts and troop concentrations: Ghost of Kyiv brigade shows MiG-29 in action",
+        "value": "8/10",
+        "value_numeric": 8,
+        "time": "2026-12-17T00:00:00Z",
+        "class_name": "strike",
+        "confidence": "Közepes",
+        "source": "ArmyInform",
+        "sector_id": "ukrainian_rear",
+        "url": "https://armyinform.com.ua/en/2026/12/17/bombs-on-russian-command-posts-and-troop-concentrations-ghost-of-kyiv-brigade-shows-mig-29-in-action/",
+        "note": "Bombs on Russian command posts and troop concentrations: Ghost of Kyiv brigade shows MiG-29 in action",
+        "priority": 90
+      },
+      {
+        "id": "osint-2026-12-17T00:00:00+00:00-11",
+        "kind": "osint",
+        "type": "General Military Update",
+        "title": "Ukrainian troops test a smart sight that allows aimed fire from cover",
+        "value": "8/10",
+        "value_numeric": 8,
+        "time": "2026-12-17T00:00:00Z",
+        "class_name": "strike",
+        "confidence": "Közepes",
+        "source": "ArmyInform",
+        "sector_id": "pokrovsk",
+        "url": "https://armyinform.com.ua/en/2026/12/17/ukrainian-troops-test-a-smart-sight-that-allows-aimed-fire-from-cover/",
+        "note": "Ukrainian troops test a smart sight that allows aimed fire from cover",
         "priority": 90
       }
     ]
@@ -768,9 +833,9 @@
         "source": "territorial",
         "path": "data/territorial_delta_30days.geojson",
         "exists": true,
-        "updated_at": "2026-12-18T05:27:37.930001Z",
-        "latest_record_at": "2026-12-17T22:22:25.607702Z",
-        "age_hours": 7.1,
+        "updated_at": "2026-12-18T12:50:44.355162Z",
+        "latest_record_at": "2026-12-18T00:00:00Z",
+        "age_hours": 12.8,
         "status": "fresh",
         "record_count": 69,
         "note": "A 90 napos ablakhoz a windows összesítő is elérhető."
@@ -779,9 +844,9 @@
         "source": "firms",
         "path": "data/firms_30.json",
         "exists": true,
-        "updated_at": "2026-12-18T05:19:50.978177Z",
+        "updated_at": "2026-12-18T12:42:27.696800Z",
         "latest_record_at": "2026-12-18T01:32:00Z",
-        "age_hours": 3.9,
+        "age_hours": 11.3,
         "status": "fresh",
         "record_count": 1096,
         "note": ""
@@ -790,11 +855,11 @@
         "source": "osint",
         "path": "data/osint_feed.json",
         "exists": true,
-        "updated_at": "2026-12-17T21:10:26.572952Z",
-        "latest_record_at": "2026-12-17T00:00:00Z",
-        "age_hours": 29.5,
+        "updated_at": "2026-12-18T11:14:01.043941Z",
+        "latest_record_at": "2026-12-18T00:00:00Z",
+        "age_hours": 12.8,
         "status": "fresh",
-        "record_count": 27,
+        "record_count": 28,
         "note": ""
       }
     }
