@@ -1,40 +1,16 @@
 {
-  "updated_utc": "2026-12-18T22:17:31.744932+00:00",
-  "date": "2026-12-18",
+  "updated_utc": "2026-12-19T21:35:00.689064+00:00",
+  "date": "2026-12-19",
   "territorial_sector": {
-    "sector": "No territorial delta",
-    "lat": null,
-    "lon": null,
-    "distance_km": null,
-    "change_type": "none",
-    "area_km2": 0,
-    "label": "No mapped daily territorial change"
+    "sector": "Bakhmut-Toretsk",
+    "lat": 48.625972399999995,
+    "lon": 37.762007010000005,
+    "distance_km": 14.7,
+    "change_type": "russian_gain",
+    "area_km2": 4.11,
+    "label": "Russian territorial gain"
   },
   "priority_osint_events": [
-    {
-      "title": "Reported drone strike near Kijev",
-      "source": "forrás nélkül",
-      "sector": "Kyiv Area",
-      "lat": 50.45,
-      "lon": 30.523,
-      "distance_to_sector_km": 0,
-      "event_type": "drone",
-      "event_label": "Drone / UAV activity",
-      "icon": "🛩",
-      "priority": 106
-    },
-    {
-      "title": "Reported drone strike near Moszkva",
-      "source": "forrás nélkül",
-      "sector": "Moscow / Russia Interior",
-      "lat": 55.755,
-      "lon": 37.617,
-      "distance_to_sector_km": 0,
-      "event_type": "drone",
-      "event_label": "Drone / UAV activity",
-      "icon": "🛩",
-      "priority": 106
-    },
     {
       "title": "Two motors and a wide wing: 21st Brigade shows the Ukrainian Blyskavka strike drone",
       "source": "forrás nélkül",
@@ -60,6 +36,18 @@
       "priority": 101
     },
     {
+      "title": "Reported drone strike near Rosztov",
+      "source": "forrás nélkül",
+      "sector": "Rear Area / Strategic Depth",
+      "lat": 47.235,
+      "lon": 39.701,
+      "distance_to_sector_km": 198.5,
+      "event_type": "drone",
+      "event_label": "Drone / UAV activity",
+      "icon": "🛩",
+      "priority": 98
+    },
+    {
       "title": "The ‘Navarossiya’ highway is burning: enemy logistics to Huliaipole under fire control 100 km from the front line",
       "source": "forrás nélkül",
       "sector": "Pokrovsk",
@@ -73,6 +61,18 @@
     },
     {
       "title": "“Greetings to the Russian General Staff”: commanders of the 7th Air Assault Corps and 225th Regiment show Ukrainian Tersianka",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk",
+      "lat": 48.5,
+      "lon": 36.5,
+      "distance_to_sector_km": 55.9,
+      "event_type": "frontline",
+      "event_label": "Frontline pressure",
+      "icon": "⚔",
+      "priority": 95
+    },
+    {
+      "title": "Russian Offensive Campaign Assessment, December 18, 2026",
       "source": "forrás nélkül",
       "sector": "Pokrovsk",
       "lat": 48.5,
@@ -108,40 +108,16 @@
       "priority": 95
     },
     {
-      "title": "Russian Offensive Campaign Assessment, December 15, 2026",
+      "title": "Reported rear-area strike near Zaporizzsja",
       "source": "forrás nélkül",
-      "sector": "Pokrovsk",
-      "lat": 48.5,
-      "lon": 36.5,
-      "distance_to_sector_km": 55.9,
-      "event_type": "frontline",
-      "event_label": "Frontline pressure",
-      "icon": "⚔",
-      "priority": 95
-    },
-    {
-      "title": "Reported rear-area strike near Kyiv",
-      "source": "forrás nélkül",
-      "sector": "Kyiv Area",
-      "lat": 50.45,
-      "lon": 30.523,
-      "distance_to_sector_km": 0,
+      "sector": "Zaporizhzhia",
+      "lat": 47.838,
+      "lon": 35.139,
+      "distance_to_sector_km": 0.2,
       "event_type": "strike",
       "event_label": "Strike / attack",
       "icon": "✹",
-      "priority": 94
-    },
-    {
-      "title": "Reported rear-area strike near Krím",
-      "source": "forrás nélkül",
-      "sector": "Crimea",
-      "lat": 45.3,
-      "lon": 34.4,
-      "distance_to_sector_km": 0,
-      "event_type": "strike",
-      "event_label": "Strike / attack",
-      "icon": "✹",
-      "priority": 94
+      "priority": 91
     },
     {
       "title": "State order for Iskanders and Yars disrupted: Defence Forces’ strike halts Morozov Plant in Leningrad region",
@@ -154,6 +130,30 @@
       "event_label": "Strike / attack",
       "icon": "✹",
       "priority": 91
+    },
+    {
+      "title": "Reported military-related update near Kijev",
+      "source": "forrás nélkül",
+      "sector": "Kyiv Area",
+      "lat": 50.45,
+      "lon": 30.523,
+      "distance_to_sector_km": 0,
+      "event_type": "military_update",
+      "event_label": "Military update",
+      "icon": "●",
+      "priority": 66
+    },
+    {
+      "title": "Reported military-related update near Volgográd",
+      "source": "forrás nélkül",
+      "sector": "Moscow / Russia Interior",
+      "lat": 48.708,
+      "lon": 44.513,
+      "distance_to_sector_km": 0,
+      "event_type": "military_update",
+      "event_label": "Military update",
+      "icon": "●",
+      "priority": 66
     }
   ],
   "front_pressure_points": [
@@ -169,10 +169,21 @@
       "icon": "⚔"
     },
     {
-      "sector": "Kurakhove",
-      "title": "Kurakhove pressure axis",
-      "lat": 47.99,
-      "lon": 37.28,
+      "sector": "Bakhmut-Toretsk",
+      "title": "Bakhmut-Toretsk territorial gain axis",
+      "lat": 48.58,
+      "lon": 37.95,
+      "score": 30,
+      "osint": 0,
+      "firms": 0,
+      "pressure_type": "territorial_gain_axis",
+      "icon": "▲"
+    },
+    {
+      "sector": "Zaporizhzhia",
+      "title": "Zaporizhzhia pressure axis",
+      "lat": 47.84,
+      "lon": 35.14,
       "score": 12,
       "osint": 1,
       "firms": 0,
@@ -180,32 +191,10 @@
       "icon": "⚑"
     },
     {
-      "sector": "Kherson-Dnipro",
-      "title": "Kherson-Dnipro pressure axis",
-      "lat": 46.64,
-      "lon": 32.61,
-      "score": 12,
-      "osint": 1,
-      "firms": 0,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
-    },
-    {
-      "sector": "Crimea",
-      "title": "Crimea pressure axis",
-      "lat": 45.2,
-      "lon": 34.1,
-      "score": 12,
-      "osint": 1,
-      "firms": 0,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
-    },
-    {
-      "sector": "Lyman",
-      "title": "Lyman pressure axis",
-      "lat": 48.99,
-      "lon": 37.8,
+      "sector": "Velyka Novosilka",
+      "title": "Velyka Novosilka pressure axis",
+      "lat": 47.84,
+      "lon": 36.84,
       "score": 2,
       "osint": 0,
       "firms": 2,
@@ -224,10 +213,21 @@
       "icon": "⚑"
     },
     {
-      "sector": "Bakhmut-Toretsk",
-      "title": "Bakhmut-Toretsk pressure axis",
-      "lat": 48.58,
-      "lon": 37.95,
+      "sector": "Lyman",
+      "title": "Lyman pressure axis",
+      "lat": 48.99,
+      "lon": 37.8,
+      "score": 0,
+      "osint": 0,
+      "firms": 0,
+      "pressure_type": "pressure_axis",
+      "icon": "⚑"
+    },
+    {
+      "sector": "Kurakhove",
+      "title": "Kurakhove pressure axis",
+      "lat": 47.99,
+      "lon": 37.28,
       "score": 0,
       "osint": 0,
       "firms": 0,
@@ -242,11 +242,15 @@
     },
     {
       "category": "Drone / UAV activity",
-      "count": 3
+      "count": 2
     },
     {
       "category": "Strike / attack",
-      "count": 3
+      "count": 2
+    },
+    {
+      "category": "Military update",
+      "count": 2
     },
     {
       "category": "Missile / rocket strike",
@@ -257,12 +261,12 @@
       "count": 1
     }
   ],
-  "ai_summary": "Front activity is assessed as HIGH with an FAI value of 65. No measurable net territorial change was detected. The main pressure focus is Pokrovsk. The strongest event category is Drone / UAV activity. The system processed 33 OSINT events, 61 short-term FIRMS hotspots and 5 active sectors.",
+  "ai_summary": "Front activity is assessed as HIGH with an FAI value of 73. Russian forces gained approximately 4.09 km², closest to the Bakhmut-Toretsk sector. The main pressure focus is Pokrovsk. The strongest event category is Drone / UAV activity. The system processed 28 OSINT events, 59 short-term FIRMS hotspots and 3 active sectors.",
   "counts": {
     "priority_osint": 12,
     "pressure_points": 7,
-    "firms_3d": 61,
-    "firms_10d": 261,
+    "firms_3d": 59,
+    "firms_10d": 258,
     "unit_items": 1
   },
   "note": "Dashboard v2 enrichment layer generated from existing OSINT, FIRMS, DeepState territorial delta and front activity data. Kyiv, Moscow/Russia interior and rear-area events are separated from frontline sectors. Moscow/Russia Interior is keyword-based and no longer captures Kharkiv by distance."
