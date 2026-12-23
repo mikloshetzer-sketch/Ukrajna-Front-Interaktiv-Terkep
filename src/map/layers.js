@@ -532,6 +532,17 @@ export function setSatelliteContrastMode(layerState, enabled) {
 }
 
 function getSuriyakStyle(feature, layerState = null) {
+  const historicalStyle = feature?.properties?.suriyak_history_display;
+  if (feature?.properties?.suriyak_category === 'historical_frontline' &&
+      historicalStyle && /^#[0-9a-f]{6}$/i.test(historicalStyle.color)) {
+    return {
+      color: historicalStyle.color,
+      weight: isSatelliteContrastEnabled(layerState) ? 4.5 : 3.8,
+      opacity: 0.96, fillOpacity: 0,
+      dashArray: historicalStyle.dashArray,
+      lineCap: 'round', lineJoin: 'round',
+    };
+  }
   if (isSatelliteContrastEnabled(layerState)) {
     return getSuriyakSatelliteStyle(feature);
   }
