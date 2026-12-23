@@ -16,8 +16,12 @@ BATCH_FIELDS = {
     "author", "source_title", "source_url", "license", "license_url", "adaptation", "items"
 }
 ITEM_FIELDS = {"record_id", "side", "designation_hu", "service", "unit_type"}
-SERVICES = {"air_assault_forces", "ground_forces", "naval_forces", "other"}
-TYPES = {"brigade", "battalion", "artillery_unit", "regiment", "division", "other"}
+SERVICES = {
+    "air_assault_forces", "ground_forces", "naval_forces", "air_force",
+    "national_guard", "police", "border_guard", "territorial_defense",
+    "volunteer_army", "other"
+}
+TYPES = {"brigade", "battalion", "artillery_unit", "regiment", "division", "command", "legion", "detachment", "other"}
 
 
 def require_text(row, key):
@@ -77,13 +81,18 @@ def build_registry(payload, as_of=None):
     by_service = dict(sorted(Counter(r["service"] for r in rows).items()))
     by_month = dict(sorted(Counter(r["covered_month"] for r in rows).items()))
     by_type = dict(sorted(Counter(r["unit_type"] for r in rows).items()))
+    by_year = dict(sorted(Counter(r["covered_month"][:4] for r in rows).items()))
+    by_month_service = {
+        month: dict(sorted(Counter(r["service"] for r in rows if r["covered_month"] == month).items()))
+        for month in by_month
+    }
     digest=hashlib.sha256(json.dumps({"items":rows,"sources":sources},sort_keys=True,ensure_ascii=False,separators=(",",":")).encode()).hexdigest()
     return {
         "schema_version":1,
         "record_kind":"catalog_added",
         "note":"Counts are additions to historical source catalogs, not total force strength or deployment data.",
         "content_sha256":digest,
-        "summary":{"records":len(rows),"by_service":by_service,"by_month":by_month,"by_unit_type":by_type},
+        "summary":{"records":len(rows),"by_service":by_service,"by_month":by_month,"by_year":by_year,"by_month_service":by_month_service,"by_unit_type":by_type},
         "sources":sources,"items":rows
     }
 
@@ -104,3 +113,4 @@ def main():
 
 if __name__=="__main__":
     main()
+
