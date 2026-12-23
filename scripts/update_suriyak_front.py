@@ -28,7 +28,9 @@ This is an unofficial best-effort converter. If Google or the source map
 changes structure, the script may need adjustment.
 """
 
+import hashlib
 import json
+import re
 import math
 import sys
 import urllib.error
@@ -59,13 +61,13 @@ NS = {
 
 
 DEFAULT_RULES = {
-    "version": "suriyak-style-rules-default-v1",
+    "version": "suriyak-style-rules-default-v2",
     "description": "Fallback rules used when data/suriyak_style_rules.json is missing.",
     "categories": [
         {
             "id": "current_frontline",
             "label": "Current / Main Frontline",
-            "description": "Likely active or main frontline/contact-line objects.",
+            "description": "Undated frontline/contact-line objects; their actual source date is not verified.",
             "display": {
                 "color": "#C2185B",
                 "weight": 4,
@@ -75,16 +77,6 @@ DEFAULT_RULES = {
             },
             "match": {
                 "name_contains_any": ["frontline", "front line", "contact line"],
-                "name_excludes_any": [
-                    "2022",
-                    "2023",
-                    "2024",
-                    "31 december 2022",
-                    "31 december 2023",
-                    "31 december 2024",
-                    "24 october 2022",
-                    "2014",
-                ],
                 "geometry_any": ["LineString", "MultiLineString", "GeometryCollection"],
             },
         },
@@ -100,15 +92,7 @@ DEFAULT_RULES = {
                 "dashArray": "7,5",
             },
             "match": {
-                "name_contains_any": [
-                    "frontline 31 december 2022",
-                    "frontline 31 december 2023",
-                    "frontline 31 december 2024",
-                    "frontline 24 october 2022",
-                    "2022",
-                    "2023",
-                    "2024",
-                ],
+                "name_contains_any": ["frontline", "front line", "contact line"],
                 "geometry_any": ["LineString", "MultiLineString", "GeometryCollection"],
             },
         },
@@ -164,8 +148,8 @@ DEFAULT_RULES = {
         },
         {
             "id": "russian_defense_line",
-            "label": "Russian Defense Lines",
-            "description": "Russian defensive belts, prepared defensive lines and fortification-related line features.",
+            "label": "Defense Lines (source labels)",
+            "description": "Defensive line and fortification-related features; this category does not establish affiliation.",
             "display": {
                 "color": "#F9A825",
                 "weight": 3,
@@ -706,6 +690,13 @@ def feature_matches_rule(feature, rule):
     style_contains_any = [normalize_text(item) for item in match.get("style_contains_any", [])]
     geometry_any = set(match.get("geometry_any", []))
 
+    if rule.get("id") in {"current_frontline", "historical_frontline"}:
+        is_frontline = any(term in name for term in ("frontline", "front line", "contact line"))
+        is_dated = bool(re.search(r"\b(?:19|20)\d{2}\b", name))
+        if not is_frontline or is_dated != (rule["id"] == "historical_frontline"):
+            return False
+        contains_any = excludes_any = []
+
     if contains_any and not any(item in name for item in contains_any):
         return False
 
@@ -1009,6 +1000,70 @@ def kml_to_geojson(kml_text: str, rules):
     return geojson, summary, overlay_geojson, legend
 
 
+def stable_hash(value):
+    encoded = json.dumps(value, ensure_ascii=False, sort_keys=True,
+                         separators=(",", ":"), allow_nan=False).encode("utf-8")
+    return hashlib.sha256(encoded).hexdigest()
+
+
+def feature_hash(feature, geometry_only=False):
+    if geometry_only:
+        return stable_hash(feature.get("geometry"))
+    properties = dict(feature.get("properties", {}))
+    properties.pop("updated_at", None)
+    return stable_hash({"geometry": feature.get("geometry"), "properties": properties})
+
+
+def collection_hash(collection, geometry_only=False):
+    return stable_hash(sorted(feature_hash(feature, geometry_only)
+                              for feature in collection.get("features", [])))
+
+
+def previous_collection(path):
+    if not path.exists():
+        return None
+    with path.open(encoding="utf-8") as file:
+        data = json.load(file)
+    if data.get("type") != "FeatureCollection" or not isinstance(data.get("features"), list):
+        raise ValueError(f"Invalid previous snapshot: {path}")
+    return data
+
+
+def apply_freshness(collection, previous, checked_at):
+    """Distinguish a successful check, content edits and actual geometry changes."""
+    metadata = collection["metadata"]
+    previous_metadata = (previous or {}).get("metadata", {})
+    for key, geometry_only in (("content", False), ("geometry", True)):
+        digest = collection_hash(collection, geometry_only)
+        old_digest = collection_hash(previous, geometry_only) if previous is not None else None
+        status = "baseline" if old_digest is None else ("changed" if digest != old_digest else "unchanged")
+        metadata[f"{key}_sha256"] = digest
+        metadata[f"{key}_status"] = status
+        metadata[f"{key}_changed_at"] = (
+            checked_at if status == "changed" else
+            previous_metadata.get(f"{key}_changed_at") if status == "unchanged" else None
+        )
+    metadata["checked_at"] = metadata["generated_at"] = checked_at
+
+    # Preserve the collection timestamp of unchanged features rather than
+    # manufacturing a change in every feature on each successful check.
+    old_dates = {
+        feature_hash(feature): feature.get("properties", {}).get("updated_at")
+        for feature in (previous or {}).get("features", [])
+    }
+    for feature in collection["features"]:
+        properties = feature.get("properties", {})
+        properties["updated_at"] = old_dates.get(feature_hash(feature)) or checked_at
+
+
+def write_json(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    with temporary.open("w", encoding="utf-8") as file:
+        json.dump(value, file, ensure_ascii=False, indent=2, allow_nan=False)
+    temporary.replace(path)
+
+
 def main():
     print("Loading Suriyak classification rules...")
     rules = load_rules()
@@ -1025,19 +1080,25 @@ def main():
     print("Converting KML to GeoJSON...")
     geojson, summary, overlay_geojson, legend = kml_to_geojson(kml_text, rules)
 
-    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    # Do not publish a successful-looking empty snapshot.
+    if not geojson["features"] or not overlay_geojson["features"] or not legend["categories"]:
+        raise RuntimeError("Suriyak extraction returned empty data; previous files retained.")
 
-    with OUTPUT_PATH.open("w", encoding="utf-8") as f:
-        json.dump(geojson, f, ensure_ascii=False, indent=2)
+    checked_at = now_utc()
+    for collection, path, report in (
+        (geojson, OUTPUT_PATH, summary),
+        (overlay_geojson, OVERLAY_PATH, legend),
+    ):
+        apply_freshness(collection, previous_collection(path), checked_at)
+        report.update({key: value for key, value in collection["metadata"].items()
+                       if key in {"checked_at", "generated_at"} or key.startswith(("content_", "geometry_"))})
 
-    with SUMMARY_PATH.open("w", encoding="utf-8") as f:
-        json.dump(summary, f, ensure_ascii=False, indent=2)
+    for path, value in ((OUTPUT_PATH, geojson), (SUMMARY_PATH, summary),
+                        (OVERLAY_PATH, overlay_geojson), (LEGEND_PATH, legend)):
+        write_json(path, value)
 
-    with OVERLAY_PATH.open("w", encoding="utf-8") as f:
-        json.dump(overlay_geojson, f, ensure_ascii=False, indent=2)
-
-    with LEGEND_PATH.open("w", encoding="utf-8") as f:
-        json.dump(legend, f, ensure_ascii=False, indent=2)
+    print(f"Overlay content: {legend['content_status']}; geometry: {legend['geometry_status']}")
+    print(f"Last geometry change detected: {legend['geometry_changed_at'] or 'not yet established'}")
 
     print(f"Saved GeoJSON: {OUTPUT_PATH}")
     print(f"Saved summary: {SUMMARY_PATH}")
@@ -1066,3 +1127,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
