@@ -45,7 +45,8 @@ const bordersUrl = 'https://raw.githubusercontent.com/datasets/geo-countries/mas
 const historicalDeltaUrl = './data/territorial_delta_30days.geojson';
 const suriyakOverlayUrl = './data/suriyak_overlay.geojson';
 const suriyakLegendUrl = './data/suriyak_legend.json';
-const SURIYAK_CATEGORY_STORAGE_KEY = 'ukraine_front_suriyak_category_selection_v1';
+const SURIYAK_CATEGORY_STORAGE_KEY = 'ukraine_front_suriyak_category_selection_v2';
+const SURIYAK_CACHE_MS = 60_000;
 
 const borderCountries = new Set([
   'Ukraine',
@@ -154,6 +155,10 @@ const appState = {
   historicalDelta: null,
   suriyakOverlay: null,
   suriyakLegend: null,
+  suriyakLegendLoadedAt: 0,
+  suriyakLegendRequest: null,
+  suriyakOverlayVersion: null,
+  suriyakRefreshId: 0,
   suriyakSelectedCategories: null,
   annotationsController: null,
   latestFirmsSummary: null,
@@ -303,8 +308,8 @@ function addClusterSeverity(summary) {
   };
 }
 
-async function fetchJson(url) {
-  const response = await fetch(url);
+async function fetchJson(url, options) {
+  const response = await fetch(url, options);
   if (!response.ok) {
     throw new Error(`HTTP ${response.status} – ${url}`);
   }
@@ -351,22 +356,22 @@ function getSuriyakCategoriesFromLegend(legend) {
 
 
 const suriyakHungarianLabels = {
-  current_frontline: 'Jelenlegi fő frontvonal',
+  current_frontline: 'Dátum nélküli fő frontvonal',
   historical_frontline: 'Történelmi frontvonalak',
   russian_control: 'Orosz ellenőrzésű területek',
   ukrainian_control: 'Ukrán ellenőrzés / AFU állások',
-  russian_defense_line: 'Orosz védelmi vonalak',
+  russian_defense_line: 'Védelmi vonalak (forrásjelölés)',
   historical_border_2014: '2014-es határvonalak és korábbi érintkezési vonalak',
   operational_sector: 'Műveleti szektorok / regionális területek',
   other_suriyak: 'Egyéb Suriyak rétegek'
 };
 
 const suriyakHungarianDescriptions = {
-  current_frontline: 'A Suriyak által jelölt jelenlegi vagy fő érintkezési vonal. DeepState mellé kapcsolva összehasonlító rétegként érdemes használni.',
+  current_frontline: 'Dátum nélküli frontvonal; aktualitása a forrás fájljából önmagában nem igazolható.',
   historical_frontline: 'Korábbi, dátummal jelölt frontvonalak és történeti érintkezési vonalak. Nem aktuális frontként, hanem összehasonlítási háttérként kezelendők.',
   russian_control: 'Orosz vagy oroszbarát erőkhöz kötött ellenőrzési területek, illetve ezek határvonalai.',
   ukrainian_control: 'Ukrán fegyveres erőkhöz vagy ukrán ellenőrzésű állásokhoz kötött területek és pozíciók.',
-  russian_defense_line: 'Orosz védelmi övek, előkészített védelmi vonalak és erődítési jellegű vonalas elemek.',
+  russian_defense_line: 'Védelmi és erődítési jellegű elemek; e kategória önmagában nem igazolja a hovatartozást.',
   historical_border_2014: '2014-es határvonalak, korábbi érintkezési vonalak és régebbi pozíciós hivatkozások.',
   operational_sector: 'Térségi vagy műveleti szektorokat jelölő Suriyak elemek, például Szumi, Harkiv, Donyeck, Zaporizzsja vagy Herszon térségében.',
   other_suriyak: 'Automatikusan nem besorolt Suriyak elemek. Elemzési következtetés előtt külön ellenőrzést igényelnek.'
@@ -405,22 +410,23 @@ function ensureSuriyakCategorySelection(legend) {
     appState.suriyakSelectedCategories = saved || new Set(ids);
   }
 
-  ids.forEach(id => {
-    if (!appState.suriyakSelectedCategories.has(id) && appState.suriyakSelectedCategories.size === 0) {
-      appState.suriyakSelectedCategories.add(id);
-    }
-  });
-
   return appState.suriyakSelectedCategories;
 }
 
 async function loadSuriyakLegend() {
-  if (appState.suriyakLegend) {
+  if (appState.suriyakLegend && Date.now() - appState.suriyakLegendLoadedAt < SURIYAK_CACHE_MS) {
     return appState.suriyakLegend;
   }
-
-  appState.suriyakLegend = await fetchJson(suriyakLegendUrl);
-  return appState.suriyakLegend;
+  if (!appState.suriyakLegendRequest) {
+    appState.suriyakLegendRequest = fetchJson(suriyakLegendUrl, { cache: 'no-store' })
+      .then(legend => {
+        appState.suriyakLegend = legend;
+        appState.suriyakLegendLoadedAt = Date.now();
+        return legend;
+      })
+      .finally(() => { appState.suriyakLegendRequest = null; });
+  }
+  return appState.suriyakLegendRequest;
 }
 
 function updateSuriyakSubpanelVisibility(isVisible) {
@@ -476,19 +482,34 @@ function buildSuriyakCategoryList(legend) {
 function updateSuriyakLegendPanel(legend) {
   const categories = getSuriyakCategoriesFromLegend(legend);
   const total = Number(legend?.total_overlay_features || 0);
-  const generatedAt = legend?.generated_at ? String(legend.generated_at).slice(0, 10) : 'n/a';
+  const checkedAt = legend?.checked_at || legend?.generated_at;
+  const formatDate = value => value ? new Date(value).toLocaleString('hu-HU', {
+    year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit'
+  }) : 'még nem ismert';
+  const geometryStatus = {
+    changed: 'változott', unchanged: 'nem változott', baseline: 'első mérés'
+  }[legend?.geometry_status] || 'nincs mérési előzmény';
+  const contentStatus = {
+    changed: 'változott', unchanged: 'nem változott', baseline: 'első mérés'
+  }[legend?.content_status] || 'nincs mérési előzmény';
+  const stale = checkedAt && Date.now() - Date.parse(checkedAt) > 48 * 3600_000;
 
   if (dom.suriyakLayerMeta) {
-    dom.suriyakLayerMeta.textContent = `${formatSuriyakNumber(total)} objektum • Frissítve: ${generatedAt}`;
+    dom.suriyakLayerMeta.textContent = `${formatSuriyakNumber(total)} objektum`;
   }
 
   buildSuriyakCategoryList(legend);
 
   if (dom.suriyakLegendNote) {
-    dom.suriyakLegendNote.innerHTML = `
-      A kategóriák automatikusan kerülnek besorolásra a <code>suriyak_style_rules.json</code> alapján.
-      Az elnevezések elemzési célokat szolgálnak, és nem a Suriyak hivatalos kategóriái.
-    `;
+    const noCurrent = !categories.some(category => category.id === 'current_frontline' && category.feature_count > 0);
+    dom.suriyakLegendNote.textContent =
+      `Utolsó sikeres ellenőrzés: ${formatDate(checkedAt)}. ` +
+      `Térképi geometria: ${geometryStatus}. ` +
+      `Utolsó észlelt geometriai változás: ${formatDate(legend?.geometry_changed_at)}. ` +
+      `Rétegtartalom: ${contentStatus}. ` +
+      (stale ? 'Figyelem: az ellenőrzés több mint 48 órája történt. ' : '') +
+      (noCurrent ? 'Nincs külön, dátum nélküli fő frontvonal a forrásban. ' : '') +
+      'A dátummal ellátott vonalak történeti rétegek. Az ellenőrzés ideje nem a forrás publikálási ideje.';
   }
 }
 
@@ -540,16 +561,24 @@ function filterSuriyakOverlayByCategories(data) {
   };
 }
 
-async function loadSuriyakOverlay() {
-  if (appState.suriyakOverlay) {
+async function loadSuriyakOverlay(legend) {
+  const version = legend?.content_sha256 || legend?.generated_at || null;
+  if (version && appState.suriyakOverlay && appState.suriyakOverlayVersion === version) {
     return appState.suriyakOverlay;
   }
-
-  appState.suriyakOverlay = await fetchJson(suriyakOverlayUrl);
-  return appState.suriyakOverlay;
+  const url = version ? `${suriyakOverlayUrl}?v=${encodeURIComponent(version)}` : suriyakOverlayUrl;
+  const data = await fetchJson(url, { cache: 'no-store' });
+  if (legend?.content_sha256 && data?.metadata?.content_sha256 !== legend.content_sha256) {
+    appState.suriyakLegendLoadedAt = 0;
+    throw new Error('A Suriyak réteg és jelmagyarázat verziója eltér; próbáld újra a betöltést.');
+  }
+  appState.suriyakOverlay = data;
+  appState.suriyakOverlayVersion = version;
+  return data;
 }
 
 async function refreshSuriyak() {
+  const refreshId = ++appState.suriyakRefreshId;
   try {
     if (!layerState.suriyakLayer) return;
 
@@ -565,9 +594,10 @@ async function refreshSuriyak() {
     }
 
     updateSuriyakSubpanelVisibility(true);
-    await syncSuriyakLegendPanel();
-
-    const data = await loadSuriyakOverlay();
+    const legend = await syncSuriyakLegendPanel();
+    if (!legend) throw new Error("A Suriyak jelmagyarázat nem tölthető be.");
+    const data = await loadSuriyakOverlay(legend);
+    if (refreshId !== appState.suriyakRefreshId || !dom.toggleSuriyak?.checked) return;
     const filteredData = filterSuriyakOverlayByCategories(data);
     renderSuriyakLayer(layerState, filteredData);
 
@@ -578,6 +608,7 @@ async function refreshSuriyak() {
     const shown = filteredData.features?.length || 0;
     setStatus(`Suriyak betöltve: ${formatSuriyakNumber(shown)} objektum`);
   } catch (error) {
+    if (refreshId !== appState.suriyakRefreshId) return;
     console.error('Suriyak overlay hiba:', error);
 
     if (layerState.suriyakLayer) {
@@ -2629,7 +2660,13 @@ function bindLayerToggles() {
     }
   });
 
-  dom.toggleSuriyak?.addEventListener('change', refreshSuriyak);
+  dom.toggleSuriyak?.addEventListener('change', () => {
+    appState.suriyakLegendLoadedAt = 0;
+    refreshSuriyak();
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && dom.toggleSuriyak?.checked) refreshSuriyak();
+  });
   dom.toggleSatelliteContrast?.addEventListener('change', refreshSatelliteContrastMode);
 
   dom.suriyakCategoryList?.addEventListener('change', async (event) => {
@@ -2912,4 +2949,6 @@ async function init() {
 }
 
 init();
+
+
 
