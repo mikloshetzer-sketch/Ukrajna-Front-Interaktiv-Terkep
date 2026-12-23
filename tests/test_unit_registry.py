@@ -12,9 +12,17 @@ class HistoricalRegistryTest(unittest.TestCase):
 
     def test_real_historical_sample(self):
         result=build_registry(self.payload,self.as_of)
-        self.assertEqual(result["summary"]["records"],21)
-        self.assertEqual(result["summary"]["by_service"],{"air_assault_forces":3,"ground_forces":16,"naval_forces":2})
-        self.assertEqual(len(result["sources"]),1)
+        summary = result["summary"]
+        expected = {"2022-12":21, "2023-01":21, "2023-02":22, "2023-03":20}
+        for month, count in expected.items():
+            self.assertEqual(summary["by_month"][month], count)
+        self.assertEqual(summary["by_month_service"]["2022-12"],
+                         {"air_assault_forces":3,"ground_forces":16,"naval_forces":2})
+        self.assertEqual(summary["records"], sum(summary["by_month"].values()))
+        self.assertEqual(summary["records"], sum(summary["by_year"].values()))
+        for month, counts in summary["by_month_service"].items():
+            self.assertEqual(sum(counts.values()), summary["by_month"][month])
+        self.assertGreaterEqual(len(result["sources"]), 4)
 
     def test_reject_duplicate(self):
         bad=copy.deepcopy(self.payload)
