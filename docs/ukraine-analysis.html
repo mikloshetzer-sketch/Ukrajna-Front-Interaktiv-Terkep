@@ -2696,6 +2696,8 @@ function isSuriyakCurrentFrontline(feature){
     feature?.properties?.name || ''
   ).toLowerCase();
 
+  if (/\b(?:19|20)\d{2}\b/.test(name)) return false;
+
   return (
     category === 'current_frontline' ||
     name.includes('current frontline') ||
@@ -3238,7 +3240,11 @@ async function loadFrontComparisonAndFortressCities(){
     }
 
     if(!suriyakLines.length){
-      throw new Error('A Suriyak aktuális frontvonala nem található.');
+      if(badge) badge.textContent = 'nincs igazolt aktuális vonal';
+      const notice = '<div class="comparison-error">A forrás nem tartalmaz külön, dátum nélküli fő frontvonalat. A dátumozott történeti rétegeket nem használjuk aktuális összehasonlításra.</div>';
+      if(comparisonHost) comparisonHost.innerHTML = notice;
+      if(fortressHost) fortressHost.innerHTML = notice;
+      return;
     }
 
     const comparison = compareFrontLines(
@@ -4520,6 +4526,9 @@ loadPdfReports();
 
 </body>
 </html>
+
+
+
 
 
 
