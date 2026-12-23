@@ -22,7 +22,7 @@ import {
   renderDeepStrikesLayer,
   renderNavalAttacksLayer,
   resetAllSavedDeepStrikeLabels
-} from './map/layers.js';
+} from './map/layers.js?v=suriyak-history-v1';
 import { initAnnotations } from './map/annotations.js';
 import { initCoordinateMarkers } from './map/coordinateMarkers.js';
 import { initMeasureTool } from './map/measureTool.js';
@@ -47,6 +47,7 @@ const suriyakOverlayUrl = './data/suriyak_overlay.geojson';
 const suriyakLegendUrl = './data/suriyak_legend.json';
 const SURIYAK_CATEGORY_STORAGE_KEY = 'ukraine_front_suriyak_category_selection_v2';
 const SURIYAK_CACHE_MS = 60_000;
+const SURIYAK_HISTORY_STORAGE_KEY = 'ukraine_front_suriyak_history_selection_v1';
 
 const borderCountries = new Set([
   'Ukraine',
@@ -160,6 +161,8 @@ const appState = {
   suriyakOverlayVersion: null,
   suriyakRefreshId: 0,
   suriyakSelectedCategories: null,
+  suriyakHistoricalSelection: null,
+  suriyakHistoricalGroups: [],
   annotationsController: null,
   latestFirmsSummary: null,
   latestFirmsPoints: [],
@@ -434,7 +437,116 @@ function updateSuriyakSubpanelVisibility(isVisible) {
   dom.suriyakSubpanel.classList.toggle('is-open', Boolean(isVisible));
 }
 
-function buildSuriyakCategoryList(legend) {
+// Historical dates come from the source names, not from the download timestamp.
+function getSuriyakHistoricalKey(name) {
+  const value = String(name || '').toLowerCase();
+  const months = ['january','february','march','april','may','june',
+    'july','august','september','october','november','december'];
+  const dateKey = (year, month, day) => {
+    const date = new Date(Date.UTC(year, month - 1, day));
+    return date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 &&
+      date.getUTCDate() === day
+      ? [year, String(month).padStart(2, '0'), String(day).padStart(2, '0')].join('-')
+      : null;
+  };
+  const named = value.match(/\b(\d{1,2})\s+([a-z]+)\s+((?:19|20)\d{2})\b/);
+  if (named && months.includes(named[2])) {
+    const key = dateKey(Number(named[3]), months.indexOf(named[2]) + 1, Number(named[1]));
+    if (key) return key;
+  }
+  const monthFirst = value.match(/\b([a-z]+)\s+(\d{1,2}),?\s+((?:19|20)\d{2})\b/);
+  if (monthFirst && months.includes(monthFirst[1])) {
+    const key = dateKey(Number(monthFirst[3]), months.indexOf(monthFirst[1]) + 1, Number(monthFirst[2]));
+    if (key) return key;
+  }
+  const iso = value.match(/\b((?:19|20)\d{2})[-./](\d{1,2})[-./](\d{1,2})\b/);
+  if (iso) {
+    const key = dateKey(Number(iso[1]), Number(iso[2]), Number(iso[3]));
+    if (key) return key;
+  }
+  return value.match(/\b(?:19|20)\d{2}\b/)?.[0] || 'unknown';
+}
+
+function formatSuriyakHistoricalDate(key) {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(key)) return key.replaceAll('-', '. ') + '.';
+  if (/^\d{4}$/.test(key)) return key + ' (pontos nap nélkül)';
+  return 'Nem azonosítható dátum';
+}
+
+function buildSuriyakHistoricalGroups(data) {
+  const groups = new Map();
+  for (const feature of data?.features || []) {
+    if (feature?.properties?.suriyak_category !== 'historical_frontline') continue;
+    const key = getSuriyakHistoricalKey(feature.properties.name);
+    if (!groups.has(key)) groups.set(key, {key, label: formatSuriyakHistoricalDate(key), count: 0});
+    groups.get(key).count += 1;
+  }
+  const dates = [...groups.values()].sort((a,b) => {
+    if (a.key === 'unknown') return 1;
+    if (b.key === 'unknown') return -1;
+    return a.key.localeCompare(b.key);
+  });
+  // Pin known dates to stable, distinguishable colors. Additional dates
+  // automatically receive colors from the remaining palette.
+  const fixed = {
+    '2022-10-24':'#0d9488', '2022-12-31':'#2563eb',
+    '2023-12-31':'#7c3aed', '2024-12-31':'#b45309',
+    '2025-12-31':'#be185d',
+  };
+  const palette = ['#0891b2','#16a34a','#a21caf','#ea580c','#4f46e5','#64748b','#ca8a04'];
+  const dashes = ['4,4','9,4','3,4,10,4','12,5','6,3'];
+  let extra = 0;
+  return dates.map((group, i) => ({
+    ...group, color: fixed[group.key] || palette[extra++ % palette.length],
+    dash: dashes[i % dashes.length],
+  }));
+}
+
+function ensureSuriyakHistorySelection(groups, selectedCategories) {
+  if (appState.suriyakHistoricalSelection === null) {
+    let saved = null;
+    try {
+      const loaded = JSON.parse(localStorage.getItem(SURIYAK_HISTORY_STORAGE_KEY));
+      if (Array.isArray(loaded)) saved = loaded;
+    } catch (error) {
+      console.warn('Could not load Suriyak history selection:', error);
+    }
+    appState.suriyakHistoricalSelection = new Set(
+      saved || (selectedCategories.has('historical_frontline') ? groups.map(group => group.key) : [])
+    );
+  }
+  appState.suriyakHistoricalGroups = groups;
+  const selection = appState.suriyakHistoricalSelection;
+  if (groups.some(group => selection.has(group.key))) selectedCategories.add('historical_frontline');
+  else selectedCategories.delete('historical_frontline');
+  return selection;
+}
+
+function saveSuriyakHistorySelection() {
+  try {
+    localStorage.setItem(SURIYAK_HISTORY_STORAGE_KEY,
+      JSON.stringify([...appState.suriyakHistoricalSelection]));
+  } catch (error) {
+    console.warn('Could not save Suriyak history selection:', error);
+  }
+}
+
+function renderSuriyakHistoryRows(groups, selection) {
+  if (!groups.length) return '';
+  return `<div class="suriyak-history-dates">
+    ${groups.map(group => `
+      <label class="suriyak-history-row" title="A forrás által így dátumozott történeti frontvonal. Nem aktuális frontvonal.">
+        <input type="checkbox" class="suriyak-history-toggle" data-history-key="${group.key}"
+          ${selection.has(group.key) ? 'checked' : ''}>
+        <span class="suriyak-history-swatch" style="border-top-color:${group.color}"></span>
+        <span>${group.label}</span>
+        <span class="suriyak-category-count">${formatSuriyakNumber(group.count)} db</span>
+      </label>`).join('')}
+    <div class="suriyak-history-note">A dátumok a forrás feliratai; külön-külön vagy együtt kapcsolhatók.</div>
+  </div>`;
+}
+
+function buildSuriyakCategoryList(legend, overlay = null) {
   if (!dom.suriyakCategoryList) return;
 
   const categories = getSuriyakCategoriesFromLegend(legend);
@@ -448,10 +560,14 @@ function buildSuriyakCategoryList(legend) {
   }
 
   const selected = ensureSuriyakCategorySelection(legend);
+  const groups = overlay ? buildSuriyakHistoricalGroups(overlay) : [];
+  const historySelection = groups.length ? ensureSuriyakHistorySelection(groups, selected) : null;
 
   dom.suriyakCategoryList.innerHTML = categories.map(category => {
     const id = category.id;
-    const checked = selected.has(id) ? 'checked' : '';
+    const isHistory = id === 'historical_frontline' && groups.length > 0;
+    const checked = (isHistory ? groups.every(group => historySelection.has(group.key)) : selected.has(id))
+      ? 'checked' : '';
     const color = getSuriyakCategoryColor(category);
     const count = Number(category.feature_count || 0);
     const lengthKm = Number(category.total_length_km || 0);
@@ -475,8 +591,14 @@ function buildSuriyakCategoryList(legend) {
         <span>${getSuriyakHungarianLabel(category)}</span>
         <span class="suriyak-category-count">${formatSuriyakNumber(count)} objektum${metricText}</span>
       </label>
+      ${isHistory ? renderSuriyakHistoryRows(groups, historySelection) : ''}
     `;
   }).join('');
+  if (groups.length) {
+    const master = dom.suriyakCategoryList.querySelector('[data-category-id="historical_frontline"]');
+    if (master) master.indeterminate = groups.some(group => historySelection.has(group.key)) &&
+      !groups.every(group => historySelection.has(group.key));
+  }
 }
 
 function updateSuriyakLegendPanel(legend) {
@@ -498,7 +620,9 @@ function updateSuriyakLegendPanel(legend) {
     dom.suriyakLayerMeta.textContent = `${formatSuriyakNumber(total)} objektum`;
   }
 
-  buildSuriyakCategoryList(legend);
+  const version = legend?.content_sha256 || legend?.generated_at || null;
+  buildSuriyakCategoryList(legend,
+    version && appState.suriyakOverlayVersion === version ? appState.suriyakOverlay : null);
 
   if (dom.suriyakLegendNote) {
     const noCurrent = !categories.some(category => category.id === 'current_frontline' && category.feature_count > 0);
@@ -544,21 +668,25 @@ function getActiveSuriyakCategoryIds() {
 
 function filterSuriyakOverlayByCategories(data) {
   const selected = getActiveSuriyakCategoryIds();
-
-  if (!selected.size) {
-    return {
-      ...(data || {}),
-      features: [],
-    };
+  const historyGroups = new Map(buildSuriyakHistoricalGroups(data).map(group => [group.key, group]));
+  const historySelection = appState.suriyakHistoricalSelection;
+  const features = [];
+  for (const feature of data?.features || []) {
+    const category = feature?.properties?.suriyak_category || 'other_suriyak';
+    if (!selected.has(category)) continue;
+    if (category !== 'historical_frontline') {
+      features.push(feature);
+      continue;
+    }
+    const key = getSuriyakHistoricalKey(feature.properties.name);
+    if (historySelection && !historySelection.has(key)) continue;
+    const group = historyGroups.get(key);
+    // Display-only copy: never change the downloaded data or source attributes.
+    features.push({...feature, properties: {
+      ...feature.properties, suriyak_history_display: {color:group.color, dashArray:group.dash}
+    }});
   }
-
-  return {
-    ...(data || {}),
-    features: (data?.features || []).filter(feature => {
-      const category = feature?.properties?.suriyak_category || 'other_suriyak';
-      return selected.has(category);
-    }),
-  };
+  return {...(data || {}), features};
 }
 
 async function loadSuriyakOverlay(legend) {
@@ -598,6 +726,7 @@ async function refreshSuriyak() {
     if (!legend) throw new Error("A Suriyak jelmagyarázat nem tölthető be.");
     const data = await loadSuriyakOverlay(legend);
     if (refreshId !== appState.suriyakRefreshId || !dom.toggleSuriyak?.checked) return;
+    buildSuriyakCategoryList(legend, data);
     const filteredData = filterSuriyakOverlayByCategories(data);
     renderSuriyakLayer(layerState, filteredData);
 
@@ -2671,27 +2800,41 @@ function bindLayerToggles() {
 
   dom.suriyakCategoryList?.addEventListener('change', async (event) => {
     const target = event.target;
-    if (!target?.classList?.contains('suriyak-category-toggle')) return;
-
-    const categoryId = target.dataset.categoryId;
-    if (!categoryId) return;
+    const isHistory = target?.classList?.contains('suriyak-history-toggle');
+    const isCategory = target?.classList?.contains('suriyak-category-toggle');
+    if (!isHistory && !isCategory) return;
 
     if (!appState.suriyakSelectedCategories) {
       const legend = await loadSuriyakLegend();
       ensureSuriyakCategorySelection(legend);
     }
+    const selected = appState.suriyakSelectedCategories;
+    const groups = appState.suriyakHistoricalGroups;
+    const historySelection = appState.suriyakHistoricalSelection;
 
-    if (target.checked) {
-      appState.suriyakSelectedCategories.add(categoryId);
-    } else {
-      appState.suriyakSelectedCategories.delete(categoryId);
+    if (isHistory && historySelection) {
+      const key = target.dataset.historyKey;
+      if (target.checked) historySelection.add(key);
+      else historySelection.delete(key);
+      if (groups.some(group => historySelection.has(group.key))) selected.add('historical_frontline');
+      else selected.delete('historical_frontline');
+      saveSuriyakHistorySelection();
+    } else if (isCategory) {
+      const categoryId = target.dataset.categoryId;
+      if (!categoryId) return;
+      if (target.checked) selected.add(categoryId);
+      else selected.delete(categoryId);
+      if (categoryId === 'historical_frontline' && historySelection && groups.length) {
+        for (const group of groups) {
+          if (target.checked) historySelection.add(group.key);
+          else historySelection.delete(group.key);
+        }
+        saveSuriyakHistorySelection();
+      }
     }
 
     saveSuriyakCategorySelection();
-
-    if (dom.toggleSuriyak?.checked) {
-      await refreshSuriyak();
-    }
+    if (dom.toggleSuriyak?.checked) await refreshSuriyak();
   });
   dom.toggleFirms.addEventListener('change', refreshFirms);
   dom.toggleOsint.addEventListener('change', refreshOsint);
