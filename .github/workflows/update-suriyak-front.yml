@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: suriyak-update-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   update-suriyak-front:
     runs-on: ubuntu-latest
@@ -23,9 +27,20 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Test Suriyak data contract
+        run: python -m unittest discover -s tests -p test_suriyak_freshness.py -v
+
       - name: Run Suriyak front updater
         run: |
           python scripts/update_suriyak_front.py
+
+      - name: Synchronize legacy docs data
+        run: |
+          mkdir -p docs/data
+          for file in suriyak_front.geojson suriyak_front_summary.json suriyak_overlay.geojson suriyak_legend.json; do
+            cp "data/$file" "docs/data/$file"
+            cmp "data/$file" "docs/data/$file"
+          done
 
       - name: Commit updated Suriyak data
         run: |
@@ -36,7 +51,10 @@ jobs:
           git add data/suriyak_front_summary.json
           git add data/suriyak_overlay.geojson
           git add data/suriyak_legend.json
-          git add data/suriyak_style_rules.json
+          git add docs/data/suriyak_front.geojson
+          git add docs/data/suriyak_front_summary.json
+          git add docs/data/suriyak_overlay.geojson
+          git add docs/data/suriyak_legend.json
 
           if git diff --cached --quiet; then
             echo "No Suriyak data changes to commit."
