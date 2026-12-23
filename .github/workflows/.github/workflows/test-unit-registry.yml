@@ -1,0 +1,58 @@
+name: Test historical unit registry
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-registry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run registry tests
+        run: python -m unittest discover -s tests -p test_unit_registry.py -v
+
+      - name: Rebuild historical registry into a temporary file
+        run: |
+          python scripts/build_unit_registry.py --output "$RUNNER_TEMP/unit_registry_historical.json"
+
+      - name: Verify generated data and write summary
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          expected = json.loads(Path("data/unit_registry_historical.json").read_text(encoding="utf-8"))
+          generated = json.loads((Path(os.environ["RUNNER_TEMP"]) / "unit_registry_historical.json").read_text(encoding="utf-8"))
+
+          if expected != generated:
+              raise SystemExit("ERROR: Generated registry differs from the stored registry.")
+
+          summary = generated["summary"]
+          lines = [
+              "## Historical unit registry — test passed",
+              "",
+              f"- Historical catalog records: {summary['records']}",
+              f"- Source batches: {len(generated['sources'])}",
+              "- Stored and generated data: identical",
+              "- No repository files changed",
+              "",
+              "### Records by historical catalog month",
+              *[f"- {month}: {count}" for month, count in summary["by_month"].items()],
+          ]
+          print("\n".join(lines))
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as file:
+              file.write("\n".join(lines) + "\n")
+          PY
