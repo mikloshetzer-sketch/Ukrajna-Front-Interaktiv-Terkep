@@ -2,21 +2,66 @@
   "schema_version": 1,
   "record_kind": "catalog_added",
   "note": "Counts are additions to historical source catalogs, not total force strength or deployment data.",
-  "content_sha256": "cf8f826e0025802044da7edf6e3e32f166fb3f72bc8b80a2e46d1dd647ef5d0d",
+  "content_sha256": "b2df6bb99782eadadec417e76aac9d71526080d78092f026c16a07f36095826e",
   "summary": {
-    "records": 21,
+    "records": 84,
     "by_service": {
-      "air_assault_forces": 3,
-      "ground_forces": 16,
-      "naval_forces": 2
+      "air_assault_forces": 4,
+      "air_force": 1,
+      "border_guard": 1,
+      "ground_forces": 54,
+      "national_guard": 9,
+      "naval_forces": 7,
+      "police": 2,
+      "territorial_defense": 1,
+      "volunteer_army": 5
     },
     "by_month": {
-      "2022-12": 21
+      "2022-12": 21,
+      "2023-01": 21,
+      "2023-02": 22,
+      "2023-03": 20
+    },
+    "by_year": {
+      "2022": 21,
+      "2023": 63
+    },
+    "by_month_service": {
+      "2022-12": {
+        "air_assault_forces": 3,
+        "ground_forces": 16,
+        "naval_forces": 2
+      },
+      "2023-01": {
+        "ground_forces": 18,
+        "naval_forces": 2,
+        "police": 1
+      },
+      "2023-02": {
+        "border_guard": 1,
+        "ground_forces": 11,
+        "national_guard": 6,
+        "naval_forces": 3,
+        "police": 1
+      },
+      "2023-03": {
+        "air_assault_forces": 1,
+        "air_force": 1,
+        "ground_forces": 9,
+        "national_guard": 3,
+        "territorial_defense": 1,
+        "volunteer_army": 5
+      }
     },
     "by_unit_type": {
       "artillery_unit": 1,
-      "battalion": 2,
-      "brigade": 18
+      "battalion": 10,
+      "brigade": 63,
+      "command": 4,
+      "detachment": 1,
+      "legion": 1,
+      "other": 1,
+      "regiment": 3
     }
   },
   "sources": [
@@ -32,6 +77,45 @@
       "source_name": "MilitaryLand.net",
       "source_title": "Website recap – December 2022",
       "source_url": "https://militaryland.net/news/website-recap-december-2022/"
+    },
+    {
+      "adaptation": "Hungarian labels and broad service/type categories; no deployment information. The month is the catalog coverage month, not an activation date.",
+      "author": "Jerome Rendall",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added",
+      "source_name": "MilitaryLand.net",
+      "source_title": "Website recap – January 2023",
+      "source_url": "https://militaryland.net/news/website-recap-january-2023/"
+    },
+    {
+      "adaptation": "Hungarian labels and broad service/type categories; no deployment information. The month is the catalog coverage month, not an activation date.",
+      "author": "Jerome Rendall",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added",
+      "source_name": "MilitaryLand.net",
+      "source_title": "Website recap – February 2023",
+      "source_url": "https://militaryland.net/news/website-recap-february-2023/"
+    },
+    {
+      "adaptation": "Hungarian labels and broad service/type categories; no deployment information. The month is the catalog coverage month, not an activation date.",
+      "author": "Jerome Rendall",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added",
+      "source_name": "MilitaryLand.net",
+      "source_title": "Website recap – March 2023",
+      "source_url": "https://militaryland.net/news/website-recap-march-2023/"
     }
   ],
   "items": [
@@ -265,6 +349,700 @@
       "covered_month": "2022-12",
       "published_on": "2023-01-04",
       "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-01",
+      "side": "Ukraine",
+      "designation_hu": "15. tüzérfelderítő dandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-02",
+      "side": "Ukraine",
+      "designation_hu": "19. rakétadandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-03",
+      "side": "Ukraine",
+      "designation_hu": "21. gépesített dandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-04",
+      "side": "Ukraine",
+      "designation_hu": "26. tüzérdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-05",
+      "side": "Ukraine",
+      "designation_hu": "27. rakéta-tüzérdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-06",
+      "side": "Ukraine",
+      "designation_hu": "40. tüzérdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-07",
+      "side": "Ukraine",
+      "designation_hu": "43. tüzérdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-08",
+      "side": "Ukraine",
+      "designation_hu": "44. tüzérdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-09",
+      "side": "Ukraine",
+      "designation_hu": "45. tüzérdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-10",
+      "side": "Ukraine",
+      "designation_hu": "47. tüzérdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-11",
+      "side": "Ukraine",
+      "designation_hu": "55. tüzérdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-12",
+      "side": "Ukraine",
+      "designation_hu": "67. gépesített dandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-13",
+      "side": "Ukraine",
+      "designation_hu": "107. rakéta-tüzérdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-14",
+      "side": "Ukraine",
+      "designation_hu": "116. gépesített dandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-15",
+      "side": "Ukraine",
+      "designation_hu": "Nyugati műveleti parancsnokság",
+      "service": "ground_forces",
+      "unit_type": "command",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-16",
+      "side": "Ukraine",
+      "designation_hu": "Keleti műveleti parancsnokság",
+      "service": "ground_forces",
+      "unit_type": "command",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-17",
+      "side": "Ukraine",
+      "designation_hu": "Déli műveleti parancsnokság",
+      "service": "ground_forces",
+      "unit_type": "command",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-18",
+      "side": "Ukraine",
+      "designation_hu": "Északi műveleti parancsnokság",
+      "service": "ground_forces",
+      "unit_type": "command",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-19",
+      "side": "Ukraine",
+      "designation_hu": "Zakhid zászlóalj",
+      "service": "police",
+      "unit_type": "battalion",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-20",
+      "side": "Ukraine",
+      "designation_hu": "32. rakéta-tüzérezred",
+      "service": "naval_forces",
+      "unit_type": "regiment",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-01-21",
+      "side": "Ukraine",
+      "designation_hu": "406. tüzérdandár",
+      "service": "naval_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-01",
+      "covered_month": "2023-01",
+      "published_on": "2023-02-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-01",
+      "side": "Ukraine",
+      "designation_hu": "67. gépesített dandár 3. gépesített zászlóalja",
+      "service": "ground_forces",
+      "unit_type": "battalion",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-02",
+      "side": "Ukraine",
+      "designation_hu": "13. vadászdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-03",
+      "side": "Ukraine",
+      "designation_hu": "22. gépesített dandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-04",
+      "side": "Ukraine",
+      "designation_hu": "23. gépesített dandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-05",
+      "side": "Ukraine",
+      "designation_hu": "31. gépesített dandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-06",
+      "side": "Ukraine",
+      "designation_hu": "32. gépesített dandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-07",
+      "side": "Ukraine",
+      "designation_hu": "48. tüzérdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-08",
+      "side": "Ukraine",
+      "designation_hu": "88. gépesített dandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-09",
+      "side": "Ukraine",
+      "designation_hu": "117. gépesített dandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-10",
+      "side": "Ukraine",
+      "designation_hu": "Kalinouski ezred",
+      "service": "ground_forces",
+      "unit_type": "regiment",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-11",
+      "side": "Ukraine",
+      "designation_hu": "Skala rohamzászlóalj",
+      "service": "ground_forces",
+      "unit_type": "battalion",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-12",
+      "side": "Ukraine",
+      "designation_hu": "Spartan dandár",
+      "service": "national_guard",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-13",
+      "side": "Ukraine",
+      "designation_hu": "Rubizh dandár",
+      "service": "national_guard",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-14",
+      "side": "Ukraine",
+      "designation_hu": "Bureviy dandár",
+      "service": "national_guard",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-15",
+      "side": "Ukraine",
+      "designation_hu": "Chervona Kalyna dandár",
+      "service": "national_guard",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-16",
+      "side": "Ukraine",
+      "designation_hu": "Kara-Dag dandár",
+      "service": "national_guard",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-17",
+      "side": "Ukraine",
+      "designation_hu": "Dnipro-1 zászlóalj",
+      "service": "national_guard",
+      "unit_type": "battalion",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-18",
+      "side": "Ukraine",
+      "designation_hu": "Lyut dandár",
+      "service": "police",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-19",
+      "side": "Ukraine",
+      "designation_hu": "Stalevy Kordon dandár",
+      "service": "border_guard",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-20",
+      "side": "Ukraine",
+      "designation_hu": "37. tengerészgyalogos-dandár",
+      "service": "naval_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-21",
+      "side": "Ukraine",
+      "designation_hu": "38. tengerészgyalogos-dandár",
+      "service": "naval_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-02-22",
+      "side": "Ukraine",
+      "designation_hu": "140. felderítőzászlóalj",
+      "service": "naval_forces",
+      "unit_type": "battalion",
+      "batch_id": "militaryland-2023-02",
+      "covered_month": "2023-02",
+      "published_on": "2023-03-03",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-01",
+      "side": "Ukraine",
+      "designation_hu": "2. nemzetközi légió",
+      "service": "ground_forces",
+      "unit_type": "legion",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-02",
+      "side": "Ukraine",
+      "designation_hu": "11. szárazföldi repülődandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-03",
+      "side": "Ukraine",
+      "designation_hu": "12. szárazföldi repülődandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-04",
+      "side": "Ukraine",
+      "designation_hu": "16. szárazföldi repülődandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-05",
+      "side": "Ukraine",
+      "designation_hu": "18. szárazföldi repülődandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-06",
+      "side": "Ukraine",
+      "designation_hu": "41. gépesített dandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-07",
+      "side": "Ukraine",
+      "designation_hu": "49. tüzérdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-08",
+      "side": "Ukraine",
+      "designation_hu": "101. vezérkari őrdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-09",
+      "side": "Ukraine",
+      "designation_hu": "142. tartalék lövészdandár",
+      "service": "ground_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-10",
+      "side": "Ukraine",
+      "designation_hu": "129. területvédelmi dandár",
+      "service": "territorial_defense",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-11",
+      "side": "Ukraine",
+      "designation_hu": "82. légideszant-dandár",
+      "service": "air_assault_forces",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-12",
+      "side": "Ukraine",
+      "designation_hu": "Összevont lövészdandár",
+      "service": "air_force",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-13",
+      "side": "Ukraine",
+      "designation_hu": "12. műveleti dandár",
+      "service": "national_guard",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-14",
+      "side": "Ukraine",
+      "designation_hu": "45. műveleti ezred",
+      "service": "national_guard",
+      "unit_type": "regiment",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-15",
+      "side": "Ukraine",
+      "designation_hu": "Khartia dandár",
+      "service": "national_guard",
+      "unit_type": "brigade",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-16",
+      "side": "Ukraine",
+      "designation_hu": "3. önálló Volyn zászlóalj",
+      "service": "volunteer_army",
+      "unit_type": "battalion",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-17",
+      "side": "Ukraine",
+      "designation_hu": "7. önálló Arey zászlóalj",
+      "service": "volunteer_army",
+      "unit_type": "battalion",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-18",
+      "side": "Ukraine",
+      "designation_hu": "8. Aratta zászlóalj",
+      "service": "volunteer_army",
+      "unit_type": "battalion",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-19",
+      "side": "Ukraine",
+      "designation_hu": "UDA déli különítmény",
+      "service": "volunteer_army",
+      "unit_type": "detachment",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
+    },
+    {
+      "record_id": "ml-2023-03-20",
+      "side": "Ukraine",
+      "designation_hu": "Hospitalers",
+      "service": "volunteer_army",
+      "unit_type": "other",
+      "batch_id": "militaryland-2023-03",
+      "covered_month": "2023-03",
+      "published_on": "2023-04-06",
+      "record_kind": "catalog_added"
     }
   ]
 }
+
