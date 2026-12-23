@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-22",
-  "updated_utc": "2026-12-22T23:26:54.071923+00:00",
-  "front_activity_index": 61,
-  "status": "HIGH",
+  "date": "2026-12-23",
+  "updated_utc": "2026-12-23T07:15:52.808107+00:00",
+  "front_activity_index": 96,
+  "status": "CRITICAL",
   "components": {
     "osint_density": 25,
     "firms_activity": 20,
-    "territorial_change": 0.0,
+    "territorial_change": 35,
     "active_sectors": 6,
     "critical_events": 10
   },
   "counts": {
     "osint": 24,
-    "firms_3d": 130,
-    "firms_10d": 347,
-    "firms_30d": 1101,
+    "firms_3d": 80,
+    "firms_10d": 315,
+    "firms_30d": 1018,
     "critical_events": 5,
     "active_sectors": 3
   },
   "territorial": {
-    "available": false,
-    "error": "HTTP Error 403: rate limit exceeded",
-    "previous_file": null,
-    "current_file": null,
-    "previous_total_km2": null,
-    "current_total_km2": null,
-    "russian_gain_km2": 0.0,
-    "ukrainian_recapture_km2": 0.0,
-    "net_change_km2": 0.0,
-    "method": "fallback"
+    "available": true,
+    "error": null,
+    "previous_file": "deepstatemap_data_20261221.geojson",
+    "current_file": "deepstatemap_data_20261222.geojson",
+    "previous_total_km2": 116820.23,
+    "current_total_km2": 116733.91,
+    "russian_gain_km2": 0,
+    "ukrainian_recapture_km2": 86.32,
+    "net_change_km2": -86.32,
+    "method": "Approximate total area difference between latest two DeepState GeoJSON files"
   },
   "territorial_hotspot": {
     "sector": "Pokrovsk",
@@ -36,7 +36,7 @@
     "lon": 37.18,
     "zoom": 9,
     "score": 100,
-    "change_km2": 0.0,
+    "change_km2": -86.32,
     "method": "Top classified sector based on OSINT + FIRMS density"
   },
   "top_sectors": [
@@ -49,8 +49,8 @@
     {
       "sector": "Other / Unclassified",
       "osint": 1,
-      "firms": 129,
-      "score": 100
+      "firms": 79,
+      "score": 83
     },
     {
       "sector": "Zaporizhzhia",
