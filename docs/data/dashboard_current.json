@@ -1,17 +1,17 @@
 {
   "schema_version": "1.3.0",
   "dataset": "ukraine_conflict_dashboard_current",
-  "generated_at": "2026-12-23T01:26:00.578815Z",
-  "latest_data_at": "2026-12-22T23:26:54.321836Z",
+  "generated_at": "2026-12-23T08:14:37.643359Z",
+  "latest_data_at": "2026-12-23T07:15:53.823284Z",
   "periods": {
     "1": {
       "days": 1,
-      "start_at": "2026-12-22T01:26:00.578815Z",
-      "end_at": "2026-12-23T01:26:00.578815Z",
+      "start_at": "2026-12-22T08:14:37.643359Z",
+      "end_at": "2026-12-23T08:14:37.643359Z",
       "ru_gain_km2": 0.0,
       "ua_recapture_km2": 87.65,
       "net_change_km2": -87.65,
-      "firms_count": 4,
+      "firms_count": 24,
       "conflict_index": 0,
       "osint_events": 0,
       "availability": {
@@ -22,12 +22,12 @@
     },
     "7": {
       "days": 7,
-      "start_at": "2026-12-16T01:26:00.578815Z",
-      "end_at": "2026-12-23T01:26:00.578815Z",
+      "start_at": "2026-12-16T08:14:37.643359Z",
+      "end_at": "2026-12-23T08:14:37.643359Z",
       "ru_gain_km2": 10.04,
       "ua_recapture_km2": 87.65,
       "net_change_km2": -77.61,
-      "firms_count": 221,
+      "firms_count": 241,
       "conflict_index": -52,
       "osint_events": 24,
       "availability": {
@@ -38,12 +38,12 @@
     },
     "30": {
       "days": 30,
-      "start_at": "2026-11-23T01:26:00.578815Z",
-      "end_at": "2026-12-23T01:26:00.578815Z",
+      "start_at": "2026-11-23T08:14:37.643359Z",
+      "end_at": "2026-12-23T08:14:37.643359Z",
       "ru_gain_km2": 99.23,
       "ua_recapture_km2": 270.89,
       "net_change_km2": -171.66,
-      "firms_count": 1064,
+      "firms_count": 1018,
       "conflict_index": -52,
       "osint_events": 24,
       "availability": {
@@ -54,12 +54,12 @@
     },
     "90": {
       "days": 90,
-      "start_at": "2026-09-24T01:26:00.578815Z",
-      "end_at": "2026-12-23T01:26:00.578815Z",
+      "start_at": "2026-09-24T08:14:37.643359Z",
+      "end_at": "2026-12-23T08:14:37.643359Z",
       "ru_gain_km2": 0.0,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 0.0,
-      "firms_count": 1101,
+      "firms_count": 1018,
       "conflict_index": -52,
       "osint_events": 24,
       "availability": {
@@ -75,6 +75,23 @@
         "id": "kupiansk_lyman",
         "name": "Kupjanszk–Liman",
         "sub": "északi hadműveleti nyomás",
+        "score": 30,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 1,
+        "osint_events": 0,
+        "components": {
+          "territorial": 0.0,
+          "firms": 25.0,
+          "osint": 0.0,
+          "activity_baseline": 5
+        }
+      },
+      {
+        "id": "ukrainian_rear",
+        "name": "Ukrán hátország",
+        "sub": "mélységi csapások és infrastruktúra",
         "score": 30,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
@@ -174,23 +191,6 @@
         }
       },
       {
-        "id": "ukrainian_rear",
-        "name": "Ukrán hátország",
-        "sub": "mélységi csapások és infrastruktúra",
-        "score": 3,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 0,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 0.0,
-          "activity_baseline": 3
-        }
-      },
-      {
         "id": "zaporizhzhia",
         "name": "Zaporizzsja",
         "sub": "korlátozott, de növekvő aktivitás",
@@ -221,7 +221,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 35.0,
-          "firms": 2.3,
+          "firms": 2.2,
           "osint": 0.0,
           "activity_baseline": 7
         }
@@ -251,7 +251,7 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 33,
+        "firms_count": 34,
         "osint_events": 1,
         "components": {
           "territorial": 0.0,
@@ -272,7 +272,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 2.3,
+          "firms": 2.2,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -372,7 +372,7 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 151,
+        "firms_count": 152,
         "osint_events": 1,
         "components": {
           "territorial": 0.0,
@@ -493,7 +493,7 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 151,
+        "firms_count": 152,
         "osint_events": 1,
         "components": {
           "territorial": 0.0,
@@ -544,11 +544,11 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 9,
+        "firms_count": 7,
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 1.5,
+          "firms": 1.2,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -766,9 +766,9 @@
         "source": "territorial",
         "path": "data/territorial_delta_30days.geojson",
         "exists": true,
-        "updated_at": "2026-12-23T01:25:56.309917Z",
-        "latest_record_at": "2026-12-22T23:26:54.321836Z",
-        "age_hours": 2.0,
+        "updated_at": "2026-12-23T08:14:36.062577Z",
+        "latest_record_at": "2026-12-23T07:15:53.823284Z",
+        "age_hours": 1.0,
         "status": "fresh",
         "record_count": 68,
         "note": "A 90 napos ablakhoz a windows összesítő is elérhető."
@@ -777,11 +777,11 @@
         "source": "firms",
         "path": "data/firms_30.json",
         "exists": true,
-        "updated_at": "2026-12-22T23:04:02.918621Z",
-        "latest_record_at": "2026-12-22T10:47:00Z",
-        "age_hours": 14.7,
+        "updated_at": "2026-12-23T05:58:25.289284Z",
+        "latest_record_at": "2026-12-22T23:58:00Z",
+        "age_hours": 8.3,
         "status": "fresh",
-        "record_count": 1101,
+        "record_count": 1018,
         "note": ""
       },
       "osint": {
@@ -790,7 +790,7 @@
         "exists": true,
         "updated_at": "2026-12-22T21:55:12.484250Z",
         "latest_record_at": "2026-12-22T00:00:00Z",
-        "age_hours": 25.4,
+        "age_hours": 32.2,
         "status": "fresh",
         "record_count": 24,
         "note": ""
