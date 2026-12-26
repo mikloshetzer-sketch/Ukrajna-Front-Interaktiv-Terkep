@@ -1,10 +1,2507 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "updated_utc": "2026-12-25T12:28:49.507568+00:00",
-    "error": "HTTP Error 403: rate limit exceeded",
+    "updated_utc": "2026-12-26T11:49:58.605809+00:00",
     "rolling_days": 30,
-    "method": "rolling territorial delta build failed"
+    "oldest_file": "deepstatemap_data_20261125.geojson",
+    "latest_file": "deepstatemap_data_20261226.geojson",
+    "oldest_date": "2026-11-25",
+    "latest_date": "2026-12-26",
+    "feature_count": 28,
+    "russian_gain_km2": 87.09,
+    "ukrainian_recapture_km2": 264.81,
+    "net_change_km2": -177.72,
+    "source": "DeepState public GeoJSON files",
+    "method": "Rolling Shapely geometric difference between consecutive DeepState GeoJSON files for the latest 30 daily intervals. Area is approximate.",
+    "usage": {
+      "dashboard_filter_5_days": "day_index_from_latest <= 4",
+      "dashboard_filter_10_days": "day_index_from_latest <= 9",
+      "dashboard_filter_15_days": "day_index_from_latest <= 14",
+      "dashboard_filter_30_days": "day_index_from_latest <= 29"
+    },
+    "daily_summaries": [
+      {
+        "previous_date": "2026-11-25",
+        "current_date": "2026-11-26",
+        "previous_file": "deepstatemap_data_20261125.geojson",
+        "current_file": "deepstatemap_data_20261126.geojson",
+        "russian_gain_km2": 0,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 0,
+        "day_index_from_latest": 29
+      },
+      {
+        "previous_date": "2026-11-26",
+        "current_date": "2026-11-27",
+        "previous_file": "deepstatemap_data_20261126.geojson",
+        "current_file": "deepstatemap_data_20261127.geojson",
+        "russian_gain_km2": 8.51,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 8.51,
+        "day_index_from_latest": 28
+      },
+      {
+        "previous_date": "2026-11-27",
+        "current_date": "2026-11-28",
+        "previous_file": "deepstatemap_data_20261127.geojson",
+        "current_file": "deepstatemap_data_20261128.geojson",
+        "russian_gain_km2": 5.35,
+        "ukrainian_recapture_km2": 0.08,
+        "net_change_km2": 5.27,
+        "day_index_from_latest": 27
+      },
+      {
+        "previous_date": "2026-11-28",
+        "current_date": "2026-11-29",
+        "previous_file": "deepstatemap_data_20261128.geojson",
+        "current_file": "deepstatemap_data_20261129.geojson",
+        "russian_gain_km2": 2.87,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 2.87,
+        "day_index_from_latest": 26
+      },
+      {
+        "previous_date": "2026-11-29",
+        "current_date": "2026-11-30",
+        "previous_file": "deepstatemap_data_20261129.geojson",
+        "current_file": "deepstatemap_data_20261130.geojson",
+        "russian_gain_km2": 17.14,
+        "ukrainian_recapture_km2": 4.98,
+        "net_change_km2": 12.16,
+        "day_index_from_latest": 25
+      },
+      {
+        "previous_date": "2026-11-30",
+        "current_date": "2026-12-01",
+        "previous_file": "deepstatemap_data_20261130.geojson",
+        "current_file": "deepstatemap_data_20261201.geojson",
+        "russian_gain_km2": 0,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 0,
+        "day_index_from_latest": 24
+      },
+      {
+        "previous_date": "2026-12-01",
+        "current_date": "2026-12-03",
+        "previous_file": "deepstatemap_data_20261201.geojson",
+        "current_file": "deepstatemap_data_20261203.geojson",
+        "russian_gain_km2": 4.56,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 4.56,
+        "day_index_from_latest": 23
+      },
+      {
+        "previous_date": "2026-12-03",
+        "current_date": "2026-12-04",
+        "previous_file": "deepstatemap_data_20261203.geojson",
+        "current_file": "deepstatemap_data_20261204.geojson",
+        "russian_gain_km2": 3.2,
+        "ukrainian_recapture_km2": 0.46,
+        "net_change_km2": 2.74,
+        "day_index_from_latest": 22
+      },
+      {
+        "previous_date": "2026-12-04",
+        "current_date": "2026-12-05",
+        "previous_file": "deepstatemap_data_20261204.geojson",
+        "current_file": "deepstatemap_data_20261205.geojson",
+        "russian_gain_km2": 1.24,
+        "ukrainian_recapture_km2": 170.2,
+        "net_change_km2": -168.96,
+        "day_index_from_latest": 21
+      },
+      {
+        "previous_date": "2026-12-05",
+        "current_date": "2026-12-06",
+        "previous_file": "deepstatemap_data_20261205.geojson",
+        "current_file": "deepstatemap_data_20261206.geojson",
+        "russian_gain_km2": 2.79,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 2.79,
+        "day_index_from_latest": 20
+      },
+      {
+        "previous_date": "2026-12-06",
+        "current_date": "2026-12-07",
+        "previous_file": "deepstatemap_data_20261206.geojson",
+        "current_file": "deepstatemap_data_20261207.geojson",
+        "russian_gain_km2": 7.66,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 7.66,
+        "day_index_from_latest": 19
+      },
+      {
+        "previous_date": "2026-12-07",
+        "current_date": "2026-12-08",
+        "previous_file": "deepstatemap_data_20261207.geojson",
+        "current_file": "deepstatemap_data_20261208.geojson",
+        "russian_gain_km2": 0,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 0,
+        "day_index_from_latest": 18
+      },
+      {
+        "previous_date": "2026-12-08",
+        "current_date": "2026-12-09",
+        "previous_file": "deepstatemap_data_20261208.geojson",
+        "current_file": "deepstatemap_data_20261209.geojson",
+        "russian_gain_km2": 1.87,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 1.87,
+        "day_index_from_latest": 17
+      },
+      {
+        "previous_date": "2026-12-09",
+        "current_date": "2026-12-10",
+        "previous_file": "deepstatemap_data_20261209.geojson",
+        "current_file": "deepstatemap_data_20261210.geojson",
+        "russian_gain_km2": 0,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 0,
+        "day_index_from_latest": 16
+      },
+      {
+        "previous_date": "2026-12-10",
+        "current_date": "2026-12-11",
+        "previous_file": "deepstatemap_data_20261210.geojson",
+        "current_file": "deepstatemap_data_20261211.geojson",
+        "russian_gain_km2": 3.55,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 3.55,
+        "day_index_from_latest": 15
+      },
+      {
+        "previous_date": "2026-12-11",
+        "current_date": "2026-12-12",
+        "previous_file": "deepstatemap_data_20261211.geojson",
+        "current_file": "deepstatemap_data_20261212.geojson",
+        "russian_gain_km2": 6.41,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 6.41,
+        "day_index_from_latest": 14
+      },
+      {
+        "previous_date": "2026-12-12",
+        "current_date": "2026-12-13",
+        "previous_file": "deepstatemap_data_20261212.geojson",
+        "current_file": "deepstatemap_data_20261213.geojson",
+        "russian_gain_km2": 1.55,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 1.55,
+        "day_index_from_latest": 13
+      },
+      {
+        "previous_date": "2026-12-13",
+        "current_date": "2026-12-14",
+        "previous_file": "deepstatemap_data_20261213.geojson",
+        "current_file": "deepstatemap_data_20261214.geojson",
+        "russian_gain_km2": 3.46,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 3.46,
+        "day_index_from_latest": 12
+      },
+      {
+        "previous_date": "2026-12-14",
+        "current_date": "2026-12-15",
+        "previous_file": "deepstatemap_data_20261214.geojson",
+        "current_file": "deepstatemap_data_20261215.geojson",
+        "russian_gain_km2": 1.6,
+        "ukrainian_recapture_km2": 1.44,
+        "net_change_km2": 0.16,
+        "day_index_from_latest": 11
+      },
+      {
+        "previous_date": "2026-12-15",
+        "current_date": "2026-12-16",
+        "previous_file": "deepstatemap_data_20261215.geojson",
+        "current_file": "deepstatemap_data_20261216.geojson",
+        "russian_gain_km2": 0,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 0,
+        "day_index_from_latest": 10
+      },
+      {
+        "previous_date": "2026-12-16",
+        "current_date": "2026-12-17",
+        "previous_file": "deepstatemap_data_20261216.geojson",
+        "current_file": "deepstatemap_data_20261217.geojson",
+        "russian_gain_km2": 0,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 0,
+        "day_index_from_latest": 9
+      },
+      {
+        "previous_date": "2026-12-17",
+        "current_date": "2026-12-18",
+        "previous_file": "deepstatemap_data_20261217.geojson",
+        "current_file": "deepstatemap_data_20261218.geojson",
+        "russian_gain_km2": 0,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 0,
+        "day_index_from_latest": 8
+      },
+      {
+        "previous_date": "2026-12-18",
+        "current_date": "2026-12-19",
+        "previous_file": "deepstatemap_data_20261218.geojson",
+        "current_file": "deepstatemap_data_20261219.geojson",
+        "russian_gain_km2": 4.11,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 4.11,
+        "day_index_from_latest": 7
+      },
+      {
+        "previous_date": "2026-12-19",
+        "current_date": "2026-12-20",
+        "previous_file": "deepstatemap_data_20261219.geojson",
+        "current_file": "deepstatemap_data_20261220.geojson",
+        "russian_gain_km2": 5.93,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 5.93,
+        "day_index_from_latest": 6
+      },
+      {
+        "previous_date": "2026-12-20",
+        "current_date": "2026-12-21",
+        "previous_file": "deepstatemap_data_20261220.geojson",
+        "current_file": "deepstatemap_data_20261221.geojson",
+        "russian_gain_km2": 0,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 0,
+        "day_index_from_latest": 5
+      },
+      {
+        "previous_date": "2026-12-21",
+        "current_date": "2026-12-22",
+        "previous_file": "deepstatemap_data_20261221.geojson",
+        "current_file": "deepstatemap_data_20261222.geojson",
+        "russian_gain_km2": 0,
+        "ukrainian_recapture_km2": 87.65,
+        "net_change_km2": -87.65,
+        "day_index_from_latest": 4
+      },
+      {
+        "previous_date": "2026-12-22",
+        "current_date": "2026-12-23",
+        "previous_file": "deepstatemap_data_20261222.geojson",
+        "current_file": "deepstatemap_data_20261223.geojson",
+        "russian_gain_km2": 0,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 0,
+        "day_index_from_latest": 3
+      },
+      {
+        "previous_date": "2026-12-23",
+        "current_date": "2026-12-24",
+        "previous_file": "deepstatemap_data_20261223.geojson",
+        "current_file": "deepstatemap_data_20261224.geojson",
+        "russian_gain_km2": 5.29,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 5.29,
+        "day_index_from_latest": 2
+      },
+      {
+        "previous_date": "2026-12-24",
+        "current_date": "2026-12-25",
+        "previous_file": "deepstatemap_data_20261224.geojson",
+        "current_file": "deepstatemap_data_20261225.geojson",
+        "russian_gain_km2": 0,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 0,
+        "day_index_from_latest": 1
+      },
+      {
+        "previous_date": "2026-12-25",
+        "current_date": "2026-12-26",
+        "previous_file": "deepstatemap_data_20261225.geojson",
+        "current_file": "deepstatemap_data_20261226.geojson",
+        "russian_gain_km2": 0,
+        "ukrainian_recapture_km2": 0,
+        "net_change_km2": 0,
+        "day_index_from_latest": 0
+      }
+    ]
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 8.51,
+        "previous_file": "deepstatemap_data_20261126.geojson",
+        "current_file": "deepstatemap_data_20261127.geojson",
+        "previous_date": "2026-11-26",
+        "current_date": "2026-11-27",
+        "day_number": 2,
+        "day_index_from_latest": 28
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.7564266,
+              49.7088574
+            ],
+            [
+              37.7569947,
+              49.7228386
+            ],
+            [
+              37.7245176,
+              49.7254961
+            ],
+            [
+              37.7192914,
+              49.7369807
+            ],
+            [
+              37.733444,
+              49.740142
+            ],
+            [
+              37.7494416,
+              49.7414791
+            ],
+            [
+              37.7768543,
+              49.7327184
+            ],
+            [
+              37.7697446,
+              49.7083621
+            ],
+            [
+              37.7613525,
+              49.7057031
+            ],
+            [
+              37.7564266,
+              49.7088574
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 5.35,
+        "previous_file": "deepstatemap_data_20261127.geojson",
+        "current_file": "deepstatemap_data_20261128.geojson",
+        "previous_date": "2026-11-27",
+        "current_date": "2026-11-28",
+        "day_number": 3,
+        "day_index_from_latest": 27
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.8675157,
+              47.4711054
+            ],
+            [
+              35.8689885,
+              47.4877725
+            ],
+            [
+              35.9066368,
+              47.4754149
+            ],
+            [
+              35.921493,
+              47.475232
+            ],
+            [
+              35.911615,
+              47.468917
+            ],
+            [
+              35.896111,
+              47.46596
+            ],
+            [
+              35.847478931467485,
+              47.47048934611597
+            ],
+            [
+              35.8675157,
+              47.4711054
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "ukrainian_recapture",
+        "label": "Ukrainian recapture",
+        "area_km2": 0.08,
+        "previous_file": "deepstatemap_data_20261127.geojson",
+        "current_file": "deepstatemap_data_20261128.geojson",
+        "previous_date": "2026-11-27",
+        "current_date": "2026-11-28",
+        "day_number": 3,
+        "day_index_from_latest": 27
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.8421098,
+              47.4709894
+            ],
+            [
+              35.847478931467485,
+              47.47048934611597
+            ],
+            [
+              35.8180819,
+              47.4695855
+            ],
+            [
+              35.8421098,
+              47.4709894
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 2.87,
+        "previous_file": "deepstatemap_data_20261128.geojson",
+        "current_file": "deepstatemap_data_20261129.geojson",
+        "previous_date": "2026-11-28",
+        "current_date": "2026-11-29",
+        "day_number": 4,
+        "day_index_from_latest": 26
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.7786306,
+              48.5509759
+            ],
+            [
+              37.7753545,
+              48.5560162
+            ],
+            [
+              37.7707046,
+              48.5596365
+            ],
+            [
+              37.7745339,
+              48.5649654
+            ],
+            [
+              37.7782112,
+              48.5649048
+            ],
+            [
+              37.7855459,
+              48.5661967
+            ],
+            [
+              37.7844768,
+              48.5627747
+            ],
+            [
+              37.7872896,
+              48.5603536
+            ],
+            [
+              37.7879235,
+              48.5586318
+            ],
+            [
+              37.7937931,
+              48.5594093
+            ],
+            [
+              37.7980996,
+              48.556982
+            ],
+            [
+              37.7968267,
+              48.5491009
+            ],
+            [
+              37.7702587,
+              48.543597
+            ],
+            [
+              37.7786306,
+              48.5509759
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 10.47,
+        "previous_file": "deepstatemap_data_20261129.geojson",
+        "current_file": "deepstatemap_data_20261130.geojson",
+        "previous_date": "2026-11-29",
+        "current_date": "2026-11-30",
+        "day_number": 5,
+        "day_index_from_latest": 25
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.5533903,
+              47.5560863
+            ],
+            [
+              35.5504739,
+              47.5746249
+            ],
+            [
+              35.587477,
+              47.5799077
+            ],
+            [
+              35.6140145,
+              47.5622944
+            ],
+            [
+              35.6178837,
+              47.5490806
+            ],
+            [
+              35.5969881,
+              47.5408243
+            ],
+            [
+              35.5953961,
+              47.5577697
+            ],
+            [
+              35.5859054,
+              47.5618553
+            ],
+            [
+              35.5633485,
+              47.5581776
+            ],
+            [
+              35.5351946,
+              47.5498226
+            ],
+            [
+              35.5533903,
+              47.5560863
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 2.78,
+        "previous_file": "deepstatemap_data_20261129.geojson",
+        "current_file": "deepstatemap_data_20261130.geojson",
+        "previous_date": "2026-11-29",
+        "current_date": "2026-11-30",
+        "day_number": 5,
+        "day_index_from_latest": 25
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.6064191,
+              47.5209982
+            ],
+            [
+              35.6191658,
+              47.5128031
+            ],
+            [
+              35.6310985,
+              47.5171089
+            ],
+            [
+              35.640841,
+              47.507493
+            ],
+            [
+              35.636935,
+              47.510964
+            ],
+            [
+              35.623629,
+              47.505846
+            ],
+            [
+              35.621182,
+              47.507665
+            ],
+            [
+              35.616503,
+              47.506237
+            ],
+            [
+              35.616157,
+              47.504308
+            ],
+            [
+              35.613134,
+              47.504301
+            ],
+            [
+              35.592551,
+              47.519323
+            ],
+            [
+              35.6064191,
+              47.5209982
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 3.89,
+        "previous_file": "deepstatemap_data_20261129.geojson",
+        "current_file": "deepstatemap_data_20261130.geojson",
+        "previous_date": "2026-11-29",
+        "current_date": "2026-11-30",
+        "day_number": 5,
+        "day_index_from_latest": 25
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.9935757,
+              47.5425629
+            ],
+            [
+              36.0030592,
+              47.5507405
+            ],
+            [
+              36.0320274,
+              47.5562533
+            ],
+            [
+              36.0516991,
+              47.5546852
+            ],
+            [
+              36.0443908,
+              47.5529675
+            ],
+            [
+              36.0443908,
+              47.5470007
+            ],
+            [
+              36.0329715,
+              47.5479115
+            ],
+            [
+              36.0272635,
+              47.5445416
+            ],
+            [
+              35.9997555,
+              47.5417517
+            ],
+            [
+              35.9964587,
+              47.5303373
+            ],
+            [
+              35.9935757,
+              47.5425629
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "ukrainian_recapture",
+        "label": "Ukrainian recapture",
+        "area_km2": 4.98,
+        "previous_file": "deepstatemap_data_20261129.geojson",
+        "current_file": "deepstatemap_data_20261130.geojson",
+        "previous_date": "2026-11-29",
+        "current_date": "2026-11-30",
+        "day_number": 5,
+        "day_index_from_latest": 25
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.764731,
+              48.0549766
+            ],
+            [
+              36.7761892,
+              48.0667787
+            ],
+            [
+              36.8058453,
+              48.0595327
+            ],
+            [
+              36.8262628,
+              48.0699393
+            ],
+            [
+              36.8151089,
+              48.0642202
+            ],
+            [
+              36.809021,
+              48.0582706
+            ],
+            [
+              36.8044911,
+              48.0531465
+            ],
+            [
+              36.7998195,
+              48.0528839
+            ],
+            [
+              36.7936035,
+              48.0481459
+            ],
+            [
+              36.7858061,
+              48.0516362
+            ],
+            [
+              36.7829152,
+              48.0469119
+            ],
+            [
+              36.7781361,
+              48.0497035
+            ],
+            [
+              36.7724985,
+              48.0492817
+            ],
+            [
+              36.771812,
+              48.0457678
+            ],
+            [
+              36.7636035,
+              48.0339218
+            ],
+            [
+              36.764731,
+              48.0549766
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 4.56,
+        "previous_file": "deepstatemap_data_20261201.geojson",
+        "current_file": "deepstatemap_data_20261203.geojson",
+        "previous_date": "2026-12-01",
+        "current_date": "2026-12-03",
+        "day_number": 7,
+        "day_index_from_latest": 23
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.7363836,
+              48.5078424
+            ],
+            [
+              37.7547084,
+              48.5099133
+            ],
+            [
+              37.7568106,
+              48.519319
+            ],
+            [
+              37.7630769,
+              48.508013
+            ],
+            [
+              37.7568636,
+              48.5011733
+            ],
+            [
+              37.758595,
+              48.4969226
+            ],
+            [
+              37.758862,
+              48.4893097
+            ],
+            [
+              37.7465416,
+              48.4863836
+            ],
+            [
+              37.740678,
+              48.4954071
+            ],
+            [
+              37.728603,
+              48.4952574
+            ],
+            [
+              37.7161531,
+              48.4844196
+            ],
+            [
+              37.7363836,
+              48.5078424
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 3.2,
+        "previous_file": "deepstatemap_data_20261203.geojson",
+        "current_file": "deepstatemap_data_20261204.geojson",
+        "previous_date": "2026-12-03",
+        "current_date": "2026-12-04",
+        "day_number": 8,
+        "day_index_from_latest": 22
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.220552,
+              50.326388
+            ],
+            [
+              36.2131091,
+              50.3282892
+            ],
+            [
+              36.2129853,
+              50.3329682
+            ],
+            [
+              36.2238491,
+              50.358275
+            ],
+            [
+              36.232383,
+              50.3444723
+            ],
+            [
+              36.2300546,
+              50.3271163
+            ],
+            [
+              36.220552,
+              50.326388
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "ukrainian_recapture",
+        "label": "Ukrainian recapture",
+        "area_km2": 0.46,
+        "previous_file": "deepstatemap_data_20261203.geojson",
+        "current_file": "deepstatemap_data_20261204.geojson",
+        "previous_date": "2026-12-03",
+        "current_date": "2026-12-04",
+        "day_number": 8,
+        "day_index_from_latest": 22
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.1917261,
+              48.4564429
+            ],
+            [
+              37.1924281,
+              48.4600629
+            ],
+            [
+              37.1975609,
+              48.4600752
+            ],
+            [
+              37.197445,
+              48.4643638
+            ],
+            [
+              37.2086745,
+              48.4644876
+            ],
+            [
+              37.2007066,
+              48.4641931
+            ],
+            [
+              37.2007202,
+              48.4542932
+            ],
+            [
+              37.1917261,
+              48.4564429
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 1.24,
+        "previous_file": "deepstatemap_data_20261204.geojson",
+        "current_file": "deepstatemap_data_20261205.geojson",
+        "previous_date": "2026-12-04",
+        "current_date": "2026-12-05",
+        "day_number": 9,
+        "day_index_from_latest": 21
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.5126043,
+              47.8402579
+            ],
+            [
+              36.5184412,
+              47.8538318
+            ],
+            [
+              36.5313167,
+              47.842291
+            ],
+            [
+              36.5721861,
+              47.8490898
+            ],
+            [
+              36.5256519,
+              47.8411388
+            ],
+            [
+              36.51294662911864,
+              47.83719916095513
+            ],
+            [
+              36.5126043,
+              47.8402579
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "ukrainian_recapture",
+        "label": "Ukrainian recapture",
+        "area_km2": 28.13,
+        "previous_file": "deepstatemap_data_20261204.geojson",
+        "current_file": "deepstatemap_data_20261205.geojson",
+        "previous_date": "2026-12-04",
+        "current_date": "2026-12-05",
+        "day_number": 9,
+        "day_index_from_latest": 21
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.2714438,
+              47.7862815
+            ],
+            [
+              36.3058253,
+              47.7914323
+            ],
+            [
+              36.3029098,
+              47.8029842
+            ],
+            [
+              36.348113,
+              47.8057013
+            ],
+            [
+              36.3681581,
+              47.7959081
+            ],
+            [
+              36.3809902,
+              47.7951069
+            ],
+            [
+              36.4256221,
+              47.8097503
+            ],
+            [
+              36.4517406,
+              47.8072767
+            ],
+            [
+              36.4551076,
+              47.8245888
+            ],
+            [
+              36.4909772,
+              47.8303869
+            ],
+            [
+              36.51294662911864,
+              47.83719916095513
+            ],
+            [
+              36.5139799,
+              47.8279668
+            ],
+            [
+              36.4590558,
+              47.8236667
+            ],
+            [
+              36.4540151,
+              47.8068444
+            ],
+            [
+              36.4638717,
+              47.7972175
+            ],
+            [
+              36.465473,
+              47.7865369
+            ],
+            [
+              36.4557458,
+              47.7820843
+            ],
+            [
+              36.4394984,
+              47.7790361
+            ],
+            [
+              36.4224551,
+              47.7877007
+            ],
+            [
+              36.4055324,
+              47.7829117
+            ],
+            [
+              36.3881968,
+              47.7890539
+            ],
+            [
+              36.3672998,
+              47.7934864
+            ],
+            [
+              36.3622728,
+              47.7971316
+            ],
+            [
+              36.3352732,
+              47.7931635
+            ],
+            [
+              36.3364283,
+              47.7806587
+            ],
+            [
+              36.3200759,
+              47.7792266
+            ],
+            [
+              36.2955256,
+              47.7779372
+            ],
+            [
+              36.2350828,
+              47.7875784
+            ],
+            [
+              36.2714438,
+              47.7862815
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "ukrainian_recapture",
+        "label": "Ukrainian recapture",
+        "area_km2": 142.07,
+        "previous_file": "deepstatemap_data_20261204.geojson",
+        "current_file": "deepstatemap_data_20261205.geojson",
+        "previous_date": "2026-12-04",
+        "current_date": "2026-12-05",
+        "day_number": 9,
+        "day_index_from_latest": 21
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.5890094,
+              47.8739661
+            ],
+            [
+              36.5740216,
+              47.8965362
+            ],
+            [
+              36.6289303,
+              47.9037367
+            ],
+            [
+              36.6367544,
+              47.9125702
+            ],
+            [
+              36.6293006,
+              47.9210586
+            ],
+            [
+              36.6210183,
+              47.9237896
+            ],
+            [
+              36.6093881,
+              47.9247941
+            ],
+            [
+              36.6057084,
+              47.9303877
+            ],
+            [
+              36.6079429,
+              47.9374246
+            ],
+            [
+              36.6361531,
+              47.9393284
+            ],
+            [
+              36.6609715,
+              47.9436736
+            ],
+            [
+              36.7321654,
+              47.960699
+            ],
+            [
+              36.7424423,
+              47.9746135
+            ],
+            [
+              36.7355395,
+              48.0092377
+            ],
+            [
+              36.7485742,
+              48.0267032
+            ],
+            [
+              36.7636035,
+              48.0339218
+            ],
+            [
+              36.771812,
+              48.0457678
+            ],
+            [
+              36.7724985,
+              48.0492817
+            ],
+            [
+              36.7781361,
+              48.0497035
+            ],
+            [
+              36.7829152,
+              48.0469119
+            ],
+            [
+              36.7858061,
+              48.0516362
+            ],
+            [
+              36.7936035,
+              48.0481459
+            ],
+            [
+              36.7998195,
+              48.0528839
+            ],
+            [
+              36.7997833,
+              48.0355211
+            ],
+            [
+              36.787866,
+              48.0130661
+            ],
+            [
+              36.7822286,
+              47.9872024
+            ],
+            [
+              36.7956456,
+              47.9856314
+            ],
+            [
+              36.790008,
+              47.9626844
+            ],
+            [
+              36.7985912,
+              47.930878
+            ],
+            [
+              36.781113,
+              47.9279783
+            ],
+            [
+              36.7835931,
+              47.9175236
+            ],
+            [
+              36.7729617,
+              47.9154404
+            ],
+            [
+              36.7767746,
+              47.9046946
+            ],
+            [
+              36.7726775,
+              47.90135
+            ],
+            [
+              36.7777012,
+              47.8990385
+            ],
+            [
+              36.779662,
+              47.8903157
+            ],
+            [
+              36.7703346,
+              47.8892734
+            ],
+            [
+              36.7725633,
+              47.8825177
+            ],
+            [
+              36.7666299,
+              47.8815243
+            ],
+            [
+              36.762124,
+              47.8869658
+            ],
+            [
+              36.7470603,
+              47.8830816
+            ],
+            [
+              36.7297949,
+              47.8824161
+            ],
+            [
+              36.7281506,
+              47.8685108
+            ],
+            [
+              36.7123807,
+              47.8762757
+            ],
+            [
+              36.7064258,
+              47.8737358
+            ],
+            [
+              36.710081,
+              47.8705112
+            ],
+            [
+              36.7067686,
+              47.8675184
+            ],
+            [
+              36.6976987,
+              47.8707311
+            ],
+            [
+              36.6838218,
+              47.8693365
+            ],
+            [
+              36.6831637,
+              47.8627541
+            ],
+            [
+              36.6665328,
+              47.8614184
+            ],
+            [
+              36.6657276,
+              47.8653288
+            ],
+            [
+              36.6696468,
+              47.8689686
+            ],
+            [
+              36.6642206,
+              47.8822466
+            ],
+            [
+              36.6421003,
+              47.8888209
+            ],
+            [
+              36.627815,
+              47.8789473
+            ],
+            [
+              36.6289809,
+              47.8757508
+            ],
+            [
+              36.6008026,
+              47.8725515
+            ],
+            [
+              36.5823649,
+              47.8601465
+            ],
+            [
+              36.5890094,
+              47.8739661
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 1.94,
+        "previous_file": "deepstatemap_data_20261205.geojson",
+        "current_file": "deepstatemap_data_20261206.geojson",
+        "previous_date": "2026-12-05",
+        "current_date": "2026-12-06",
+        "day_number": 10,
+        "day_index_from_latest": 20
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.8071965,
+              48.7714568
+            ],
+            [
+              37.8075016,
+              48.7737912
+            ],
+            [
+              37.8047361,
+              48.7772776
+            ],
+            [
+              37.818889,
+              48.7893702
+            ],
+            [
+              37.8272064,
+              48.7864753
+            ],
+            [
+              37.8375003,
+              48.7990243
+            ],
+            [
+              37.8260048,
+              48.7822338
+            ],
+            [
+              37.8122509,
+              48.7696167
+            ],
+            [
+              37.8071965,
+              48.7714568
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 0.85,
+        "previous_file": "deepstatemap_data_20261205.geojson",
+        "current_file": "deepstatemap_data_20261206.geojson",
+        "previous_date": "2026-12-05",
+        "current_date": "2026-12-06",
+        "day_number": 10,
+        "day_index_from_latest": 20
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.875037,
+              48.8514874
+            ],
+            [
+              37.888576,
+              48.858569
+            ],
+            [
+              37.8925465,
+              48.8517133
+            ],
+            [
+              37.8751016,
+              48.8465428
+            ],
+            [
+              37.875037,
+              48.8514874
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 7.66,
+        "previous_file": "deepstatemap_data_20261206.geojson",
+        "current_file": "deepstatemap_data_20261207.geojson",
+        "previous_date": "2026-12-06",
+        "current_date": "2026-12-07",
+        "day_number": 11,
+        "day_index_from_latest": 19
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.8139204,
+              47.477557
+            ],
+            [
+              35.8100996,
+              47.4851906
+            ],
+            [
+              35.8407365,
+              47.485318
+            ],
+            [
+              35.8528022,
+              47.4878221
+            ],
+            [
+              35.8689885,
+              47.4877725
+            ],
+            [
+              35.8675157,
+              47.4711054
+            ],
+            [
+              35.8180819,
+              47.4695855
+            ],
+            [
+              35.799375,
+              47.473519
+            ],
+            [
+              35.8139204,
+              47.477557
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 1.87,
+        "previous_file": "deepstatemap_data_20261208.geojson",
+        "current_file": "deepstatemap_data_20261209.geojson",
+        "previous_date": "2026-12-08",
+        "current_date": "2026-12-09",
+        "day_number": 13,
+        "day_index_from_latest": 17
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.6946373,
+              48.5023884
+            ],
+            [
+              37.7142648,
+              48.4900515
+            ],
+            [
+              37.731707009109535,
+              48.502427859918974
+            ],
+            [
+              37.7161531,
+              48.4844196
+            ],
+            [
+              37.7002034,
+              48.4915001
+            ],
+            [
+              37.6924057,
+              48.4953929
+            ],
+            [
+              37.6874055,
+              48.5016597
+            ],
+            [
+              37.6946373,
+              48.5023884
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 3.55,
+        "previous_file": "deepstatemap_data_20261210.geojson",
+        "current_file": "deepstatemap_data_20261211.geojson",
+        "previous_date": "2026-12-10",
+        "current_date": "2026-12-11",
+        "day_number": 15,
+        "day_index_from_latest": 15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.1273493,
+              48.4000823
+            ],
+            [
+              37.1325392,
+              48.4090702
+            ],
+            [
+              37.1377695,
+              48.412972
+            ],
+            [
+              37.1694691,
+              48.414638
+            ],
+            [
+              37.1711991,
+              48.4193079
+            ],
+            [
+              37.1739323,
+              48.4130998
+            ],
+            [
+              37.1774375,
+              48.4120215
+            ],
+            [
+              37.1758533,
+              48.4086195
+            ],
+            [
+              37.165343,
+              48.4076104
+            ],
+            [
+              37.1448934,
+              48.4026023
+            ],
+            [
+              37.1396631,
+              48.3993265
+            ],
+            [
+              37.1222452,
+              48.3999257
+            ],
+            [
+              37.1273493,
+              48.4000823
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 6.41,
+        "previous_file": "deepstatemap_data_20261211.geojson",
+        "current_file": "deepstatemap_data_20261212.geojson",
+        "previous_date": "2026-12-11",
+        "current_date": "2026-12-12",
+        "day_number": 16,
+        "day_index_from_latest": 14
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.2641559,
+              50.311443
+            ],
+            [
+              36.1917143,
+              50.3281232
+            ],
+            [
+              36.1975358,
+              50.337351
+            ],
+            [
+              36.2238491,
+              50.358275
+            ],
+            [
+              36.2129853,
+              50.3329682
+            ],
+            [
+              36.2131091,
+              50.3282892
+            ],
+            [
+              36.220552,
+              50.326388
+            ],
+            [
+              36.2300546,
+              50.3271163
+            ],
+            [
+              36.253946,
+              50.3222191
+            ],
+            [
+              36.2524824,
+              50.3156286
+            ],
+            [
+              36.271709,
+              50.3117719
+            ],
+            [
+              36.2797777,
+              50.2959466
+            ],
+            [
+              36.2641559,
+              50.311443
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 1.55,
+        "previous_file": "deepstatemap_data_20261212.geojson",
+        "current_file": "deepstatemap_data_20261213.geojson",
+        "previous_date": "2026-12-12",
+        "current_date": "2026-12-13",
+        "day_number": 17,
+        "day_index_from_latest": 13
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.7097158,
+              48.4935213
+            ],
+            [
+              37.7219669,
+              48.506554
+            ],
+            [
+              37.7363836,
+              48.5078424
+            ],
+            [
+              37.7317516,
+              48.5024595
+            ],
+            [
+              37.7142648,
+              48.4900515
+            ],
+            [
+              37.6946373,
+              48.5023884
+            ],
+            [
+              37.7097158,
+              48.4935213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 3.46,
+        "previous_file": "deepstatemap_data_20261213.geojson",
+        "current_file": "deepstatemap_data_20261214.geojson",
+        "previous_date": "2026-12-13",
+        "current_date": "2026-12-14",
+        "day_number": 18,
+        "day_index_from_latest": 12
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.2663949,
+              48.4720843
+            ],
+            [
+              37.265861,
+              48.4801106
+            ],
+            [
+              37.3038648,
+              48.4852063
+            ],
+            [
+              37.31466,
+              48.4822798
+            ],
+            [
+              37.3156572,
+              48.4796434
+            ],
+            [
+              37.3469855,
+              48.4783348
+            ],
+            [
+              37.2983194,
+              48.479302
+            ],
+            [
+              37.2830743,
+              48.4769316
+            ],
+            [
+              37.2812055,
+              48.4730304
+            ],
+            [
+              37.2744441,
+              48.4683888
+            ],
+            [
+              37.2497641,
+              48.4621205
+            ],
+            [
+              37.2663949,
+              48.4720843
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 1.6,
+        "previous_file": "deepstatemap_data_20261214.geojson",
+        "current_file": "deepstatemap_data_20261215.geojson",
+        "previous_date": "2026-12-14",
+        "current_date": "2026-12-15",
+        "day_number": 19,
+        "day_index_from_latest": 11
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.2913851,
+              48.4839116
+            ],
+            [
+              37.2896169,
+              48.486913
+            ],
+            [
+              37.3098638,
+              48.4894894
+            ],
+            [
+              37.3155183,
+              48.4929746
+            ],
+            [
+              37.3206354,
+              48.481464
+            ],
+            [
+              37.3469855,
+              48.4783348
+            ],
+            [
+              37.3156572,
+              48.4796434
+            ],
+            [
+              37.31466,
+              48.4822798
+            ],
+            [
+              37.3038648,
+              48.4852063
+            ],
+            [
+              37.265861,
+              48.4801106
+            ],
+            [
+              37.2913851,
+              48.4839116
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "ukrainian_recapture",
+        "label": "Ukrainian recapture",
+        "area_km2": 1.44,
+        "previous_file": "deepstatemap_data_20261214.geojson",
+        "current_file": "deepstatemap_data_20261215.geojson",
+        "previous_date": "2026-12-14",
+        "current_date": "2026-12-15",
+        "day_number": 19,
+        "day_index_from_latest": 11
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.911701,
+              50.434705
+            ],
+            [
+              35.919254,
+              50.435798
+            ],
+            [
+              35.920799,
+              50.437384
+            ],
+            [
+              35.923889,
+              50.435853
+            ],
+            [
+              35.927666,
+              50.434869
+            ],
+            [
+              35.92818,
+              50.433721
+            ],
+            [
+              35.932214,
+              50.431971
+            ],
+            [
+              35.9323,
+              50.430932
+            ],
+            [
+              35.935219,
+              50.430112
+            ],
+            [
+              35.937622,
+              50.431807
+            ],
+            [
+              35.937536,
+              50.433393
+            ],
+            [
+              35.939338,
+              50.433775
+            ],
+            [
+              35.94363,
+              50.433393
+            ],
+            [
+              35.941312,
+              50.431151
+            ],
+            [
+              35.935219,
+              50.428745
+            ],
+            [
+              35.92758,
+              50.430276
+            ],
+            [
+              35.924747,
+              50.431643
+            ],
+            [
+              35.912946,
+              50.431588
+            ],
+            [
+              35.903332,
+              50.433939
+            ],
+            [
+              35.904019,
+              50.435005
+            ],
+            [
+              35.897539,
+              50.43629
+            ],
+            [
+              35.894492,
+              50.435634
+            ],
+            [
+              35.890093,
+              50.436741
+            ],
+            [
+              35.887754,
+              50.437506
+            ],
+            [
+              35.889213,
+              50.438969
+            ],
+            [
+              35.89196,
+              50.438149
+            ],
+            [
+              35.894192,
+              50.437821
+            ],
+            [
+              35.895908,
+              50.438696
+            ],
+            [
+              35.9002,
+              50.439024
+            ],
+            [
+              35.901144,
+              50.438149
+            ],
+            [
+              35.903633,
+              50.438094
+            ],
+            [
+              35.904749,
+              50.438969
+            ],
+            [
+              35.907409,
+              50.437876
+            ],
+            [
+              35.909212,
+              50.435634
+            ],
+            [
+              35.911701,
+              50.434705
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 4.11,
+        "previous_file": "deepstatemap_data_20261218.geojson",
+        "current_file": "deepstatemap_data_20261219.geojson",
+        "previous_date": "2026-12-18",
+        "current_date": "2026-12-19",
+        "day_number": 23,
+        "day_index_from_latest": 7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.753199,
+              48.6157237
+            ],
+            [
+              37.7509228,
+              48.6263676
+            ],
+            [
+              37.7575872,
+              48.6366343
+            ],
+            [
+              37.7544895,
+              48.652958
+            ],
+            [
+              37.7732084,
+              48.6314725
+            ],
+            [
+              37.7795044,
+              48.6261974
+            ],
+            [
+              37.7764591,
+              48.619809
+            ],
+            [
+              37.7631059,
+              48.6192294
+            ],
+            [
+              37.7583948,
+              48.6156084
+            ],
+            [
+              37.753199,
+              48.6157237
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 5.93,
+        "previous_file": "deepstatemap_data_20261219.geojson",
+        "current_file": "deepstatemap_data_20261220.geojson",
+        "previous_date": "2026-12-19",
+        "current_date": "2026-12-20",
+        "day_number": 24,
+        "day_index_from_latest": 6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.1526925,
+              47.7792988
+            ],
+            [
+              36.1802787,
+              47.7797821
+            ],
+            [
+              36.1837422,
+              47.7701069
+            ],
+            [
+              36.1893934,
+              47.7690325
+            ],
+            [
+              36.2022769,
+              47.7651024
+            ],
+            [
+              36.190595,
+              47.7631479
+            ],
+            [
+              36.1795188,
+              47.7661514
+            ],
+            [
+              36.1623987,
+              47.7674663
+            ],
+            [
+              36.157478,
+              47.7634147
+            ],
+            [
+              36.1448306,
+              47.7636878
+            ],
+            [
+              36.1447102,
+              47.766089
+            ],
+            [
+              36.1303411,
+              47.7661823
+            ],
+            [
+              36.1290681,
+              47.7723689
+            ],
+            [
+              36.1526925,
+              47.7792988
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "ukrainian_recapture",
+        "label": "Ukrainian recapture",
+        "area_km2": 87.65,
+        "previous_file": "deepstatemap_data_20261221.geojson",
+        "current_file": "deepstatemap_data_20261222.geojson",
+        "previous_date": "2026-12-21",
+        "current_date": "2026-12-22",
+        "day_number": 26,
+        "day_index_from_latest": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.935568,
+              49.073383
+            ],
+            [
+              37.918227,
+              49.069766
+            ],
+            [
+              37.8976394,
+              49.07123
+            ],
+            [
+              37.917712,
+              49.081798
+            ],
+            [
+              37.8892641,
+              49.0938725
+            ],
+            [
+              37.8667121,
+              49.1089886
+            ],
+            [
+              37.8545462,
+              49.1279686
+            ],
+            [
+              37.8491598,
+              49.1408358
+            ],
+            [
+              37.8557894,
+              49.1424711
+            ],
+            [
+              37.8603374,
+              49.1537272
+            ],
+            [
+              37.8770559,
+              49.1552753
+            ],
+            [
+              37.8917165,
+              49.1614224
+            ],
+            [
+              37.8990531,
+              49.1671271
+            ],
+            [
+              37.8873332,
+              49.1811376
+            ],
+            [
+              37.8784341,
+              49.1876094
+            ],
+            [
+              37.9069916,
+              49.1910365
+            ],
+            [
+              37.9494611,
+              49.2097692
+            ],
+            [
+              37.9608933,
+              49.1817241
+            ],
+            [
+              37.9790277,
+              49.1761642
+            ],
+            [
+              37.9745372,
+              49.1562207
+            ],
+            [
+              37.9635978,
+              49.1448983
+            ],
+            [
+              37.9665609,
+              49.1223424
+            ],
+            [
+              37.9589384,
+              49.0969737
+            ],
+            [
+              37.9515411,
+              49.0996739
+            ],
+            [
+              37.9470661,
+              49.0939395
+            ],
+            [
+              37.9546224,
+              49.0836153
+            ],
+            [
+              37.955772,
+              49.067824
+            ],
+            [
+              37.935568,
+              49.073383
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "change_type": "russian_gain",
+        "label": "Russian territorial gain",
+        "area_km2": 5.29,
+        "previous_file": "deepstatemap_data_20261223.geojson",
+        "current_file": "deepstatemap_data_20261224.geojson",
+        "previous_date": "2026-12-23",
+        "current_date": "2026-12-24",
+        "day_number": 28,
+        "day_index_from_latest": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.9522781,
+              47.5382035
+            ],
+            [
+              35.9636675,
+              47.5400523
+            ],
+            [
+              35.9783446,
+              47.5366916
+            ],
+            [
+              35.9848703,
+              47.5383964
+            ],
+            [
+              35.9852638,
+              47.5422255
+            ],
+            [
+              35.9928891,
+              47.5435479
+            ],
+            [
+              36.0030592,
+              47.5507405
+            ],
+            [
+              35.9935757,
+              47.5425629
+            ],
+            [
+              35.9964587,
+              47.5303373
+            ],
+            [
+              35.9944477,
+              47.5256521
+            ],
+            [
+              35.9748281,
+              47.523097
+            ],
+            [
+              35.9670149,
+              47.523884
+            ],
+            [
+              35.9545955,
+              47.5308441
+            ],
+            [
+              35.9432371,
+              47.5301327
+            ],
+            [
+              35.9522781,
+              47.5382035
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }
