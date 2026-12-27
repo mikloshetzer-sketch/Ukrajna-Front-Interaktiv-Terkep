@@ -1,19 +1,19 @@
 {
   "schema_version": "1.3.0",
   "dataset": "ukraine_conflict_dashboard_current",
-  "generated_at": "2026-12-26T21:53:12.568811Z",
-  "latest_data_at": "2026-12-26T12:08:00Z",
+  "generated_at": "2026-12-27T05:49:35.983847Z",
+  "latest_data_at": "2026-12-27T01:06:00Z",
   "periods": {
     "1": {
       "days": 1,
-      "start_at": "2026-12-25T21:53:12.568811Z",
-      "end_at": "2026-12-26T21:53:12.568811Z",
+      "start_at": "2026-12-26T05:49:35.983847Z",
+      "end_at": "2026-12-27T05:49:35.983847Z",
       "ru_gain_km2": 0.0,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 0.0,
-      "firms_count": 29,
-      "conflict_index": -13,
-      "osint_events": 6,
+      "firms_count": 23,
+      "conflict_index": 0,
+      "osint_events": 0,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -22,12 +22,12 @@
     },
     "7": {
       "days": 7,
-      "start_at": "2026-12-19T21:53:12.568811Z",
-      "end_at": "2026-12-26T21:53:12.568811Z",
+      "start_at": "2026-12-20T05:49:35.983847Z",
+      "end_at": "2026-12-27T05:49:35.983847Z",
       "ru_gain_km2": 11.22,
       "ua_recapture_km2": 87.65,
       "net_change_km2": -76.43,
-      "firms_count": 323,
+      "firms_count": 336,
       "conflict_index": -60,
       "osint_events": 28,
       "availability": {
@@ -38,12 +38,12 @@
     },
     "30": {
       "days": 30,
-      "start_at": "2026-11-26T21:53:12.568811Z",
-      "end_at": "2026-12-26T21:53:12.568811Z",
+      "start_at": "2026-11-27T05:49:35.983847Z",
+      "end_at": "2026-12-27T05:49:35.983847Z",
       "ru_gain_km2": 87.09,
       "ua_recapture_km2": 264.81,
       "net_change_km2": -177.72,
-      "firms_count": 1071,
+      "firms_count": 1072,
       "conflict_index": -60,
       "osint_events": 28,
       "availability": {
@@ -54,12 +54,12 @@
     },
     "90": {
       "days": 90,
-      "start_at": "2026-09-27T21:53:12.568811Z",
-      "end_at": "2026-12-26T21:53:12.568811Z",
+      "start_at": "2026-09-28T05:49:35.983847Z",
+      "end_at": "2026-12-27T05:49:35.983847Z",
       "ru_gain_km2": 0.0,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 0.0,
-      "firms_count": 1071,
+      "firms_count": 1072,
       "conflict_index": -60,
       "osint_events": 28,
       "availability": {
@@ -75,33 +75,16 @@
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
-        "score": 57,
-        "risk": "ELEVATED",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 1,
-        "osint_events": 5,
-        "components": {
-          "territorial": 0.0,
-          "firms": 25.0,
-          "osint": 25.0,
-          "activity_baseline": 7
-        }
-      },
-      {
-        "id": "kherson",
-        "name": "Herszon",
-        "sub": "alacsonyabb területi dinamika",
-        "score": 11,
+        "score": 30,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 1,
+        "firms_count": 1,
+        "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 5.8,
+          "firms": 25.0,
+          "osint": 0.0,
           "activity_baseline": 5
         }
       },
@@ -109,6 +92,23 @@
         "id": "south_donetsk",
         "name": "Dél-Donyeck",
         "sub": "szakaszos területi mozgás",
+        "score": 3,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 0,
+        "osint_events": 0,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.0,
+          "osint": 0.0,
+          "activity_baseline": 3
+        }
+      },
+      {
+        "id": "kherson",
+        "name": "Herszon",
+        "sub": "alacsonyabb területi dinamika",
         "score": 3,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
@@ -221,7 +221,7 @@
         "osint_events": 3,
         "components": {
           "territorial": 35.0,
-          "firms": 1.1,
+          "firms": 1.2,
           "osint": 4.6,
           "activity_baseline": 9
         }
@@ -234,7 +234,7 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 23,
+        "firms_count": 21,
         "osint_events": 6,
         "components": {
           "territorial": 0.0,
@@ -264,7 +264,7 @@
         "id": "crimea",
         "name": "Krím",
         "sub": "csapások és légvédelmi aktivitás",
-        "score": 14,
+        "score": 15,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
@@ -272,7 +272,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 8.7,
+          "firms": 9.5,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -372,7 +372,7 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 130,
+        "firms_count": 129,
         "osint_events": 6,
         "components": {
           "territorial": 0.0,
@@ -410,7 +410,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 6.8,
-          "firms": 1.3,
+          "firms": 1.4,
           "osint": 0.0,
           "activity_baseline": 7
         }
@@ -461,7 +461,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 1.5,
+          "firms": 1.6,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -493,7 +493,7 @@
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 130,
+        "firms_count": 129,
         "osint_events": 6,
         "components": {
           "territorial": 0.0,
@@ -565,7 +565,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 1.5,
+          "firms": 1.6,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -582,7 +582,7 @@
         "osint_events": 0,
         "components": {
           "territorial": 0.0,
-          "firms": 1.3,
+          "firms": 1.4,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -627,98 +627,66 @@
     "24": [],
     "48": [
       {
-        "id": "firms-48-51.58-52.85",
+        "id": "firms-48-51.59-52.87",
         "kind": "firms",
         "type": "Rendkívüli FIRMS-klaszter",
-        "title": "51.58, 52.85 térsége",
+        "title": "51.59, 52.87 térsége",
         "value": "16 hőpont",
         "value_numeric": 16,
-        "time": "2026-12-25T23:41:00Z",
+        "time": "2026-12-26T23:24:00Z",
         "class_name": "firms",
         "confidence": "Közepes",
         "source": "NASA FIRMS",
         "sector_id": "unassigned",
         "note": "A térben koncentrálódó hőpontok száma meghaladta az automatikus riasztási küszöböt. A hőpont önmagában nem bizonyít katonai eseményt.",
         "priority": 76
+      }
+    ],
+    "72": [
+      {
+        "id": "firms-72-51.58-52.85",
+        "kind": "firms",
+        "type": "Rendkívüli FIRMS-klaszter",
+        "title": "51.58, 52.85 térsége",
+        "value": "28 hőpont",
+        "value_numeric": 28,
+        "time": "2026-12-26T23:24:00Z",
+        "class_name": "firms",
+        "confidence": "Közepes",
+        "source": "NASA FIRMS",
+        "sector_id": "unassigned",
+        "note": "A térben koncentrálódó hőpontok száma meghaladta az automatikus riasztási küszöböt. A hőpont önmagában nem bizonyít katonai eseményt.",
+        "priority": 88
       },
       {
-        "id": "firms-48-46.77-48.13",
+        "id": "firms-72-46.77-48.13",
         "kind": "firms",
         "type": "Rendkívüli FIRMS-klaszter",
         "title": "46.77, 48.13 térsége",
-        "value": "14 hőpont",
-        "value_numeric": 14,
+        "value": "15 hőpont",
+        "value_numeric": 15,
         "time": "2026-12-25T23:43:00Z",
         "class_name": "firms",
         "confidence": "Közepes",
         "source": "NASA FIRMS",
         "sector_id": "unassigned",
         "note": "A térben koncentrálódó hőpontok száma meghaladta az automatikus riasztási küszöböt. A hőpont önmagában nem bizonyít katonai eseményt.",
-        "priority": 74
-      }
-    ],
-    "72": [
-      {
-        "id": "territorial-2026-12-24T00:00:00+00:00-0",
-        "kind": "territorial",
-        "type": "Orosz területi nyereség",
-        "title": "Dél-Donyeck",
-        "value": "5.29 km²",
-        "value_numeric": 5.29,
-        "time": "2026-12-24T00:00:00Z",
-        "class_name": "",
-        "confidence": "Magas",
-        "source": "Területi delta",
-        "sector_id": "south_donetsk",
-        "note": "A gördülő frontgeometria a küszöbértéket meghaladó területi változást azonosított.",
-        "priority": 105.29
+        "priority": 75
       },
       {
-        "id": "firms-72-51.58-52.84",
+        "id": "firms-72-51.87-54.76",
         "kind": "firms",
         "type": "Rendkívüli FIRMS-klaszter",
-        "title": "51.58, 52.84 térsége",
-        "value": "31 hőpont",
-        "value_numeric": 31,
-        "time": "2026-12-25T23:41:00Z",
+        "title": "51.87, 54.76 térsége",
+        "value": "14 hőpont",
+        "value_numeric": 14,
+        "time": "2026-12-26T22:39:00Z",
         "class_name": "firms",
         "confidence": "Közepes",
         "source": "NASA FIRMS",
         "sector_id": "unassigned",
         "note": "A térben koncentrálódó hőpontok száma meghaladta az automatikus riasztási küszöböt. A hőpont önmagában nem bizonyít katonai eseményt.",
-        "priority": 91
-      },
-      {
-        "id": "osint-2026-12-24T00:00:00+00:00-0",
-        "kind": "osint",
-        "type": "General Military Update",
-        "title": "Unknown woman helps a Ukrainian ground robot stuck on an icy road",
-        "value": "8/10",
-        "value_numeric": 8,
-        "time": "2026-12-24T00:00:00Z",
-        "class_name": "strike",
-        "confidence": "Közepes",
-        "source": "ArmyInform",
-        "sector_id": "pokrovsk",
-        "url": "https://armyinform.com.ua/en/2026/12/24/unknown-woman-helps-a-ukrainian-ground-robot-stuck-on-an-icy-road/",
-        "note": "Unknown woman helps a Ukrainian ground robot stuck on an icy road",
-        "priority": 90
-      },
-      {
-        "id": "osint-2026-12-24T00:00:00+00:00-1",
-        "kind": "osint",
-        "type": "Drone Strike",
-        "title": "Interceptor drones and MANPADS: 208th Brigade crews protect the sky over the Mykolaiv region",
-        "value": "8/10",
-        "value_numeric": 8,
-        "time": "2026-12-24T00:00:00Z",
-        "class_name": "strike",
-        "confidence": "Közepes",
-        "source": "ArmyInform",
-        "sector_id": "kherson",
-        "url": "https://armyinform.com.ua/en/2026/12/24/interceptor-drones-and-manpads-208th-brigade-crews-protect-the-sky-over-the-mykolaiv-region/",
-        "note": "Interceptor drones and MANPADS: 208th Brigade crews protect the sky over the Mykolaiv region",
-        "priority": 90
+        "priority": 74
       }
     ]
   },
@@ -732,9 +700,9 @@
         "source": "territorial",
         "path": "data/territorial_delta_30days.geojson",
         "exists": true,
-        "updated_at": "2026-12-26T21:53:09.044887Z",
-        "latest_record_at": "2026-12-26T00:00:00Z",
-        "age_hours": 21.9,
+        "updated_at": "2026-12-27T05:49:34.548403Z",
+        "latest_record_at": "2026-12-26T22:15:20.970299Z",
+        "age_hours": 7.6,
         "status": "fresh",
         "record_count": 62,
         "note": "A 90 napos ablakhoz a windows összesítő is elérhető."
@@ -743,11 +711,11 @@
         "source": "firms",
         "path": "data/firms_30.json",
         "exists": true,
-        "updated_at": "2026-12-26T21:47:44.764568Z",
-        "latest_record_at": "2026-12-26T12:08:00Z",
-        "age_hours": 9.8,
+        "updated_at": "2026-12-27T05:42:25.395421Z",
+        "latest_record_at": "2026-12-27T01:06:00Z",
+        "age_hours": 4.7,
         "status": "fresh",
-        "record_count": 1071,
+        "record_count": 1072,
         "note": ""
       },
       "osint": {
@@ -756,7 +724,7 @@
         "exists": true,
         "updated_at": "2026-12-26T20:49:38.335111Z",
         "latest_record_at": "2026-12-26T00:00:00Z",
-        "age_hours": 21.9,
+        "age_hours": 29.8,
         "status": "fresh",
         "record_count": 28,
         "note": ""
