@@ -1,19 +1,19 @@
 {
   "schema_version": "1.3.0",
   "dataset": "ukraine_conflict_dashboard_current",
-  "generated_at": "2026-12-28T22:31:00.574218Z",
-  "latest_data_at": "2026-12-28T08:54:00Z",
+  "generated_at": "2026-12-29T07:12:11.277567Z",
+  "latest_data_at": "2026-12-29T02:08:00Z",
   "periods": {
     "1": {
       "days": 1,
-      "start_at": "2026-12-27T22:31:00.574218Z",
-      "end_at": "2026-12-28T22:31:00.574218Z",
+      "start_at": "2026-12-28T07:12:11.277567Z",
+      "end_at": "2026-12-29T07:12:11.277567Z",
       "ru_gain_km2": 1.24,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 1.24,
-      "firms_count": 25,
-      "conflict_index": -38,
-      "osint_events": 19,
+      "firms_count": 47,
+      "conflict_index": -6,
+      "osint_events": 3,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -22,14 +22,14 @@
     },
     "7": {
       "days": 7,
-      "start_at": "2026-12-21T22:31:00.574218Z",
-      "end_at": "2026-12-28T22:31:00.574218Z",
+      "start_at": "2026-12-22T07:12:11.277567Z",
+      "end_at": "2026-12-29T07:12:11.277567Z",
       "ru_gain_km2": 8.52,
       "ua_recapture_km2": 87.65,
       "net_change_km2": -79.13,
-      "firms_count": 280,
+      "firms_count": 301,
       "conflict_index": -46,
-      "osint_events": 21,
+      "osint_events": 24,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -38,14 +38,14 @@
     },
     "30": {
       "days": 30,
-      "start_at": "2026-11-28T22:31:00.574218Z",
-      "end_at": "2026-12-28T22:31:00.574218Z",
+      "start_at": "2026-11-29T07:12:11.277567Z",
+      "end_at": "2026-12-29T07:12:11.277567Z",
       "ru_gain_km2": 81.81,
       "ua_recapture_km2": 264.81,
       "net_change_km2": -183.0,
-      "firms_count": 1076,
+      "firms_count": 1089,
       "conflict_index": -46,
-      "osint_events": 21,
+      "osint_events": 24,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -54,14 +54,14 @@
     },
     "90": {
       "days": 90,
-      "start_at": "2026-09-29T22:31:00.574218Z",
-      "end_at": "2026-12-28T22:31:00.574218Z",
+      "start_at": "2026-09-30T07:12:11.277567Z",
+      "end_at": "2026-12-29T07:12:11.277567Z",
       "ru_gain_km2": 0.0,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 0.0,
-      "firms_count": 1076,
+      "firms_count": 1089,
       "conflict_index": -46,
-      "osint_events": 21,
+      "osint_events": 24,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -89,36 +89,19 @@
         }
       },
       {
-        "id": "pokrovsk",
-        "name": "Pokrovsk",
-        "sub": "folyamatos szárazföldi nyomás",
+        "id": "ukrainian_rear",
+        "name": "Ukrán hátország",
+        "sub": "mélységi csapások és infrastruktúra",
         "score": 30,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
-        "osint_events": 13,
+        "osint_events": 3,
         "components": {
           "territorial": 0.0,
           "firms": 0.0,
           "osint": 25.0,
-          "activity_baseline": 5
-        }
-      },
-      {
-        "id": "ukrainian_rear",
-        "name": "Ukrán hátország",
-        "sub": "mélységi csapások és infrastruktúra",
-        "score": 14,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 6,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 9.3,
           "activity_baseline": 5
         }
       },
@@ -191,6 +174,23 @@
         }
       },
       {
+        "id": "pokrovsk",
+        "name": "Pokrovsk",
+        "sub": "folyamatos szárazföldi nyomás",
+        "score": 3,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 0,
+        "osint_events": 0,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.0,
+          "osint": 0.0,
+          "activity_baseline": 3
+        }
+      },
+      {
         "id": "zaporizhzhia",
         "name": "Zaporizzsja",
         "sub": "korlátozott, de növekvő aktivitás",
@@ -227,23 +227,6 @@
         }
       },
       {
-        "id": "ukrainian_rear",
-        "name": "Ukrán hátország",
-        "sub": "mélységi csapások és infrastruktúra",
-        "score": 34,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 6,
-        "osint_events": 6,
-        "components": {
-          "territorial": 0.0,
-          "firms": 18.8,
-          "osint": 7.9,
-          "activity_baseline": 7
-        }
-      },
-      {
         "id": "crimea",
         "name": "Krím",
         "sub": "csapások és légvédelmi aktivitás",
@@ -269,12 +252,29 @@
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
-        "osint_events": 15,
+        "osint_events": 20,
         "components": {
           "territorial": 0.0,
           "firms": 0.0,
           "osint": 25.0,
           "activity_baseline": 5
+        }
+      },
+      {
+        "id": "ukrainian_rear",
+        "name": "Ukrán hátország",
+        "sub": "mélységi csapások és infrastruktúra",
+        "score": 30,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 6,
+        "osint_events": 4,
+        "components": {
+          "territorial": 0.0,
+          "firms": 18.8,
+          "osint": 3.9,
+          "activity_baseline": 7
         }
       },
       {
@@ -356,7 +356,7 @@
         "ru_gain_km2": 43.22,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
-        "osint_events": 15,
+        "osint_events": 20,
         "components": {
           "territorial": 35.0,
           "firms": 0.0,
@@ -368,16 +368,16 @@
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
-        "score": 40,
+        "score": 36,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 129,
-        "osint_events": 6,
+        "osint_events": 4,
         "components": {
           "territorial": 0.0,
           "firms": 25.0,
-          "osint": 7.9,
+          "osint": 3.9,
           "activity_baseline": 7
         }
       },
@@ -489,16 +489,16 @@
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
-        "score": 40,
+        "score": 36,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 129,
-        "osint_events": 6,
+        "osint_events": 4,
         "components": {
           "territorial": 0.0,
           "firms": 25.0,
-          "osint": 7.9,
+          "osint": 3.9,
           "activity_baseline": 7
         }
       },
@@ -511,7 +511,7 @@
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
-        "osint_events": 15,
+        "osint_events": 20,
         "components": {
           "territorial": 0.0,
           "firms": 0.0,
@@ -626,6 +626,23 @@
   "events": {
     "24": [
       {
+        "id": "firms-24-51.58-52.84",
+        "kind": "firms",
+        "type": "Rendkívüli FIRMS-klaszter",
+        "title": "51.58, 52.84 térsége",
+        "value": "12 hőpont",
+        "value_numeric": 12,
+        "time": "2026-12-28T23:43:00Z",
+        "class_name": "firms",
+        "confidence": "Közepes",
+        "source": "NASA FIRMS",
+        "sector_id": "unassigned",
+        "note": "A térben koncentrálódó hőpontok száma meghaladta az automatikus riasztási küszöböt. A hőpont önmagában nem bizonyít katonai eseményt.",
+        "priority": 72
+      }
+    ],
+    "48": [
+      {
         "id": "territorial-2026-12-28T00:00:00+00:00-0",
         "kind": "territorial",
         "type": "Orosz területi nyereség",
@@ -644,7 +661,7 @@
         "id": "osint-2026-12-28T00:00:00+00:00-0",
         "kind": "osint",
         "type": "General Military Update",
-        "title": "Ukraine’s exchange fund is sufficient for an “all for all” prisoner swap",
+        "title": "Unmanned Systems Forces hit 36 tanks and 35 armoured vehicles in a day",
         "value": "8/10",
         "value_numeric": 8,
         "time": "2026-12-28T00:00:00Z",
@@ -652,31 +669,31 @@
         "confidence": "Közepes",
         "source": "ArmyInform",
         "sector_id": "pokrovsk",
-        "url": "https://armyinform.com.ua/en/2026/12/28/ukraines-exchange-fund-is-sufficient-for-an-all-for-all-prisoner-swap/",
-        "note": "Ukraine’s exchange fund is sufficient for an “all for all” prisoner swap",
+        "url": "https://armyinform.com.ua/en/2026/12/28/unmanned-systems-forces-hit-36-tanks-and-35-armoured-vehicles-in-a-day/",
+        "note": "Unmanned Systems Forces hit 36 tanks and 35 armoured vehicles in a day",
         "priority": 90
       },
       {
         "id": "osint-2026-12-28T00:00:00+00:00-1",
         "kind": "osint",
         "type": "General Military Update",
-        "title": "Ahead of the holidays, Russia spreads provocations through Kyiv Telegram chats to destabilise the situation",
+        "title": "“We’re done for”: panic among the occupiers after the destruction of the Henichesk bridge",
         "value": "8/10",
         "value_numeric": 8,
         "time": "2026-12-28T00:00:00Z",
         "class_name": "strike",
         "confidence": "Közepes",
         "source": "ArmyInform",
-        "sector_id": "ukrainian_rear",
-        "url": "https://armyinform.com.ua/en/2026/12/28/ahead-of-the-holidays-russia-spreads-provocations-through-kyiv-telegram-chats-to-destabilise-the-situation/",
-        "note": "Ahead of the holidays, Russia spreads provocations through Kyiv Telegram chats to destabilise the situation",
+        "sector_id": "pokrovsk",
+        "url": "https://armyinform.com.ua/en/2026/12/28/were-done-for-panic-among-the-occupiers-after-the-destruction-of-the-henichesk-bridge/",
+        "note": "“We’re done for”: panic among the occupiers after the destruction of the Henichesk bridge",
         "priority": 90
       },
       {
         "id": "osint-2026-12-28T00:00:00+00:00-2",
         "kind": "osint",
         "type": "General Military Update",
-        "title": "Ukraine received almost €600 million from IT Coalition partners in 2026",
+        "title": "Over 1,200 km² and 73 settlements liberated: results of four Defence Forces operations in 2026",
         "value": "8/10",
         "value_numeric": 8,
         "time": "2026-12-28T00:00:00Z",
@@ -684,72 +701,8 @@
         "confidence": "Közepes",
         "source": "ArmyInform",
         "sector_id": "pokrovsk",
-        "url": "https://armyinform.com.ua/en/2026/12/28/ukraine-received-almost-e600-million-from-it-coalition-partners-in-2026/",
-        "note": "Ukraine received almost €600 million from IT Coalition partners in 2026",
-        "priority": 90
-      }
-    ],
-    "48": [
-      {
-        "id": "territorial-2026-12-27T00:00:00+00:00-0",
-        "kind": "territorial",
-        "type": "Orosz területi nyereség",
-        "title": "Dél-Donyeck",
-        "value": "1.99 km²",
-        "value_numeric": 1.99,
-        "time": "2026-12-27T00:00:00Z",
-        "class_name": "",
-        "confidence": "Magas",
-        "source": "Területi delta",
-        "sector_id": "south_donetsk",
-        "note": "A gördülő frontgeometria a küszöbértéket meghaladó területi változást azonosított.",
-        "priority": 101.99
-      },
-      {
-        "id": "territorial-2026-12-28T00:00:00+00:00-1",
-        "kind": "territorial",
-        "type": "Orosz területi nyereség",
-        "title": "Kostiantynivka–Csasziv Jar",
-        "value": "1.24 km²",
-        "value_numeric": 1.24,
-        "time": "2026-12-28T00:00:00Z",
-        "class_name": "",
-        "confidence": "Magas",
-        "source": "Területi delta",
-        "sector_id": "kostiantynivka_chasiv_yar",
-        "note": "A gördülő frontgeometria a küszöbértéket meghaladó területi változást azonosított.",
-        "priority": 101.24
-      },
-      {
-        "id": "osint-2026-12-27T00:00:00+00:00-14",
-        "kind": "osint",
-        "type": "Assault",
-        "title": "Russian Offensive Campaign Assessment, December 27, 2026",
-        "value": "8/10",
-        "value_numeric": 8,
-        "time": "2026-12-27T00:00:00Z",
-        "class_name": "strike",
-        "confidence": "Közepes",
-        "source": "Critical Threats",
-        "sector_id": "pokrovsk",
-        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-27-2026",
-        "note": "Russian Offensive Campaign Assessment, December 27, 2026",
-        "priority": 90
-      },
-      {
-        "id": "osint-2026-12-28T00:00:00+00:00-0",
-        "kind": "osint",
-        "type": "General Military Update",
-        "title": "Ukraine’s exchange fund is sufficient for an “all for all” prisoner swap",
-        "value": "8/10",
-        "value_numeric": 8,
-        "time": "2026-12-28T00:00:00Z",
-        "class_name": "strike",
-        "confidence": "Közepes",
-        "source": "ArmyInform",
-        "sector_id": "pokrovsk",
-        "url": "https://armyinform.com.ua/en/2026/12/28/ukraines-exchange-fund-is-sufficient-for-an-all-for-all-prisoner-swap/",
-        "note": "Ukraine’s exchange fund is sufficient for an “all for all” prisoner swap",
+        "url": "https://armyinform.com.ua/en/2026/12/28/over-1200-km%c2%b2-and-73-settlements-liberated-results-of-four-defence-forces-operations-in-2026/",
+        "note": "Over 1,200 km² and 73 settlements liberated: results of four Defence Forces operations in 2026",
         "priority": 90
       }
     ],
@@ -785,23 +738,7 @@
         "priority": 101.24
       },
       {
-        "id": "osint-2026-12-26T00:00:00+00:00-15",
-        "kind": "osint",
-        "type": "Assault",
-        "title": "Russian Offensive Campaign Assessment, December 26, 2026",
-        "value": "8/10",
-        "value_numeric": 8,
-        "time": "2026-12-26T00:00:00Z",
-        "class_name": "strike",
-        "confidence": "Közepes",
-        "source": "Critical Threats",
-        "sector_id": "pokrovsk",
-        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-26-2026",
-        "note": "Russian Offensive Campaign Assessment, December 26, 2026",
-        "priority": 90
-      },
-      {
-        "id": "osint-2026-12-27T00:00:00+00:00-14",
+        "id": "osint-2026-12-27T00:00:00+00:00-19",
         "kind": "osint",
         "type": "Assault",
         "title": "Russian Offensive Campaign Assessment, December 27, 2026",
@@ -814,6 +751,22 @@
         "sector_id": "pokrovsk",
         "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-27-2026",
         "note": "Russian Offensive Campaign Assessment, December 27, 2026",
+        "priority": 90
+      },
+      {
+        "id": "osint-2026-12-28T00:00:00+00:00-0",
+        "kind": "osint",
+        "type": "General Military Update",
+        "title": "Unmanned Systems Forces hit 36 tanks and 35 armoured vehicles in a day",
+        "value": "8/10",
+        "value_numeric": 8,
+        "time": "2026-12-28T00:00:00Z",
+        "class_name": "strike",
+        "confidence": "Közepes",
+        "source": "ArmyInform",
+        "sector_id": "pokrovsk",
+        "url": "https://armyinform.com.ua/en/2026/12/28/unmanned-systems-forces-hit-36-tanks-and-35-armoured-vehicles-in-a-day/",
+        "note": "Unmanned Systems Forces hit 36 tanks and 35 armoured vehicles in a day",
         "priority": 90
       }
     ]
@@ -828,9 +781,9 @@
         "source": "territorial",
         "path": "data/territorial_delta_30days.geojson",
         "exists": true,
-        "updated_at": "2026-12-28T22:30:58.391709Z",
-        "latest_record_at": "2026-12-28T00:00:00Z",
-        "age_hours": 22.5,
+        "updated_at": "2026-12-29T07:12:08.633679Z",
+        "latest_record_at": "2026-12-29T02:01:56.081527Z",
+        "age_hours": 5.2,
         "status": "fresh",
         "record_count": 63,
         "note": "A 90 napos ablakhoz a windows összesítő is elérhető."
@@ -839,22 +792,22 @@
         "source": "firms",
         "path": "data/firms_30.json",
         "exists": true,
-        "updated_at": "2026-12-28T22:25:41.127024Z",
-        "latest_record_at": "2026-12-28T08:54:00Z",
-        "age_hours": 13.6,
+        "updated_at": "2026-12-29T07:02:54.451906Z",
+        "latest_record_at": "2026-12-29T02:08:00Z",
+        "age_hours": 5.1,
         "status": "fresh",
-        "record_count": 1076,
+        "record_count": 1089,
         "note": ""
       },
       "osint": {
         "source": "osint",
         "path": "data/osint_feed.json",
         "exists": true,
-        "updated_at": "2026-12-28T14:08:44.931555Z",
-        "latest_record_at": "2026-12-28T00:00:00Z",
-        "age_hours": 22.5,
+        "updated_at": "2026-12-29T01:02:51.102683Z",
+        "latest_record_at": "2026-12-29T00:00:00Z",
+        "age_hours": 7.2,
         "status": "fresh",
-        "record_count": 21,
+        "record_count": 24,
         "note": ""
       }
     }
