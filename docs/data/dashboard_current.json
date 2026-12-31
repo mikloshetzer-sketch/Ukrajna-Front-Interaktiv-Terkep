@@ -1,19 +1,19 @@
 {
   "schema_version": "1.3.0",
   "dataset": "ukraine_conflict_dashboard_current",
-  "generated_at": "2026-12-31T06:27:11.038403Z",
+  "generated_at": "2026-12-31T17:14:48.218731Z",
   "latest_data_at": "2026-12-31T01:30:00Z",
   "periods": {
     "1": {
       "days": 1,
-      "start_at": "2026-12-30T06:27:11.038403Z",
-      "end_at": "2026-12-31T06:27:11.038403Z",
-      "ru_gain_km2": 0.0,
+      "start_at": "2026-12-30T17:14:48.218731Z",
+      "end_at": "2026-12-31T17:14:48.218731Z",
+      "ru_gain_km2": 3.23,
       "ua_recapture_km2": 0.0,
-      "net_change_km2": 0.0,
-      "firms_count": 48,
-      "conflict_index": 0,
-      "osint_events": 0,
+      "net_change_km2": 3.23,
+      "firms_count": 46,
+      "conflict_index": -24,
+      "osint_events": 11,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -22,14 +22,14 @@
     },
     "7": {
       "days": 7,
-      "start_at": "2026-12-24T06:27:11.038403Z",
-      "end_at": "2026-12-31T06:27:11.038403Z",
-      "ru_gain_km2": 8.52,
+      "start_at": "2026-12-24T17:14:48.218731Z",
+      "end_at": "2026-12-31T17:14:48.218731Z",
+      "ru_gain_km2": 6.46,
       "ua_recapture_km2": 0.0,
-      "net_change_km2": 8.52,
-      "firms_count": 341,
-      "conflict_index": -81,
-      "osint_events": 33,
+      "net_change_km2": 6.46,
+      "firms_count": 337,
+      "conflict_index": -57,
+      "osint_events": 25,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -38,14 +38,14 @@
     },
     "30": {
       "days": 30,
-      "start_at": "2026-12-01T06:27:11.038403Z",
-      "end_at": "2026-12-31T06:27:11.038403Z",
-      "ru_gain_km2": 73.59,
-      "ua_recapture_km2": 264.73,
-      "net_change_km2": -191.14,
+      "start_at": "2026-12-01T17:14:48.218731Z",
+      "end_at": "2026-12-31T17:14:48.218731Z",
+      "ru_gain_km2": 59.68,
+      "ua_recapture_km2": 259.75,
+      "net_change_km2": -200.07,
       "firms_count": 1123,
-      "conflict_index": -81,
-      "osint_events": 33,
+      "conflict_index": -57,
+      "osint_events": 25,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -54,14 +54,14 @@
     },
     "90": {
       "days": 90,
-      "start_at": "2026-10-02T06:27:11.038403Z",
-      "end_at": "2026-12-31T06:27:11.038403Z",
+      "start_at": "2026-10-02T17:14:48.218731Z",
+      "end_at": "2026-12-31T17:14:48.218731Z",
       "ru_gain_km2": 0.0,
       "ua_recapture_km2": 0.0,
       "net_change_km2": 0.0,
       "firms_count": 1123,
-      "conflict_index": -81,
-      "osint_events": 33,
+      "conflict_index": -57,
+      "osint_events": 25,
       "availability": {
         "territorial": "fresh",
         "firms": "fresh",
@@ -72,19 +72,53 @@
   "sectors": {
     "1": [
       {
-        "id": "ukrainian_rear",
-        "name": "Ukrán hátország",
-        "sub": "mélységi csapások és infrastruktúra",
+        "id": "kostiantynivka_chasiv_yar",
+        "name": "Kostiantynivka–Csasziv Jar",
+        "sub": "védelmi csomópontok térsége",
+        "score": 40,
+        "risk": "MODERATE",
+        "ru_gain_km2": 3.23,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 0,
+        "osint_events": 0,
+        "components": {
+          "territorial": 35.0,
+          "firms": 0.0,
+          "osint": 0.0,
+          "activity_baseline": 5
+        }
+      },
+      {
+        "id": "pokrovsk",
+        "name": "Pokrovsk",
+        "sub": "folyamatos szárazföldi nyomás",
         "score": 30,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
-        "firms_count": 1,
-        "osint_events": 0,
+        "firms_count": 0,
+        "osint_events": 9,
         "components": {
           "territorial": 0.0,
-          "firms": 25.0,
-          "osint": 0.0,
+          "firms": 0.0,
+          "osint": 25.0,
+          "activity_baseline": 5
+        }
+      },
+      {
+        "id": "ukrainian_rear",
+        "name": "Ukrán hátország",
+        "sub": "mélységi csapások és infrastruktúra",
+        "score": 8,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 0,
+        "osint_events": 2,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.0,
+          "osint": 3.4,
           "activity_baseline": 5
         }
       },
@@ -123,23 +157,6 @@
         }
       },
       {
-        "id": "kostiantynivka_chasiv_yar",
-        "name": "Kostiantynivka–Csasziv Jar",
-        "sub": "védelmi csomópontok térsége",
-        "score": 3,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 0,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 0.0,
-          "activity_baseline": 3
-        }
-      },
-      {
         "id": "crimea",
         "name": "Krím",
         "sub": "csapások és légvédelmi aktivitás",
@@ -160,23 +177,6 @@
         "id": "kupiansk_lyman",
         "name": "Kupjanszk–Liman",
         "sub": "északi hadműveleti nyomás",
-        "score": 3,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 0,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 0.0,
-          "activity_baseline": 3
-        }
-      },
-      {
-        "id": "pokrovsk",
-        "name": "Pokrovsk",
-        "sub": "folyamatos szárazföldi nyomás",
         "score": 3,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
@@ -210,12 +210,12 @@
     ],
     "7": [
       {
-        "id": "south_donetsk",
-        "name": "Dél-Donyeck",
-        "sub": "szakaszos területi mozgás",
+        "id": "kostiantynivka_chasiv_yar",
+        "name": "Kostiantynivka–Csasziv Jar",
+        "sub": "védelmi csomópontok térsége",
         "score": 40,
         "risk": "MODERATE",
-        "ru_gain_km2": 7.28,
+        "ru_gain_km2": 4.47,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
         "osint_events": 0,
@@ -230,16 +230,16 @@
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
-        "score": 39,
+        "score": 34,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 23,
-        "osint_events": 7,
+        "osint_events": 2,
         "components": {
           "territorial": 0.0,
           "firms": 25.0,
-          "osint": 6.9,
+          "osint": 1.5,
           "activity_baseline": 7
         }
       },
@@ -261,6 +261,23 @@
         }
       },
       {
+        "id": "south_donetsk",
+        "name": "Dél-Donyeck",
+        "sub": "szakaszos területi mozgás",
+        "score": 21,
+        "risk": "MODERATE",
+        "ru_gain_km2": 1.99,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 0,
+        "osint_events": 0,
+        "components": {
+          "territorial": 15.6,
+          "firms": 0.0,
+          "osint": 0.0,
+          "activity_baseline": 5
+        }
+      },
+      {
         "id": "crimea",
         "name": "Krím",
         "sub": "csapások és légvédelmi aktivitás",
@@ -278,53 +295,19 @@
         }
       },
       {
-        "id": "kostiantynivka_chasiv_yar",
-        "name": "Kostiantynivka–Csasziv Jar",
-        "sub": "védelmi csomópontok térsége",
-        "score": 11,
-        "risk": "MODERATE",
-        "ru_gain_km2": 1.24,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 0,
-        "components": {
-          "territorial": 6.0,
-          "firms": 0.0,
-          "osint": 0.0,
-          "activity_baseline": 5
-        }
-      },
-      {
         "id": "kupiansk_lyman",
         "name": "Kupjanszk–Liman",
         "sub": "északi hadműveleti nyomás",
-        "score": 9,
+        "score": 7,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
-        "osint_events": 4,
+        "osint_events": 2,
         "components": {
           "territorial": 0.0,
           "firms": 0.0,
-          "osint": 4.2,
-          "activity_baseline": 5
-        }
-      },
-      {
-        "id": "zaporizhzhia",
-        "name": "Zaporizzsja",
-        "sub": "korlátozott, de növekvő aktivitás",
-        "score": 6,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 0,
-        "osint_events": 1,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.0,
-          "osint": 1.0,
+          "osint": 2.0,
           "activity_baseline": 5
         }
       },
@@ -332,6 +315,23 @@
         "id": "kherson",
         "name": "Herszon",
         "sub": "alacsonyabb területi dinamika",
+        "score": 3,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 0,
+        "osint_events": 0,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.0,
+          "osint": 0.0,
+          "activity_baseline": 3
+        }
+      },
+      {
+        "id": "zaporizhzhia",
+        "name": "Zaporizzsja",
+        "sub": "korlátozott, de növekvő aktivitás",
         "score": 3,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
@@ -353,7 +353,7 @@
         "sub": "folyamatos szárazföldi nyomás",
         "score": 67,
         "risk": "ELEVATED",
-        "ru_gain_km2": 39.83,
+        "ru_gain_km2": 33.29,
         "ua_recapture_km2": 0.0,
         "firms_count": 0,
         "osint_events": 21,
@@ -368,16 +368,16 @@
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
-        "score": 39,
+        "score": 34,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 140,
-        "osint_events": 7,
+        "osint_events": 2,
         "components": {
           "territorial": 0.0,
           "firms": 25.0,
-          "osint": 6.9,
+          "osint": 1.5,
           "activity_baseline": 7
         }
       },
@@ -385,67 +385,50 @@
         "id": "kupiansk_lyman",
         "name": "Kupjanszk–Liman",
         "sub": "északi hadműveleti nyomás",
-        "score": 34,
+        "score": 32,
         "risk": "MODERATE",
-        "ru_gain_km2": 22.75,
+        "ru_gain_km2": 19.55,
         "ua_recapture_km2": 0.0,
         "firms_count": 3,
-        "osint_events": 4,
+        "osint_events": 2,
         "components": {
-          "territorial": 20.0,
+          "territorial": 20.6,
           "firms": 0.5,
-          "osint": 4.2,
+          "osint": 2.0,
           "activity_baseline": 9
-        }
-      },
-      {
-        "id": "south_donetsk",
-        "name": "Dél-Donyeck",
-        "sub": "szakaszos területi mozgás",
-        "score": 14,
-        "risk": "MODERATE",
-        "ru_gain_km2": 7.01,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 4,
-        "osint_events": 0,
-        "components": {
-          "territorial": 6.2,
-          "firms": 0.7,
-          "osint": 0.0,
-          "activity_baseline": 7
         }
       },
       {
         "id": "kostiantynivka_chasiv_yar",
         "name": "Kostiantynivka–Csasziv Jar",
         "sub": "védelmi csomópontok térsége",
-        "score": 11,
+        "score": 12,
         "risk": "MODERATE",
-        "ru_gain_km2": 4.0,
+        "ru_gain_km2": 4.04,
         "ua_recapture_km2": 0.0,
         "firms_count": 2,
         "osint_events": 0,
         "components": {
-          "territorial": 3.5,
+          "territorial": 4.2,
           "firms": 0.4,
           "osint": 0.0,
           "activity_baseline": 7
         }
       },
       {
-        "id": "zaporizhzhia",
-        "name": "Zaporizzsja",
-        "sub": "korlátozott, de növekvő aktivitás",
-        "score": 9,
+        "id": "south_donetsk",
+        "name": "Dél-Donyeck",
+        "sub": "szakaszos területi mozgás",
+        "score": 11,
         "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
+        "ru_gain_km2": 2.8,
         "ua_recapture_km2": 0.0,
         "firms_count": 4,
-        "osint_events": 1,
+        "osint_events": 0,
         "components": {
-          "territorial": 0.0,
+          "territorial": 2.9,
           "firms": 0.7,
-          "osint": 1.0,
+          "osint": 0.0,
           "activity_baseline": 7
         }
       },
@@ -462,6 +445,23 @@
         "components": {
           "territorial": 0.0,
           "firms": 1.4,
+          "osint": 0.0,
+          "activity_baseline": 5
+        }
+      },
+      {
+        "id": "zaporizhzhia",
+        "name": "Zaporizzsja",
+        "sub": "korlátozott, de növekvő aktivitás",
+        "score": 6,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 4,
+        "osint_events": 0,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.7,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -489,16 +489,16 @@
         "id": "ukrainian_rear",
         "name": "Ukrán hátország",
         "sub": "mélységi csapások és infrastruktúra",
-        "score": 39,
+        "score": 34,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 140,
-        "osint_events": 7,
+        "osint_events": 2,
         "components": {
           "territorial": 0.0,
           "firms": 25.0,
-          "osint": 6.9,
+          "osint": 1.5,
           "activity_baseline": 7
         }
       },
@@ -523,33 +523,16 @@
         "id": "kupiansk_lyman",
         "name": "Kupjanszk–Liman",
         "sub": "északi hadműveleti nyomás",
-        "score": 12,
+        "score": 10,
         "risk": "MODERATE",
         "ru_gain_km2": 0.0,
         "ua_recapture_km2": 0.0,
         "firms_count": 3,
-        "osint_events": 4,
+        "osint_events": 2,
         "components": {
           "territorial": 0.0,
           "firms": 0.5,
-          "osint": 4.2,
-          "activity_baseline": 7
-        }
-      },
-      {
-        "id": "zaporizhzhia",
-        "name": "Zaporizzsja",
-        "sub": "korlátozott, de növekvő aktivitás",
-        "score": 9,
-        "risk": "MODERATE",
-        "ru_gain_km2": 0.0,
-        "ua_recapture_km2": 0.0,
-        "firms_count": 4,
-        "osint_events": 1,
-        "components": {
-          "territorial": 0.0,
-          "firms": 0.7,
-          "osint": 1.0,
+          "osint": 2.0,
           "activity_baseline": 7
         }
       },
@@ -583,6 +566,23 @@
         "components": {
           "territorial": 0.0,
           "firms": 1.4,
+          "osint": 0.0,
+          "activity_baseline": 5
+        }
+      },
+      {
+        "id": "zaporizhzhia",
+        "name": "Zaporizzsja",
+        "sub": "korlátozott, de növekvő aktivitás",
+        "score": 6,
+        "risk": "MODERATE",
+        "ru_gain_km2": 0.0,
+        "ua_recapture_km2": 0.0,
+        "firms_count": 4,
+        "osint_events": 0,
+        "components": {
+          "territorial": 0.0,
+          "firms": 0.7,
           "osint": 0.0,
           "activity_baseline": 5
         }
@@ -626,24 +626,87 @@
   "events": {
     "24": [
       {
-        "id": "firms-24-51.58-52.83",
-        "kind": "firms",
-        "type": "Rendkívüli FIRMS-klaszter",
-        "title": "51.58, 52.83 térsége",
-        "value": "12 hőpont",
-        "value_numeric": 12,
-        "time": "2026-12-30T23:48:00Z",
-        "class_name": "firms",
+        "id": "territorial-2026-12-31T00:00:00+00:00-0",
+        "kind": "territorial",
+        "type": "Orosz területi nyereség",
+        "title": "Kostiantynivka–Csasziv Jar",
+        "value": "3.23 km²",
+        "value_numeric": 3.23,
+        "time": "2026-12-31T00:00:00Z",
+        "class_name": "",
+        "confidence": "Magas",
+        "source": "Területi delta",
+        "sector_id": "kostiantynivka_chasiv_yar",
+        "note": "A gördülő frontgeometria a küszöbértéket meghaladó területi változást azonosított.",
+        "priority": 103.23
+      },
+      {
+        "id": "osint-2026-12-31T00:00:00+00:00-0",
+        "kind": "osint",
+        "type": "Missile Strike",
+        "title": "Russia launches small Filin missiles at Ukraine, all shot down",
+        "value": "8/10",
+        "value_numeric": 8,
+        "time": "2026-12-31T00:00:00Z",
+        "class_name": "strike",
         "confidence": "Közepes",
-        "source": "NASA FIRMS",
-        "sector_id": "unassigned",
-        "note": "A térben koncentrálódó hőpontok száma meghaladta az automatikus riasztási küszöböt. A hőpont önmagában nem bizonyít katonai eseményt.",
-        "priority": 72
+        "source": "ArmyInform",
+        "sector_id": "pokrovsk",
+        "url": "https://armyinform.com.ua/en/2026/12/31/russia-launches-small-filin-missiles-at-ukraine-all-shot-down/",
+        "note": "Russia launches small Filin missiles at Ukraine, all shot down",
+        "priority": 90
+      },
+      {
+        "id": "osint-2026-12-31T00:00:00+00:00-1",
+        "kind": "osint",
+        "type": "General Military Update",
+        "title": "1,352 Ukrainian defenders returned from captivity in December: Coordination Headquarters gives details",
+        "value": "8/10",
+        "value_numeric": 8,
+        "time": "2026-12-31T00:00:00Z",
+        "class_name": "strike",
+        "confidence": "Közepes",
+        "source": "ArmyInform",
+        "sector_id": "pokrovsk",
+        "url": "https://armyinform.com.ua/en/2026/12/31/1352-ukrainian-defenders-returned-from-captivity-in-december-coordination-headquarters-gives-details/",
+        "note": "1,352 Ukrainian defenders returned from captivity in December: Coordination Headquarters gives details",
+        "priority": 90
+      },
+      {
+        "id": "osint-2026-12-31T00:00:00+00:00-2",
+        "kind": "osint",
+        "type": "Missile Strike",
+        "title": "“Izdeliye 714”: HUR reveals the components and characteristics of Russia’s Kh-69 missile",
+        "value": "8/10",
+        "value_numeric": 8,
+        "time": "2026-12-31T00:00:00Z",
+        "class_name": "strike",
+        "confidence": "Közepes",
+        "source": "ArmyInform",
+        "sector_id": "pokrovsk",
+        "url": "https://armyinform.com.ua/en/2026/12/31/izdeliye-714-hur-reveals-the-components-and-characteristics-of-russias-kh-69-missile/",
+        "note": "“Izdeliye 714”: HUR reveals the components and characteristics of Russia’s Kh-69 missile",
+        "priority": 90
       }
     ],
     "48": [
       {
-        "id": "osint-2026-12-30T00:00:00+00:00-0",
+        "id": "territorial-2026-12-31T00:00:00+00:00-0",
+        "kind": "territorial",
+        "type": "Orosz területi nyereség",
+        "title": "Kostiantynivka–Csasziv Jar",
+        "value": "3.23 km²",
+        "value_numeric": 3.23,
+        "time": "2026-12-31T00:00:00Z",
+        "class_name": "",
+        "confidence": "Magas",
+        "source": "Területi delta",
+        "sector_id": "kostiantynivka_chasiv_yar",
+        "note": "A gördülő frontgeometria a küszöbértéket meghaladó területi változást azonosított.",
+        "priority": 103.23
+      },
+      {
+        "id": "osint-2026-12-30T00:00:00+00:00-9",
         "kind": "osint",
         "type": "General Military Update",
         "title": "NATO military medicine and Ukrainian combat experience: how JATEC helps develop Ukraine’s medical capabilities",
@@ -659,7 +722,7 @@
         "priority": 90
       },
       {
-        "id": "osint-2026-12-30T00:00:00+00:00-1",
+        "id": "osint-2026-12-30T00:00:00+00:00-10",
         "kind": "osint",
         "type": "Artillery",
         "title": "Modern bombs against Stalin-era guns: Ukrainian Su-27 destroys Russian “museum” artillery in the east",
@@ -675,7 +738,7 @@
         "priority": 90
       },
       {
-        "id": "osint-2026-12-30T00:00:00+00:00-2",
+        "id": "osint-2026-12-30T00:00:00+00:00-11",
         "kind": "osint",
         "type": "General Military Update",
         "title": "“We had 70 people, fewer than ten are left”: Russian troops complain about their losses in intercepts",
@@ -689,25 +752,24 @@
         "url": "https://armyinform.com.ua/en/2026/12/30/we-had-70-people-fewer-than-ten-are-left-russian-troops-complain-about-their-losses-in-intercepts/",
         "note": "“We had 70 people, fewer than ten are left”: Russian troops complain about their losses in intercepts",
         "priority": 90
-      },
-      {
-        "id": "osint-2026-12-30T00:00:00+00:00-3",
-        "kind": "osint",
-        "type": "General Military Update",
-        "title": "Ground robots destroy Russian ambushes and evacuate the wounded: the 58th Brigade’s experience in Kharkiv region",
-        "value": "8/10",
-        "value_numeric": 8,
-        "time": "2026-12-30T00:00:00Z",
-        "class_name": "strike",
-        "confidence": "Közepes",
-        "source": "ArmyInform",
-        "sector_id": "kupiansk_lyman",
-        "url": "https://armyinform.com.ua/en/2026/12/30/ground-robots-destroy-russian-ambushes-and-evacuate-the-wounded-the-58th-brigades-experience-in-kharkiv-region/",
-        "note": "Ground robots destroy Russian ambushes and evacuate the wounded: the 58th Brigade’s experience in Kharkiv region",
-        "priority": 90
       }
     ],
     "72": [
+      {
+        "id": "territorial-2026-12-31T00:00:00+00:00-0",
+        "kind": "territorial",
+        "type": "Orosz területi nyereség",
+        "title": "Kostiantynivka–Csasziv Jar",
+        "value": "3.23 km²",
+        "value_numeric": 3.23,
+        "time": "2026-12-31T00:00:00Z",
+        "class_name": "",
+        "confidence": "Magas",
+        "source": "Területi delta",
+        "sector_id": "kostiantynivka_chasiv_yar",
+        "note": "A gördülő frontgeometria a küszöbértéket meghaladó területi változást azonosított.",
+        "priority": 103.23
+      },
       {
         "id": "firms-72-51.58-52.83",
         "kind": "firms",
@@ -724,51 +786,35 @@
         "priority": 99
       },
       {
-        "id": "osint-2026-12-29T00:00:00+00:00-14",
+        "id": "osint-2026-12-29T00:00:00+00:00-21",
         "kind": "osint",
-        "type": "General Military Update",
-        "title": "“We decided it is better to let a robot sail instead of us”: Barracuda commander on unmanned warfare on water",
+        "type": "Assault",
+        "title": "Russian Offensive Campaign Assessment, December 29, 2026",
         "value": "8/10",
         "value_numeric": 8,
         "time": "2026-12-29T00:00:00Z",
         "class_name": "strike",
         "confidence": "Közepes",
-        "source": "ArmyInform",
+        "source": "Critical Threats",
         "sector_id": "pokrovsk",
-        "url": "https://armyinform.com.ua/en/2026/12/29/we-decided-it-is-better-to-let-a-robot-sail-instead-of-us-barracuda-commander-on-unmanned-warfare-on-water/",
-        "note": "“We decided it is better to let a robot sail instead of us”: Barracuda commander on unmanned warfare on water",
+        "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-29-2026",
+        "note": "Russian Offensive Campaign Assessment, December 29, 2026",
         "priority": 90
       },
       {
-        "id": "osint-2026-12-29T00:00:00+00:00-15",
-        "kind": "osint",
-        "type": "Drone Strike",
-        "title": "Ukrainian forces neutralised 6,495 enemy attack drones in a week",
-        "value": "8/10",
-        "value_numeric": 8,
-        "time": "2026-12-29T00:00:00Z",
-        "class_name": "strike",
-        "confidence": "Közepes",
-        "source": "ArmyInform",
-        "sector_id": "pokrovsk",
-        "url": "https://armyinform.com.ua/en/2026/12/29/ukrainian-forces-neutralised-6495-enemy-attack-drones-in-a-week/",
-        "note": "Ukrainian forces neutralised 6,495 enemy attack drones in a week",
-        "priority": 90
-      },
-      {
-        "id": "osint-2026-12-29T00:00:00+00:00-16",
+        "id": "osint-2026-12-30T00:00:00+00:00-9",
         "kind": "osint",
         "type": "General Military Update",
-        "title": "“Every 10 minutes, one occupier fewer”: Madyar’s Birds neutralised 50,000 invaders in a year",
+        "title": "NATO military medicine and Ukrainian combat experience: how JATEC helps develop Ukraine’s medical capabilities",
         "value": "8/10",
         "value_numeric": 8,
-        "time": "2026-12-29T00:00:00Z",
+        "time": "2026-12-30T00:00:00Z",
         "class_name": "strike",
         "confidence": "Közepes",
         "source": "ArmyInform",
         "sector_id": "pokrovsk",
-        "url": "https://armyinform.com.ua/en/2026/12/29/every-10-minutes-one-occupier-fewer-madyars-birds-neutralised-50000-invaders-in-a-year/",
-        "note": "“Every 10 minutes, one occupier fewer”: Madyar’s Birds neutralised 50,000 invaders in a year",
+        "url": "https://armyinform.com.ua/en/2026/12/30/nato-military-medicine-and-ukrainian-combat-experience-how-jatec-helps-develop-ukraines-medical-capabilities/",
+        "note": "NATO military medicine and Ukrainian combat experience: how JATEC helps develop Ukraine’s medical capabilities",
         "priority": 90
       }
     ]
@@ -783,11 +829,11 @@
         "source": "territorial",
         "path": "data/territorial_delta_30days.geojson",
         "exists": true,
-        "updated_at": "2026-12-31T06:27:08.384607Z",
-        "latest_record_at": "2026-12-30T23:53:16.089142Z",
-        "age_hours": 6.6,
+        "updated_at": "2026-12-31T17:14:46.369016Z",
+        "latest_record_at": "2026-12-31T00:00:00Z",
+        "age_hours": 17.2,
         "status": "fresh",
-        "record_count": 60,
+        "record_count": 57,
         "note": "A 90 napos ablakhoz a windows összesítő is elérhető."
       },
       "firms": {
@@ -796,7 +842,7 @@
         "exists": true,
         "updated_at": "2026-12-31T06:17:25.300180Z",
         "latest_record_at": "2026-12-31T01:30:00Z",
-        "age_hours": 5.0,
+        "age_hours": 15.7,
         "status": "fresh",
         "record_count": 1123,
         "note": ""
@@ -805,11 +851,11 @@
         "source": "osint",
         "path": "data/osint_feed.json",
         "exists": true,
-        "updated_at": "2026-12-30T22:45:23.364360Z",
-        "latest_record_at": "2026-12-30T00:00:00Z",
-        "age_hours": 30.5,
+        "updated_at": "2026-12-31T13:00:57.834147Z",
+        "latest_record_at": "2026-12-31T00:00:00Z",
+        "age_hours": 17.2,
         "status": "fresh",
-        "record_count": 33,
+        "record_count": 25,
         "note": ""
       }
     }
