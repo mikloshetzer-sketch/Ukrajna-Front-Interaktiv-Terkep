@@ -1,14 +1,14 @@
 {
-  "updated_utc": "2026-12-31T23:49:10.713843+00:00",
-  "date": "2026-12-31",
+  "updated_utc": "2027-01-01T23:57:49.387165+00:00",
+  "date": "2027-01-01",
   "territorial_sector": {
-    "sector": "Pokrovsk",
-    "lat": 48.423020536363644,
-    "lon": 37.16427601818182,
-    "distance_km": 15.9,
-    "change_type": "russian_gain",
-    "area_km2": 3.23,
-    "label": "Russian territorial gain"
+    "sector": "Kupiansk",
+    "lat": 50.221639364855335,
+    "lon": 37.5282971636202,
+    "distance_km": 57.2,
+    "change_type": "ukrainian_recapture",
+    "area_km2": 9.98,
+    "label": "Ukrainian recapture"
   },
   "priority_osint_events": [
     {
@@ -22,6 +22,18 @@
       "event_label": "Drone / UAV activity",
       "icon": "🛩",
       "priority": 106
+    },
+    {
+      "title": "85% of all enemy drones neutralised in the full-scale war were downed in 2026, General Staff says",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk",
+      "lat": 48.5,
+      "lon": 36.5,
+      "distance_to_sector_km": 55.9,
+      "event_type": "drone",
+      "event_label": "Drone / UAV activity",
+      "icon": "🛩",
+      "priority": 103
     },
     {
       "title": "A good end to the year: Ayudag-6 drone flies another person across the Dnipro from occupied Oleshky",
@@ -72,55 +84,7 @@
       "priority": 103
     },
     {
-      "title": "55 missiles and 350 Shaheds: what Russia used to strike Ukraine",
-      "source": "forrás nélkül",
-      "sector": "Pokrovsk",
-      "lat": 48.5,
-      "lon": 36.5,
-      "distance_to_sector_km": 55.9,
-      "event_type": "drone",
-      "event_label": "Drone / UAV activity",
-      "icon": "🛩",
-      "priority": 103
-    },
-    {
-      "title": "Reported drone strike near Harkiv",
-      "source": "forrás nélkül",
-      "sector": "Kharkiv",
-      "lat": 49.993,
-      "lon": 36.23,
-      "distance_to_sector_km": 0.3,
-      "event_type": "drone",
-      "event_label": "Drone / UAV activity",
-      "icon": "🛩",
-      "priority": 103
-    },
-    {
-      "title": "Russia launches small Filin missiles at Ukraine, all shot down",
-      "source": "forrás nélkül",
-      "sector": "Pokrovsk",
-      "lat": 48.5,
-      "lon": 36.5,
-      "distance_to_sector_km": 55.9,
-      "event_type": "missile",
-      "event_label": "Missile / rocket strike",
-      "icon": "☄",
-      "priority": 101
-    },
-    {
-      "title": "“Izdeliye 714”: HUR reveals the components and characteristics of Russia’s Kh-69 missile",
-      "source": "forrás nélkül",
-      "sector": "Pokrovsk",
-      "lat": 48.5,
-      "lon": 36.5,
-      "distance_to_sector_km": 55.9,
-      "event_type": "missile",
-      "event_label": "Missile / rocket strike",
-      "icon": "☄",
-      "priority": 101
-    },
-    {
-      "title": "Ballistic missiles, shells and thousands of troops: North Korea’s role in Russia’s war against Ukraine",
+      "title": "The old Hawk cannot stop ballistic missiles, but it won’t let cruise missiles through: how the US air defence system hits Russian targets",
       "source": "forrás nélkül",
       "sector": "Pokrovsk",
       "lat": 48.5,
@@ -144,6 +108,18 @@
       "priority": 97
     },
     {
+      "title": "Russian Offensive Campaign Assessment, December 31, 2026",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk",
+      "lat": 48.5,
+      "lon": 36.5,
+      "distance_to_sector_km": 55.9,
+      "event_type": "frontline",
+      "event_label": "Frontline pressure",
+      "icon": "⚔",
+      "priority": 95
+    },
+    {
       "title": "Russian Offensive Campaign Assessment, December 30, 2026",
       "source": "forrás nélkül",
       "sector": "Pokrovsk",
@@ -154,19 +130,65 @@
       "event_label": "Frontline pressure",
       "icon": "⚔",
       "priority": 95
+    },
+    {
+      "title": "Russian Offensive Campaign Assessment, December 29, 2026",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk",
+      "lat": 48.5,
+      "lon": 36.5,
+      "distance_to_sector_km": 55.9,
+      "event_type": "frontline",
+      "event_label": "Frontline pressure",
+      "icon": "⚔",
+      "priority": 95
+    },
+    {
+      "title": "General Staff publishes results of Ukraine’s long-range strikes on Russian military targets in 2026",
+      "source": "forrás nélkül",
+      "sector": "Pokrovsk",
+      "lat": 48.5,
+      "lon": 36.5,
+      "distance_to_sector_km": 55.9,
+      "event_type": "strike",
+      "event_label": "Strike / attack",
+      "icon": "✹",
+      "priority": 91
     }
   ],
   "front_pressure_points": [
     {
       "sector": "Pokrovsk",
-      "title": "Pokrovsk territorial gain axis",
+      "title": "Pokrovsk OSINT activity cluster",
       "lat": 48.28,
       "lon": 37.18,
-      "score": 130,
-      "osint": 22,
+      "score": 100,
+      "osint": 21,
+      "firms": 0,
+      "pressure_type": "osint_activity_cluster",
+      "icon": "⚔"
+    },
+    {
+      "sector": "Kupiansk",
+      "title": "Kupiansk territorial gain axis",
+      "lat": 49.71,
+      "lon": 37.61,
+      "score": 30,
+      "osint": 0,
       "firms": 0,
       "pressure_type": "territorial_gain_axis",
       "icon": "▲"
+    },
+    {
+      "sector": "Zaporizhzhia",
+      "title": "Zaporizhzhia pressure axis",
+      "lat": 47.84,
+      "lon": 35.14,
+      "score": 12,
+      "osint": 1,
+      "firms": 0,
+      "pressure_type": "pressure_axis",
+      "icon": "⚑"
     },
     {
       "sector": "Kherson-Dnipro",
@@ -175,28 +197,6 @@
       "lon": 32.61,
       "score": 12,
       "osint": 1,
-      "firms": 0,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
-    },
-    {
-      "sector": "Kharkiv",
-      "title": "Kharkiv pressure axis",
-      "lat": 49.99,
-      "lon": 36.23,
-      "score": 12,
-      "osint": 1,
-      "firms": 0,
-      "pressure_type": "pressure_axis",
-      "icon": "⚑"
-    },
-    {
-      "sector": "Kupiansk",
-      "title": "Kupiansk pressure axis",
-      "lat": 49.71,
-      "lon": 37.61,
-      "score": 0,
-      "osint": 0,
       "firms": 0,
       "pressure_type": "pressure_axis",
       "icon": "⚑"
@@ -238,27 +238,31 @@
   "event_categories": [
     {
       "category": "Drone / UAV activity",
-      "count": 7
+      "count": 6
+    },
+    {
+      "category": "Frontline pressure",
+      "count": 3
     },
     {
       "category": "Missile / rocket strike",
-      "count": 3
+      "count": 1
     },
     {
       "category": "Logistics / infrastructure strike",
       "count": 1
     },
     {
-      "category": "Frontline pressure",
+      "category": "Strike / attack",
       "count": 1
     }
   ],
-  "ai_summary": "Front activity is assessed as HIGH with an FAI value of 71. Russian forces gained approximately 3.23 km², closest to the Pokrovsk sector. The main pressure focus is Pokrovsk. The strongest event category is Drone / UAV activity. The system processed 27 OSINT events, 120 short-term FIRMS hotspots and 3 active sectors.",
+  "ai_summary": "Front activity is assessed as HIGH with an FAI value of 76. Ukrainian forces recaptured approximately 5.13 km², closest to the Kupiansk sector. The main pressure focus is Pokrovsk. The strongest event category is Drone / UAV activity. The system processed 28 OSINT events, 98 short-term FIRMS hotspots and 3 active sectors.",
   "counts": {
     "priority_osint": 12,
     "pressure_points": 7,
-    "firms_3d": 120,
-    "firms_10d": 424,
+    "firms_3d": 98,
+    "firms_10d": 437,
     "unit_items": 1
   },
   "note": "Dashboard v2 enrichment layer generated from existing OSINT, FIRMS, DeepState territorial delta and front activity data. Kyiv, Moscow/Russia interior and rear-area events are separated from frontline sectors. Moscow/Russia Interior is keyword-based and no longer captures Kharkiv by distance."
